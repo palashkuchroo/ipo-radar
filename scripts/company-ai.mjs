@@ -1,10 +1,10 @@
 // Gathers company facts for each live IPO with an AI that can search the web,
 // and writes them to data/company/<slug>.json.
 //
-//   GEMINI_API_KEY=xxx node scripts/company-ai.mjs     (Gemini + Google Search, free tier)
 //   GROQ_API_KEY=xxx   node scripts/company-ai.mjs     (Groq compound + web search, free tier)
+//   GEMINI_API_KEY=xxx node scripts/company-ai.mjs     (Gemini + Google Search; needs a key with search quota)
 //
-// Both keys may be set: Gemini is tried first, Groq is the backup.
+// Both keys may be set: Groq is tried first, Gemini is the backup.
 // MAX_AI caps companies per run (default 10). ONLY=<slug> does one company.
 // The AI is told to use the RHP / DRHP and other public sources, to give
 // sources, and to leave a field empty when it is not sure. The page says
@@ -94,6 +94,7 @@ Rules:
 // ---------- providers ----------
 
 let geminiModel = process.env.GEMINI_MODEL || null;
+let geminiOff = false;
 async function pickGeminiModel() {
   if (geminiModel) return geminiModel;
   const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": GEMINI } });
@@ -119,7 +120,12 @@ async function askGemini(text) {
       generationConfig: { temperature: 0.1 },
     }),
   });
-  if (res.status === 429) throw Object.assign(new Error("Gemini rate limit"), { stop: true });
+  if (res.status === 429) {
+    // Free Gemini keys often have no Google Search quota at all. Without search
+    // the model would guess, so stop using Gemini for this run.
+    geminiOff = true;
+    throw new Error("Gemini search quota (429): Gemini skipped for this run");
+  }
   if (!res.ok) throw new Error("Gemini " + res.status + " " + (await res.text()).slice(0, 300));
   const j = await res.json();
   const c = j.candidates?.[0];
@@ -198,7 +204,9 @@ function clean(raw, extraSources) {
 
 async function research(i) {
   const text = prompt(i);
-  const tries = [GEMINI && askGemini, GROQ && askGroq].filter(Boolean);
+  // Groq first when its key is set (its free tier includes web search), then Gemini.
+  const tries = [GROQ && askGroq, GEMINI && !geminiOff && askGemini].filter(Boolean);
+  if (!tries.length) throw Object.assign(new Error("no AI with web search left for this run"), { stop: true });
   let lastErr;
   for (const ask of tries) {
     try {
@@ -209,7 +217,7 @@ async function research(i) {
     } catch (e) {
       lastErr = e;
       console.log(`  ${ask.name}: ${e.message}`);
-      if (e.stop && tries.length === 1) throw e;
+      if (e.stop) throw e;
     }
   }
   throw lastErr;
