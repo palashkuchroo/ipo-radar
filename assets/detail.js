@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, dateLong, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh } from "./common.js";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -32,9 +32,9 @@ async function main() {
 
   const g = d.gmp || {};
   const priceBlock = b === "listed"
-    ? `<label>Gain since issue</label><strong class="${tone(listing.current_gain_percent)}-t">${pct(listing.current_gain_percent)}</strong><small>Listed at ${rupee(listing.listing_price)} (${pct(listing.listing_gain_percent)}) · now ${rupee(listing.cmp)}</small>`
+    ? `<label>Gain since issue</label><strong class="${tone(listing.current_gain_percent)}-t">${pct(listing.current_gain_percent)}</strong><small>Listed at ${rupee(listing.listing_price)} (${pct(listing.listing_gain_percent)}) · now ${rupee(listing.cmp)}</small><div class="lot-pill ${tone(nowLotProfit({ ...d, ...listing }))}">${money(nowLotProfit({ ...d, ...listing }))} <span>per lot now</span></div>`
     : g.price != null
-      ? `<label>Grey-market premium</label><strong class="${tone(g.price)}-t">${rupee(g.price)} <span style="font-size:.5em">${pct(g.percentage)}</span></strong><small>Est. listing ${rupee(g.estimated_listing_price)} · ${esc(g.updated_at_label || when(g.updated_at))}</small>`
+      ? `<label>Grey-market premium</label><strong class="${tone(g.price)}-t">${rupee(g.price)} <span style="font-size:.5em">${pct(g.percentage)}</span></strong><small>Est. listing ${rupee(g.estimated_listing_price)} · ${esc(g.updated_at_label || when(g.updated_at))}</small><div class="lot-pill ${tone(gmpLotProfit(d))}">${money(gmpLotProfit(d))} <span>profit per lot · ${fmt(d.lot_size)} shares</span></div>`
       : `<label>Grey-market premium</label><strong style="color:var(--muted)">—</strong><small>No reading yet</small>`;
 
   main.innerHTML = `
@@ -53,6 +53,8 @@ async function main() {
 
     <section class="facts">${facts(d, issue, listing)}</section>
 
+    ${calculator(d, listing)}
+
     <section class="grid2" style="margin-bottom:20px">
       <div class="panel"><h3>GMP trend</h3><p class="sub">Premium in ₹, each point is one update of this site</p><div class="chart" id="gmpWrap"><canvas id="gmpChart"></canvas></div></div>
       <div class="panel"><h3>Subscription</h3><p class="sub" id="subSub">Times subscribed, by investor category</p><div class="chart" id="subWrap"><canvas id="subChart"></canvas></div></div>
@@ -60,10 +62,13 @@ async function main() {
 
     <section class="stack">${companyBlocks(company, det)}</section>
 
-    ${lotTable(det?.data?.lot_calculator)}
 
     <p style="margin:24px 0 8px;font-size:14px;color:var(--muted)">Full page and RHP links: <a href="${esc(d.web_url || "https://www.ipoguru.in/")}" target="_blank" rel="noopener">${esc(d.name)} on IPO Guru ↗</a>${det ? ` · details fetched ${when(det.fetched_at)}` : ""}</p>
   `;
+
+  wireCalc(d, listing);
+  // Live: reload when the data file changes (GMP, subscription, prices).
+  autoRefresh(() => list.updated_at, () => location.reload());
 
   if (!window.Chart) return;
   chartDefaults();
@@ -96,7 +101,7 @@ function facts(d, issue, listing) {
     ["Lot size", d.lot_size ? fmt(d.lot_size) + " shares" : "—"],
     ["Min. investment", rupee(d.min_investment ?? issue.min_investment)],
     ["Issue size", crore(d.issue_size ?? issue.issue_size)],
-    ["Face value", rupee(issue.face_value)],
+    d.is_listed ? ["Profit / lot (listing)", money(listLotProfit({ ...d, ...listing }))] : ["Profit / lot (GMP)", money(gmpLotProfit(d))],
     ["Issue type", esc(issue.sale_type || "—")],
     ["Lists on", esc(issue.listing_on || (d.type === "SME" ? "SME platform" : "BSE, NSE"))],
     ["Subscribed", times(d.subscription_total)],
@@ -147,6 +152,63 @@ function kpiPair(k) {
   return vals.length >= 2 ? [String(vals[0]), String(vals[1])] : null;
 }
 
+// Profit calculator. Works on the free plan: lot size, price and GMP are enough.
+function calculator(d, listing) {
+  const px = issuePx(d), lot = num(d.lot_size);
+  if (px === null || lot === null) return "";
+  const listed = d.is_listed;
+  const perShare = listed ? null : num(d.gmp?.price);
+  const lotAmt = px * lot;
+  const rows = [["1 lot", 1]];
+  if (d.type === "SME") rows.push(["2 lots (SME min. retail)", 2]);
+  else {
+    const rMax = Math.max(1, Math.floor(200000 / lotAmt));
+    const sMax = Math.max(rMax + 1, Math.floor(1000000 / lotAmt));
+    rows.push(["Retail max (≤ ₹2 L)", rMax], ["Small HNI min", rMax + 1], ["Big HNI min (> ₹10 L)", sMax + 1]);
+  }
+  const head = listed
+    ? `<th class="r">At listing</th><th class="r">If held till now</th>`
+    : `<th class="r">Profit at GMP</th><th class="r">Return</th>`;
+  const cells = (n) => {
+    if (listed) {
+      const a = listLotProfit({ ...d, ...listing }), b = nowLotProfit({ ...d, ...listing });
+      return `<td class="r num ${tone(a)}-t">${a === null ? "—" : money(a * n)}</td><td class="r num ${tone(b)}-t">${b === null ? "—" : money(b * n)}</td>`;
+    }
+    return perShare === null
+      ? `<td class="r num">—</td><td class="r num">—</td>`
+      : `<td class="r num ${tone(perShare)}-t"><b>${money(perShare * lot * n)}</b></td><td class="r num">${pct((perShare / px) * 100)}</td>`;
+  };
+  return `<section class="panel calc" style="margin-bottom:20px">
+    <h3>Profit per lot</h3>
+    <p class="sub">${listed ? "Real profit at the listing price and at today's price" : "If the share lists at today's grey-market price. Updates with every GMP change."} · 1 lot = ${fmt(lot)} shares × ${rupee(px)} = ${rupee(lotAmt)}</p>
+    <div class="calc-in">
+      <label for="lots">Lots you apply for</label>
+      <input id="lots" type="number" min="1" max="500" value="1" inputmode="numeric">
+      <div class="calc-out"><span>Invest</span><b class="num" id="cInv">${rupee(lotAmt)}</b></div>
+      <div class="calc-out"><span>${listed ? "Profit if held" : "Expected profit"}</span><b class="num" id="cPro"></b></div>
+    </div>
+    <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r">Lots</th><th class="r">Amount</th>${head}</tr></thead>
+    <tbody>${rows.map(([l, n]) => `<tr><td>${l}</td><td class="r num">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}</tr>`).join("")}</tbody></table></div>
+    <p class="sub" style="margin:10px 0 0">You get shares only if allotted. GMP is unofficial and can change before listing.</p>
+  </section>`;
+}
+
+function wireCalc(d, listing) {
+  const inp = $("lots");
+  if (!inp) return;
+  const px = issuePx(d), lot = num(d.lot_size);
+  const per = d.is_listed ? nowLotProfit({ ...d, ...listing }) : gmpLotProfit(d);
+  const draw = () => {
+    const n = Math.max(1, Math.min(500, Math.floor(num(inp.value) || 1)));
+    $("cInv").textContent = rupee(px * lot * n);
+    const p = $("cPro");
+    p.textContent = per === null ? "—" : money(per * n);
+    p.className = "num " + tone(per) + "-t";
+  };
+  inp.addEventListener("input", draw);
+  draw();
+}
+
 function lotTable(lots) {
   if (!lots?.length) return "";
   return `<section class="panel" style="margin-bottom:20px"><h3>How much to apply</h3><p class="sub">Application size by category at the upper price band</p>
@@ -167,7 +229,7 @@ function gmpChart(points, d) {
     data: {
       labels: pts.map((p) => lab(p.t)),
       datasets: [{
-        label: "GMP ₹", data: pts.map((p) => p.gmp), borderColor: C.accent, backgroundColor: "rgba(29,63,214,.10)",
+        label: "GMP ₹", data: pts.map((p) => p.gmp), borderColor: C.accent, backgroundColor: "rgba(245,183,59,.12)",
         fill: true, tension: 0.3, pointRadius: 3, pointBackgroundColor: C.accent, borderWidth: 2,
       }],
     },
@@ -195,7 +257,7 @@ function subChart(sum, d) {
     type: "bar",
     data: {
       labels: rows.map((r) => r[0]),
-      datasets: [{ data: rows.map((r) => r[1]), backgroundColor: rows.map((r) => (r[0] === "Total" ? C.ink : r[1] >= 1 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 44 }],
+      datasets: [{ data: rows.map((r) => r[1]), backgroundColor: rows.map((r) => (r[0] === "Total" ? C.accent : r[1] >= 1 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 44 }],
     },
     options: {
       plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` ${fmt(c.raw)}× subscribed` } } },
