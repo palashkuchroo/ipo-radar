@@ -97,7 +97,14 @@ export const BUCKET_LABEL = { open: "Open now", upcoming: "Upcoming", closed: "C
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+// Data lives in the GitHub repo and the Action refreshes it twice a day.
+// On the hosted site read it straight from the repo, so new data shows
+// without a redeploy. Local preview reads the files next to the page.
+const LOCAL = ["localhost", "127.0.0.1", ""].includes(location.hostname);
+export const DATA = LOCAL ? "data/" : "https://raw.githubusercontent.com/palashkuchroo/ipo-radar/main/data/";
+
 export async function getJSON(url) {
+  if (url.startsWith("data/")) url = DATA + url.slice(5);
   const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error(url + " " + res.status);
   return res.json();
