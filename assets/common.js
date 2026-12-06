@@ -20,6 +20,43 @@ export const pct = (v, sign = true) => {
   return (sign && n > 0 ? "+" : "") + inr.format(n) + "%";
 };
 
+// Signed rupees: +₹1,240 / −₹350
+export const money = (v) => {
+  const n = num(v);
+  if (n === null) return "—";
+  return (n > 0 ? "+" : n < 0 ? "−" : "") + "₹" + inr.format(Math.abs(Math.round(n)));
+};
+
+// Price one share is bought at in the IPO.
+export const issuePx = (i) => num(i.issue_price) ?? num(i.price_max);
+
+// Expected profit for ONE lot if it lists at the grey-market price.
+export const gmpLotProfit = (i) => {
+  const g = num(i.gmp?.price), l = num(i.lot_size);
+  return g === null || l === null ? null : g * l;
+};
+// Real profit for one lot, sold at the listing-day price.
+export const listLotProfit = (i) => {
+  const p = issuePx(i), pc = num(i.listing_gain_percent), l = num(i.lot_size);
+  return p === null || pc === null || l === null ? null : (p * pc / 100) * l;
+};
+// Profit for one lot held till today (gain % already adjusts for bonus/splits).
+export const nowLotProfit = (i) => {
+  const p = issuePx(i), pc = num(i.current_gain_percent), l = num(i.lot_size);
+  return p === null || pc === null || l === null ? null : (p * pc / 100) * l;
+};
+
+// Re-check the data file every few minutes and call onChange when it is new.
+export function autoRefresh(getStamp, onChange, everyMs = 5 * 60e3) {
+  setInterval(async () => {
+    if (document.hidden) return;
+    try {
+      const fresh = await getJSON("data/ipos.json");
+      if (fresh.updated_at !== getStamp()) onChange(fresh);
+    } catch {}
+  }, everyMs);
+}
+
 export const tone = (v) => {
   const n = num(v);
   if (n === null || n === 0) return "flat";
@@ -76,15 +113,15 @@ export const logo = (ipo, cls = "logo") =>
 
 // Chart.js look shared by every chart.
 export const C = {
-  ink: "#16150f",
-  muted: "#77736a",
-  grid: "rgba(22,21,15,.08)",
-  up: "#0d7a45",
-  upSoft: "rgba(13,122,69,.16)",
-  down: "#c0362c",
-  downSoft: "rgba(192,54,44,.16)",
-  accent: "#1d3fd6",
-  series: ["#1d3fd6", "#0d7a45", "#d98a00", "#8a3ffc", "#c0362c", "#127f8f"],
+  ink: "#eeede8",
+  muted: "#7e7d77",
+  grid: "rgba(255,255,255,.07)",
+  up: "#2ee07f",
+  upSoft: "rgba(46,224,127,.16)",
+  down: "#ff5c52",
+  downSoft: "rgba(255,92,82,.16)",
+  accent: "#f5b73b",
+  series: ["#f5b73b", "#2ee07f", "#5aa9ff", "#c08bff", "#ff5c52", "#3fd5d0"],
 };
 
 export function chartDefaults() {
@@ -95,7 +132,9 @@ export function chartDefaults() {
   Chart.defaults.borderColor = C.grid;
   Chart.defaults.plugins.legend.labels.boxWidth = 10;
   Chart.defaults.plugins.legend.labels.boxHeight = 10;
-  Chart.defaults.plugins.tooltip.backgroundColor = C.ink;
+  Chart.defaults.plugins.tooltip.backgroundColor = "#1f1f24";
+  Chart.defaults.plugins.tooltip.borderColor = "#34343a";
+  Chart.defaults.plugins.tooltip.borderWidth = 1;
   Chart.defaults.plugins.tooltip.padding = 10;
   Chart.defaults.plugins.tooltip.cornerRadius = 4;
   Chart.defaults.maintainAspectRatio = false;

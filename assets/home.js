@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh } from "./common.js";
 
 const state = { data: null, tab: null, board: "all", q: "" };
 const $ = (id) => document.getElementById(id);
@@ -11,8 +11,8 @@ const COLS = {
     ["Dates", (i) => i.dates_tba ? "TBA" : `<span class="num">${date(i.open_date)} – ${date(i.close_date)}</span>`],
     ["Price band", (i) => i.price_band ? `<span class="num">₹${esc(i.price_band)}</span>` : "—", "r"],
     ["Min. invest", (i) => `<span class="num">${rupee(i.min_investment)}</span><br><small class="num" style="color:var(--muted)">${fmt(i.lot_size)} sh</small>`, "r"],
-    ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
     ["GMP", (i) => gmpCell(i), "r"],
+    ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
     ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
     ["Subscribed", (i) => subCell(i), "r"],
   ],
@@ -22,6 +22,7 @@ const COLS = {
     ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span>`, "r"],
     ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
     ["GMP", (i) => gmpCell(i), "r"],
+    ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
     ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
     ["Subscribed", (i) => subCell(i), "r"],
   ],
@@ -32,8 +33,10 @@ const COLS = {
     ["Subscribed", (i) => `<span class="num">${times(i.subscription_total)}</span>`, "r"],
     ["Listing price", (i) => `<span class="num">${rupee(i.listing_price)}</span>`, "r"],
     ["Listing gain", (i) => `<span class="chip ${tone(i.listing_gain_percent)}">${pct(i.listing_gain_percent)}</span>`, "r"],
+    ["Profit / lot", (i) => profitCell(listLotProfit(i), i, "at listing"), "r"],
     ["Price now", (i) => `<span class="num">${rupee(i.cmp)}</span>`, "r"],
     ["Gain now", (i) => `<span class="chip ${tone(i.current_gain_percent)}">${pct(i.current_gain_percent)}</span>`, "r"],
+    ["Profit / lot now", (i) => profitCell(nowLotProfit(i), i, "if held"), "r"],
   ],
 };
 COLS.open = COLS.upcoming = COLS.live;
@@ -41,6 +44,10 @@ COLS.open = COLS.upcoming = COLS.live;
 function company(i) {
   const meta = [i.sector, i.industry].filter(Boolean).join(" · ");
   return `<div class="co">${logo(i)}<div><b>${esc(i.display_name || i.name)}<span class="tag ${i.type === "SME" ? "sme" : ""}">${esc(i.type)}</span></b><small>${esc(meta || "—")}</small></div></div>`;
+}
+function profitCell(v, i, note = "at GMP") {
+  if (v === null) return `<span class="num" style="color:var(--muted)">—</span>`;
+  return `<b class="num profit ${tone(v)}-t">${money(v)}</b><br><small class="num" style="color:var(--muted)">${fmt(i.lot_size)} sh ${note}</small>`;
 }
 function gmpCell(i) {
   const g = i.gmp || {};
@@ -89,6 +96,7 @@ function renderKPIs() {
   const live = ipos.filter((i) => !i.is_listed && num(i.gmp?.percentage) !== null);
   const avg = live.length ? live.reduce((s, i) => s + num(i.gmp.percentage), 0) / live.length : null;
   const top = [...live].sort((a, b) => num(b.gmp.percentage) - num(a.gmp.percentage))[0];
+  const best = [...live].filter((i) => gmpLotProfit(i) !== null).sort((a, b) => gmpLotProfit(b) - gmpLotProfit(a))[0];
   const listed = by("listed").filter((i) => num(i.listing_gain_percent) !== null);
   const pos = listed.filter((i) => num(i.listing_gain_percent) > 0).length;
   const open = by("open");
@@ -96,7 +104,7 @@ function renderKPIs() {
   const k = [
     ["Open now", open.length, open.length ? `${crore(openMoney)} raising` : "No issue open today"],
     ["Upcoming", by("upcoming").length, (() => { const n = by("upcoming").filter((i) => i.open_date).sort((a, b) => a.open_date.localeCompare(b.open_date))[0]; return n ? `Next: ${n.display_name || n.name}, ${date(n.open_date)}` : "None scheduled"; })()],
-    ["Avg. GMP", avg === null ? "—" : pct(avg), top ? `Top: ${top.display_name || top.name} ${pct(top.gmp.percentage)}` : "No GMP readings"],
+    ["Best profit / lot", best ? money(gmpLotProfit(best)) : "—", best ? `${best.display_name || best.name} · avg GMP ${avg === null ? "—" : pct(avg)}` : "No GMP readings"],
     ["Listed in profit", listed.length ? `${pos}/${listed.length}` : "—", "Last 3 months, on listing day"],
   ];
   $("kpis").innerHTML = k.map(([l, v, s]) => `<div class="kpi"><label>${l}</label><strong>${v}</strong><small title="${esc(s)}">${esc(s)}</small></div>`).join("");
@@ -129,7 +137,7 @@ function renderCharts() {
       },
       options: {
         indexAxis: "y",
-        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => { const i = live[c.dataIndex]; return ` GMP ₹${i.gmp.price} (${pct(i.gmp.percentage)}) · est. ₹${fmt(i.gmp.estimated_listing_price)}`; } } } },
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => { const i = live[c.dataIndex]; return [` GMP ₹${i.gmp.price} (${pct(i.gmp.percentage)}) · est. ₹${fmt(i.gmp.estimated_listing_price)}`, ` Profit per lot: ${money(gmpLotProfit(i))}`]; } } } },
         scales: { x: { ticks: { callback: (v) => v + "%" }, grid: { color: C.grid } }, y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 12 } } } },
         onClick: (e, el) => el[0] && go(live[el[0].index].slug),
       },
@@ -200,5 +208,12 @@ async function main() {
   state.tab = ORDER.includes(hash) ? hash : ORDER.find((b) => counts[b]) || "open";
 
   renderKPIs(); renderCharts(); renderTabs(); renderTable(); wire();
+
+  // Live: pick up new data without a page reload.
+  autoRefresh(() => state.data.updated_at, (fresh) => {
+    state.data = fresh;
+    $("stamp").textContent = when(fresh.updated_at);
+    renderKPIs(); renderCharts(); renderTabs(); renderTable();
+  });
 }
 main();
