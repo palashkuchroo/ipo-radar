@@ -1,6 +1,6 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062102";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062110";
 
-const state = { data: null, tab: null, board: "all", q: "" };
+const state = { data: null, tab: null, board: "all", q: "", det: {} };
 const $ = (id) => document.getElementById(id);
 
 const ORDER = ["open", "upcoming", "closed", "listed"];
@@ -198,6 +198,45 @@ function renderCharts() {
   }
 }
 
+// ---- Allotment chances (top panel) ----
+const live = () => state.data.ipos.filter((i) => ["open", "closed"].includes(bucket(i)));
+
+// Detail files carry the split by category. Fetch them for live issues only.
+async function loadDetails() {
+  const want = state.data.ipos.filter((i) => !i.is_listed && i.has_details !== false && !state.det[i.slug]);
+  await Promise.allSettled(want.map(async (i) => { state.det[i.slug] = await getJSON(`data/details/${encodeURIComponent(i.slug)}.json`); }));
+}
+
+function chanceCell(r, i) {
+  if (!r) {
+    const b = bucket(i);
+    if (num(i.subscription_total) !== null) return `<span class="ch-none" title="The data has only the overall figure for this issue so far">Split not in data</span>`;
+    return `<span class="ch-none">${b === "open" ? "No bids yet" : "—"}</span>`;
+  }
+  const t = r.kind === "prop" ? `<small>gets ~${chanceText(r.p)} of a bid</small>` : `<small>${oneIn(r.x)}${r.kind === "rough" ? ' <span class="rough" title="Split by category not in the data yet: from overall subscription">rough</span>' : ""}</small>`;
+  return `<b class="ch-pct ch-${chanceTone(r.p)}">${chanceText(r.p)}</b>${t}`;
+}
+
+function renderChances() {
+  const rank = { open: 0, closed: 1 };
+  const rows = live().map((i) => ({ i, a: allotment(i, state.det[i.slug]) }))
+    .sort((x, y) => rank[bucket(x.i)] - rank[bucket(y.i)] || (y.a.retail?.p ?? -1) - (x.a.retail?.p ?? -1));
+  const up = state.data.ipos.filter((i) => bucket(i) === "upcoming").length;
+  if (!rows.length) {
+    $("chTable").innerHTML = `<tbody><tr><td class="empty">No IPO is open right now.${up ? ` ${up} upcoming: chances show once they open.` : ""}</td></tr></tbody>`;
+  } else {
+    $("chTable").innerHTML = `<thead><tr><th>Company</th><th class="r ch-retail-h">Retail</th><th class="r">HNI / NII</th><th class="r hide-sm">QIB</th><th class="r hide-sm">Subscribed</th></tr></thead><tbody>` +
+      rows.map(({ i, a }) => `<tr class="row" data-s="${esc(i.slug)}" tabindex="0">
+        <td><div class="ch-co">${logo(i)}<div><b>${esc(i.display_name || i.name)}</b><small><span class="status ${bucket(i)}">${bucket(i) === "open" ? "Open" : "Closed"}</span> ${esc(i.type)}${a.at ? `<span class="hide-sm">· ${esc(a.at)}</span>` : ""}</small></div></div></td>
+        <td class="r ch-retail">${chanceCell(a.retail, i)}</td>
+        <td class="r">${chanceCell(a.nii, i)}</td>
+        <td class="r hide-sm">${chanceCell(a.rows.find((r) => r.key === "qib"), i)}</td>
+        <td class="r hide-sm num">${times(i.subscription_total)}</td>
+      </tr>`).join("") + "</tbody>";
+  }
+  $("chFoot").innerHTML = `<b>How it is worked out:</b> when a category gets more bids than shares, Retail and HNI shares go by a draw, so the chance is about 1 ÷ times subscribed. In Retail, more lots do not raise the chance; each PAN is one entry. Open issues can still change before bidding closes.${up ? ` ${up} upcoming issues show chances once they open.` : ""} An estimate for education only: the registrar's draw decides.`;
+}
+
 const go = (slug) => (location.href = "ipo.html?s=" + encodeURIComponent(slug));
 
 // Home calculator: company + lots -> money needed and profit.
@@ -217,7 +256,7 @@ function renderCalcOptions() {
 }
 function renderCalc() {
   const i = state.data.ipos.find((x) => x.slug === $("cIpo").value);
-  if (!i) { $("cOut").innerHTML = ""; $("cNote").textContent = ""; return; }
+  if (!i) { $("cOut").innerHTML = ""; $("cChance").innerHTML = ""; $("cNote").textContent = ""; return; }
   const n = Math.max(1, Math.min(500, Math.floor(num($("cLots").value) || 1)));
   const px = num(i.issue_price) ?? num(i.price_max);
   const lot = num(i.lot_size);
@@ -235,6 +274,15 @@ function renderCalc() {
   ].join("");
   const warn = i.type !== "SME" && need > 200000 && need <= 1000000 ? "Above ₹2 L: this is a Small HNI (sNII) application, not retail. "
     : i.type !== "SME" && need > 1000000 ? "Above ₹10 L: this is a Big HNI (bNII) application. " : "";
+  // Which category this application falls in, and its chance.
+  const a = allotment(i, state.det[i.slug]);
+  const sme = i.type === "SME";
+  const isRetail = sme ? n <= 2 : need <= 200000;
+  const r = isRetail ? a.retail : a.nii;
+  const cat = isRetail ? (sme ? "Individual (retail)" : "Retail") : sme ? "HNI / NII" : need > 1000000 ? "Big HNI" : "Small HNI";
+  $("cChance").innerHTML = r
+    ? `<span>Allotment chance</span><b class="ch-pct ch-${chanceTone(r.p)}">${chanceText(r.p)}</b><em>${cat} · ${oneIn(r.x)}${r.kind === "rough" ? " · rough, from overall subscription" : ""}</em><small>${chanceNote(i)}</small>`
+    : `<span>Allotment chance</span><b class="ch-pct ch-flat">—</b><em>${cat}</em><small>${chanceNote(i)}</small>`;
   $("cNote").innerHTML = `${warn}Estimate from today's market value (GMP). You profit only if shares are allotted. For education only, not a tip or advice. <a href="ipo.html?s=${encodeURIComponent(i.slug)}">Full details →</a>`;
 }
 
@@ -256,6 +304,8 @@ function wire() {
     renderTabs(); renderTable();
   });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; renderTabs(); renderTable(); });
+  $("chTable").addEventListener("click", (e) => { const r = e.target.closest("tr.row"); if (r) go(r.dataset.s); });
+  $("chTable").addEventListener("keydown", (e) => { const r = e.target.closest("tr.row"); if (r && e.key === "Enter") go(r.dataset.s); });
   $("table").addEventListener("click", (e) => { const r = e.target.closest("tr.row"); if (r) go(r.dataset.s); });
   $("table").addEventListener("keydown", (e) => { const r = e.target.closest("tr.row"); if (r && e.key === "Enter") go(r.dataset.s); });
 }
@@ -278,13 +328,17 @@ async function main() {
   const hash = location.hash.slice(1);
   state.tab = ORDER.includes(hash) ? hash : ORDER.find((b) => counts[b]) || "open";
 
-  renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions(); wire();
+  renderChances(); renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions(); wire();
+  // Category split comes from the detail files; redraw once they are in.
+  loadDetails().then(() => { renderChances(); renderCalc(); });
 
   // Live: pick up new data without a page reload.
   autoRefresh(() => state.data.updated_at, (fresh) => {
     state.data = fresh;
     $("stamp").textContent = when(fresh.updated_at);
-    renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions();
+    state.det = {};
+    renderChances(); renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions();
+    loadDetails().then(() => { renderChances(); renderCalc(); });
   });
 }
 main();

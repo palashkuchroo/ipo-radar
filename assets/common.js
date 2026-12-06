@@ -250,3 +250,68 @@ export function demoBanner(data) {
   if (!data.demo) return "";
   return `<div class="demo-banner" role="note"><strong>Demo data.</strong> These companies are made up. Live IPOs show here once the <code>IPOGURU_API_KEY</code> secret is added to the repo.</div>`;
 }
+
+// ---- Allotment chance ----
+// When a category gets more bids than shares, Retail and HNI shares go by a
+// draw: each winner gets the minimum application. So the chance is about
+// 1 in "times subscribed". QIB has no draw: everyone gets about 1/x of the bid.
+export const chanceOf = (x) => {
+  const n = num(x);
+  if (n === null || n < 0) return null;
+  return n <= 1 ? 1 : 1 / n;
+};
+export const chanceText = (p) =>
+  p === null || p === undefined ? "—"
+    : p >= 0.995 ? "100%"
+    : p >= 0.1 ? Math.round(p * 100) + "%"
+    : p >= 0.01 ? (p * 100).toFixed(1) + "%"
+    : p >= 0.001 ? (p * 100).toFixed(2) + "%"
+    : "<0.1%";
+export const oneIn = (x) => {
+  const n = num(x);
+  if (n === null) return "";
+  if (n <= 1) return "full allotment";
+  return "about 1 in " + (n < 10 ? n.toFixed(1).replace(/\.0$/, "") : inr.format(Math.round(n)));
+};
+export const chanceTone = (p) => (p === null || p === undefined ? "flat" : p >= 0.5 ? "up" : p >= 0.1 ? "mid" : "down");
+
+// Rows per investor category, Retail first. det = the issue's detail file (may be null).
+export function allotment(i, det) {
+  const s = det?.data?.subscription_summary || null;
+  const sme = i.type === "SME";
+  const v = (k) => num(s?.[k]);
+  const rows = [];
+  const add = (key, label, range, x, how, kind = "draw") => {
+    if (x === null) return;
+    rows.push({ key, label, range, x, p: chanceOf(x), how, kind });
+  };
+  const hasCat = !!s && [s.retail, s.nii, s.qib].some((x) => num(x) !== null);
+  if (hasCat) {
+    add("retail", sme ? "Individual (retail)" : "Retail", sme ? "Minimum application (2 lots)" : "Up to ₹2 L",
+      v("retail"), "Draw. Each winning PAN gets one minimum application. More lots do not raise the chance.");
+    add("nii", "HNI / NII", sme ? "Above the minimum application" : "Above ₹2 L", v("nii"),
+      sme ? "Shares go by draw or in proportion, as the issue rules say. The figure is a rough share."
+        : "Separate draws for Small HNI (₹2–10 L) and Big HNI (above ₹10 L). The data has one HNI figure for both.");
+    if ((v("employee") ?? 0) > 0) add("employee", "Employee", "Company staff only", v("employee"), "Only for the company's own employees.");
+    if ((v("shareholder") ?? 0) > 0) add("shareholder", "Shareholder", "Parent-company shareholders", v("shareholder"), "Only for shareholders of the parent company.");
+    add("qib", "QIB", "Institutions only", v("qib"), "No draw. Each bid gets a share in proportion.", "prop");
+  } else if (num(i.subscription_total) !== null) {
+    add("retail", sme ? "Individual (retail)" : "Retail", sme ? "Minimum application (2 lots)" : "Up to ₹2 L",
+      num(i.subscription_total), "Rough: the split by category is not in the data yet, so this uses the overall figure.", "rough");
+  }
+  return {
+    rows,
+    rough: !hasCat && rows.length > 0,
+    at: hasCat ? s.updated_at_label || s.updated_at : null,
+    retail: rows.find((r) => r.key === "retail") || null,
+    nii: rows.find((r) => r.key === "nii") || null,
+  };
+}
+
+export function chanceNote(i) {
+  const b = bucket(i);
+  if (b === "upcoming") return i.open_date ? `Bidding opens ${date(i.open_date)}. Chances show once people start to apply.` : "Bidding has not opened. Chances show once people start to apply.";
+  if (b === "open") return `Bidding is live${i.close_date ? ` till ${date(i.close_date)}` : ""}. Chances usually fall as more people apply.`;
+  if (b === "closed") return `Bidding closed: these are final figures.${i.allotment_date ? ` Allotment on ${date(i.allotment_date)}.` : ""}`;
+  return `Allotment was done${i.allotment_date ? ` on ${date(i.allotment_date)}` : ""}. Shown for reference.`;
+}

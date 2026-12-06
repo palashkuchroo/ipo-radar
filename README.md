@@ -5,9 +5,10 @@ A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE).
 **Live:** https://ipo-radar-india.vercel.app
 
 - **Home:** every open, upcoming, closed and recently listed IPO. GMP, **profit per lot**, price band, lot size, minimum investment, subscription. Charts for grey-market premium and listing gains.
+- **Allotment chances:** for every open and closed issue, the chance of getting shares in each category, Retail first, then HNI, Employee, Shareholder, QIB. When a category is oversubscribed, Retail and HNI go by a draw, so the chance is about 1 ÷ times subscribed; QIB is shared in proportion. Shown at the top of the home page, in the calculator (for the category your amount falls in) and on each IPO page. If the data has no category split yet, a rough figure from the overall subscription is shown and marked "rough".
 - **Profit per lot:** GMP × lot size for live issues; real profit at listing and today for listed ones. A calculator on the home page (pick company + lots) and on each IPO page shows money needed and profit for any number of lots.
 - **Live:** open pages re-check the data every 5 minutes and update by themselves.
-- **IPO page** (`ipo.html?s=<slug>`): timeline, all issue numbers, profit calculator, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
+- **IPO page** (`ipo.html?s=<slug>`): allotment chance per category, timeline, all issue numbers, profit calculator, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
 - **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. The hosted site reads `data/` straight from this repo, so new data shows without a redeploy.
 
 Data comes from the [IPO Guru API](https://www.ipoguru.in/ipo-gmp-details-developer-api). The site credits it on every page, as their terms ask.

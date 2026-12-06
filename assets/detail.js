@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062102";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062110";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -57,11 +57,13 @@ async function main() {
 
     <aside class="edu-note" role="note"><b>For education only.</b> All numbers are based on market data and the unofficial grey-market premium. Profit shown is an estimate, not a tip or investment advice.</aside>
 
+    ${chancePanel(d, det)}
+
     ${steps(tl, d.dates_tba)}
 
     <section class="facts">${facts(d, issue, listing)}</section>
 
-    ${calculator(d, listing)}
+    ${calculator(d, listing, allotment(d, det))}
 
     <section class="grid2" style="margin-bottom:20px">
       <div class="panel"><h3>GMP trend</h3><p class="sub">Premium in ₹, each point is one update of this site</p><div class="chart" id="gmpWrap"><canvas id="gmpChart"></canvas></div></div>
@@ -161,19 +163,41 @@ function kpiPair(k) {
 }
 
 // Profit calculator. Works on the free plan: lot size, price and GMP are enough.
-function calculator(d, listing) {
+function chancePanel(d, det) {
+  const a = allotment(d, det);
+  const cards = a.rows.map((r, n) => `<div class="ch-card${n === 0 ? " main" : ""}">
+      <div class="ch-top"><span>${esc(r.label)}</span><small>${esc(r.range)}</small></div>
+      <b class="ch-pct ch-${chanceTone(r.p)}">${chanceText(r.p)}</b>
+      <em>${r.kind === "prop" ? `gets ~${chanceText(r.p)} of a bid` : oneIn(r.x)}${r.kind === "rough" ? ' · <span class="rough">rough</span>' : ""}</em>
+      <div class="meter ch-${chanceTone(r.p)}"><i style="width:${Math.max(2, Math.round(r.p * 100))}%"></i></div>
+      <p>${r.x === null ? "" : `<span class="num">${fmt(r.x)}×</span> subscribed. `}${esc(r.how)}</p>
+    </div>`).join("");
+  return `<section class="panel chance-panel" style="margin-bottom:20px" aria-labelledby="chT">
+    <div class="ch-head"><div><h3 id="chT">Allotment chances</h3>
+      <p class="sub">${esc(chanceNote(d))}${a.at ? ` · figures from ${esc(a.at)}` : ""}</p></div>
+      <p class="ch-key"><span class="dot up"></span>50%+ <span class="dot mid"></span>10–50% <span class="dot down"></span>under 10%</p></div>
+    ${cards ? `<div class="ch-grid">${cards}</div>` : `<div class="empty" style="padding:18px 0">${bucket(d) === "upcoming" ? esc(chanceNote(d)) : "No subscription figures yet."}</div>`}
+    <p class="sub ch-how"><b>How it is worked out:</b> when a category gets more bids than shares, Retail and HNI shares go by a draw, so the chance is about 1 ÷ times subscribed. An estimate for education only: the registrar's draw decides.</p>
+  </section>`;
+}
+
+function calculator(d, listing, a) {
   const px = issuePx(d), lot = num(d.lot_size);
   if (px === null || lot === null) return "";
   const listed = d.is_listed;
   const perShare = listed ? null : num(d.gmp?.price);
   const lotAmt = px * lot;
-  const rows = [["1 lot", 1]];
-  if (d.type === "SME") rows.push(["2 lots (SME min. retail)", 2]);
+  const rows = [["1 lot", 1, "r"]];
+  if (d.type === "SME") rows.push(["2 lots (SME min. retail)", 2, "r"]);
   else {
     const rMax = Math.max(1, Math.floor(200000 / lotAmt));
     const sMax = Math.max(rMax + 1, Math.floor(1000000 / lotAmt));
-    rows.push(["Retail max (≤ ₹2 L)", rMax], ["Small HNI min", rMax + 1], ["Big HNI min (> ₹10 L)", sMax + 1]);
+    rows.push(["Retail max (≤ ₹2 L)", rMax, "r"], ["Small HNI min", rMax + 1, "h"], ["Big HNI min (> ₹10 L)", sMax + 1, "h"]);
   }
+  const chanceTd = (k) => {
+    const r = k === "r" ? a.retail : a.nii;
+    return `<td class="r num">${r ? `<b class="ch-${chanceTone(r.p)}">${chanceText(r.p)}</b>` : "—"}</td>`;
+  };
   const head = listed
     ? `<th class="r">At listing</th><th class="r">If held till now</th>`
     : `<th class="r">Profit at GMP</th><th class="r hide-sm">Return</th>`;
@@ -195,8 +219,8 @@ function calculator(d, listing) {
       <div class="calc-out"><span>Invest</span><b class="num" id="cInv">${rupee(lotAmt)}</b></div>
       <div class="calc-out"><span>${listed ? "Profit if held" : "Expected profit"}</span><b class="num" id="cPro"></b></div>
     </div>
-    <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r hide-sm">Lots</th><th class="r">Amount</th>${head}</tr></thead>
-    <tbody>${rows.map(([l, n]) => `<tr><td>${l}</td><td class="r num hide-sm">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}</tr>`).join("")}</tbody></table></div>
+    <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r hide-sm">Lots</th><th class="r">Amount</th>${head}<th class="r">Chance</th></tr></thead>
+    <tbody>${rows.map(([l, n, k]) => `<tr><td>${l}</td><td class="r num hide-sm">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}${chanceTd(k)}</tr>`).join("")}</tbody></table></div>
     <p class="sub" style="margin:10px 0 0">Based on today's market value. You get shares only if allotted, and GMP can change before listing. For education only, not a tip or advice.</p>
   </section>`;
 }

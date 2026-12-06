@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=202612062102">
+<link rel="stylesheet" href="assets/style.css?v=202612062110">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f5b73b'/><path d='M7 22l6-7 5 4 7-10' stroke='%2309090b' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 </head>
 <body>
@@ -32,6 +32,18 @@
 
   <aside class="edu-note" role="note"><b>For education only.</b> Every number here comes from market data: exchange figures and the unofficial grey-market premium (GMP). Profit figures are estimates from today's market value, not a promise. This is not a tip, not a buy or sell call, and not investment advice. Read the RHP and do your own research before you apply.</aside>
 
+  <section class="panel chance-panel" id="chances" aria-labelledby="chTitle">
+    <div class="ch-head">
+      <div>
+        <h2 id="chTitle">Allotment chances</h2>
+        <p class="sub">How likely you are to get shares in each live IPO, by investor category. Retail first.</p>
+      </div>
+      <p class="ch-key"><span class="dot up"></span>50%+ <span class="dot mid"></span>10–50% <span class="dot down"></span>under 10%</p>
+    </div>
+    <div class="table-wrap"><table class="mini ch-table" id="chTable"></table></div>
+    <p class="sub ch-how" id="chFoot"></p>
+  </section>
+
   <section class="panel calc home-calc" id="calc" aria-labelledby="calcTitle">
     <h2 id="calcTitle">IPO profit calculator</h2>
     <p class="sub">Pick a company and how many lots you want. See the money you need and the profit at today's grey-market price.</p>
@@ -46,20 +58,8 @@
       </div>
     </div>
     <div class="calc-grid" id="cOut"></div>
+    <div class="calc-chance" id="cChance"></div>
     <p class="sub" id="cNote" style="margin:10px 0 0"></p>
-  </section>
-
-  <section class="grid2">
-    <div class="panel">
-      <h2>Grey-market premium</h2>
-      <p class="sub">Issues not listed yet, GMP as % of upper price band</p>
-      <div class="chart" id="gmpWrap"><canvas id="gmpChart" aria-label="GMP percent by IPO"></canvas></div>
-    </div>
-    <div class="panel">
-      <h2>How recent listings did</h2>
-      <p class="sub">Listing-day gain and gain today, vs issue price</p>
-      <div class="chart" id="listWrap"><canvas id="listChart" aria-label="Listing gains by IPO"></canvas></div>
-    </div>
   </section>
 
   <section class="board">
@@ -74,6 +74,19 @@
     </div>
     <div class="table-wrap"><table id="table"></table></div>
   </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>Grey-market premium</h2>
+      <p class="sub">Issues not listed yet, GMP as % of upper price band</p>
+      <div class="chart" id="gmpWrap"><canvas id="gmpChart" aria-label="GMP percent by IPO"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>How recent listings did</h2>
+      <p class="sub">Listing-day gain and gain today, vs issue price</p>
+      <div class="chart" id="listWrap"><canvas id="listChart" aria-label="Listing gains by IPO"></canvas></div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -84,7 +97,7 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
-<script type="module" src="assets/home.js?v=202612062102"></script>
+<script type="module" src="assets/home.js?v=202612062110"></script>
 <div id="slow" class="slow" hidden>Taking too long? <button onclick="location.reload(true)">Reload</button></div>
 <script>setTimeout(function(){if(!document.body.dataset.ready)document.getElementById("slow").hidden=false},8000)</script>
 </body>
