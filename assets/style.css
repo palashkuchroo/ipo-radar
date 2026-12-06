@@ -184,3 +184,4 @@ footer p { margin: 0; max-width: 70ch; }
   .kpi strong { font-size: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+.chart:has(.empty) { height: auto; }
