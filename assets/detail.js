@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -48,6 +48,8 @@ async function main() {
       </div></div>
       <div class="d-price">${priceBlock}</div>
     </section>
+
+    <aside class="edu-note" role="note"><b>For education only.</b> All numbers are based on market data and the unofficial grey-market premium. Profit shown is an estimate, not a tip or investment advice.</aside>
 
     ${steps(tl, d.dates_tba)}
 
@@ -189,7 +191,7 @@ function calculator(d, listing) {
     </div>
     <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r">Lots</th><th class="r">Amount</th>${head}</tr></thead>
     <tbody>${rows.map(([l, n]) => `<tr><td>${l}</td><td class="r num">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}</tr>`).join("")}</tbody></table></div>
-    <p class="sub" style="margin:10px 0 0">You get shares only if allotted. GMP is unofficial and can change before listing.</p>
+    <p class="sub" style="margin:10px 0 0">Based on today's market value. You get shares only if allotted, and GMP can change before listing. For education only, not a tip or advice.</p>
   </section>`;
 }
 
@@ -224,18 +226,33 @@ function gmpChart(points, d) {
     return;
   }
   const lab = (t) => new Date(t).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", timeZone: "Asia/Kolkata" });
+  const last = pts.length - 1;
+  const col = pts[last].gmp >= pts[0].gmp ? C.up : C.down;
   new Chart($("gmpChart"), {
     type: "line",
+    plugins: [glow, valueLabels],
     data: {
       labels: pts.map((p) => lab(p.t)),
       datasets: [{
-        label: "GMP ₹", data: pts.map((p) => p.gmp), borderColor: C.accent, backgroundColor: "rgba(245,183,59,.12)",
-        fill: true, tension: 0.3, pointRadius: 3, pointBackgroundColor: C.accent, borderWidth: 2,
+        data: pts.map((p) => p.gmp), borderColor: col, backgroundColor: areaFill(col, 0.32),
+        fill: true, tension: 0.38, borderWidth: 2.5, cubicInterpolationMode: "monotone",
+        pointRadius: pts.map((_, i) => (i === last ? 5 : 0)), pointHoverRadius: 6,
+        pointBackgroundColor: col, pointBorderColor: "#09090b", pointBorderWidth: 2,
       }],
     },
     options: {
-      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` ₹${c.raw} (${pct(pts[c.dataIndex].pct)})` } } },
-      scales: { y: { ticks: { callback: (v) => "₹" + v } }, x: { grid: { display: false }, ticks: { maxTicksLimit: 6, maxRotation: 0 } } },
+      layout: { padding: { top: 22, right: 46 } },
+      interaction: { mode: "index", intersect: false },
+      plugins: {
+        legend: { display: false },
+        glow: { color: col.replace(/^#/, "#") + "88", blur: 16 },
+        valueLabels: { format: (v, i) => (i === last ? `₹${fmt(v)}` : ""), color: () => col },
+        tooltip: { callbacks: { label: (c) => [`GMP ₹${c.raw} (${pct(pts[c.dataIndex].pct)})`, `Profit / lot ${money(c.raw * (num(d.lot_size) || 0))}`] } },
+      },
+      scales: {
+        y: { beginAtZero: false, grace: "15%", ticks: { callback: (v) => "₹" + v, maxTicksLimit: 5 } },
+        x: { grid: { display: false }, ticks: { maxTicksLimit: 5, maxRotation: 0 } },
+      },
     },
   });
 }
@@ -253,15 +270,32 @@ function subChart(sum, d) {
   }
   if (!rows.length && num(d.subscription_total) !== null) rows.push(["Total", num(d.subscription_total)]);
   if (!rows.length) { $("subWrap").innerHTML = `<div class="empty">Bidding has not started yet.</div>`; return; }
+  const colOf = (r) => (r[0] === "Total" ? C.accent : r[1] >= 1 ? C.up : C.down);
+  $("subWrap").style.height = Math.max(150, rows.length * 44 + 30) + "px";
   new Chart($("subChart"), {
     type: "bar",
+    plugins: [valueLabels],
     data: {
       labels: rows.map((r) => r[0]),
-      datasets: [{ data: rows.map((r) => r[1]), backgroundColor: rows.map((r) => (r[0] === "Total" ? C.accent : r[1] >= 1 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 44 }],
+      datasets: [{
+        data: rows.map((r) => r[1]),
+        backgroundColor: (ctx) => fade(colOf(rows[ctx.dataIndex]), { horizontal: true, faint: 0.15 })(ctx),
+        hoverBackgroundColor: rows.map(colOf),
+        borderRadius: 999, borderSkipped: false, barThickness: 16,
+      }],
     },
     options: {
-      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` ${fmt(c.raw)}× subscribed` } } },
-      scales: { y: { ticks: { callback: (v) => v + "×" } }, x: { grid: { display: false } } },
+      indexAxis: "y",
+      layout: { padding: { right: 64 } },
+      plugins: {
+        legend: { display: false },
+        valueLabels: { format: (v) => `${fmt(v)}×`, color: (v, i) => colOf(rows[i]) },
+        tooltip: { callbacks: { label: (c) => `${fmt(c.raw)}× subscribed` } },
+      },
+      scales: {
+        x: { display: false, beginAtZero: true },
+        y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 13, weight: "500" } } },
+      },
     },
   });
 }
@@ -281,15 +315,20 @@ function finChart(fin) {
   new Chart($("finChart"), {
     type: "bar",
     data: {
-      labels: order(fin.headers).map((h) => h.replace(/^\d+\s+/, "")),
-      datasets: picked.map((r, i) => ({ label: r.metric, data: order(r.data).map(num), backgroundColor: C.series[i % C.series.length], borderRadius: 3, maxBarThickness: 30 })),
+      labels: order(fin.headers).map((h) => "FY" + String(yearOf(h) || h).slice(-2)),
+      datasets: picked.map((r, i) => {
+        const col = C.series[i % C.series.length];
+        return { label: r.metric, data: order(r.data).map(num), backgroundColor: fade(col, { faint: 0.25 }), hoverBackgroundColor: col, borderRadius: 6, borderSkipped: false, maxBarThickness: 34, categoryPercentage: 0.72, barPercentage: 0.86 };
+      }),
     },
     options: {
-      plugins: { legend: { position: "top", align: "start" }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ₹${fmt(c.raw)} Cr` } } },
-      scales: { y: { ticks: { callback: (v) => "₹" + fmt(v) } }, x: { grid: { display: false } } },
+      interaction: { mode: "index", intersect: false },
+      plugins: { legend: { position: "top", align: "start" }, tooltip: { callbacks: { label: (c) => `${c.dataset.label}: ₹${fmt(c.raw)} Cr` } } },
+      scales: { y: { ticks: { callback: (v) => "₹" + fmt(v), maxTicksLimit: 6 } }, x: { grid: { display: false }, ticks: { color: C.ink, font: { size: 12, weight: "600" } } } },
     },
   });
 }
+
 const yearOf = (h) => { const m = String(h).match(/(19|20)\d\d/); return m ? Number(m[0]) : 0; };
 
 main();
