@@ -321,3 +321,27 @@ main > .grid2:last-child { margin-bottom: 40px; }
   .ch-table td:first-child { max-width: 120px; }
   .ch-key { margin-top: 0; }
 }
+
+/* chance columns inside the companies board */
+#table th.ch-retail { color: var(--accent); }
+#table td.ch-retail { background: rgba(245,183,59,.05); }
+#table td.ch-retail .ch-pct { font-size: 21px; }
+#table td.ch-hni .ch-pct { font-size: 17px; }
+#table td.ch-retail small, #table td.ch-hni small, #table td .ch-none { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+#table td .ch-none { font-size: 12.5px; white-space: normal; max-width: 90px; margin-left: auto; }
+.board .ch-how { margin: 12px 0 0 !important; }
+.board .ch-how .ch-key { display: inline-flex; margin: 0 12px 0 0; vertical-align: 1px; }
+.board .ch-how .ch-key .dot:first-child { margin-left: 0; }
+.board { margin: 24px 0 28px; }
+#table .co small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 230px; }
+#table th, #table td { padding-left: 8px; padding-right: 8px; }
+#table .co { max-width: 250px; }
+#table .co small { max-width: 200px; }
+@media (max-width: 560px) {
+  #table th:first-child, #table td:first-child { position: sticky; left: 0; z-index: 1; background: var(--paper); box-shadow: 1px 0 0 var(--line); }
+  #table .co { min-width: 132px; max-width: 150px; gap: 8px; }
+  #table .co small { display: none; }
+  #table .co .logo, #table .co .mono-logo { width: 26px; height: 26px; }
+  #table .co b { font-size: 13.5px; }
+}
+@media (max-width: 560px) { #table .co .tag { display: none; } #table .co { min-width: 118px; max-width: 128px; } }

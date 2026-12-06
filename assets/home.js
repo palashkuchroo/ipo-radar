@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062110";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062115";
 
 const state = { data: null, tab: null, board: "all", q: "", det: {} };
 const $ = (id) => document.getElementById(id);
@@ -8,9 +8,8 @@ const ORDER = ["open", "upcoming", "closed", "listed"];
 const COLS = {
   live: [
     ["Company", (i) => company(i)],
-    ["Dates", (i) => i.dates_tba ? "TBA" : `<span class="num">${date(i.open_date)} – ${date(i.close_date)}</span>`],
-    ["Price band", (i) => i.price_band ? `<span class="num">₹${esc(i.price_band)}</span>` : "—", "r"],
-    ["Min. invest", (i) => `<span class="num">${rupee(i.min_investment)}</span><br><small class="num" style="color:var(--muted)">${fmt(i.lot_size)} sh</small>`, "r"],
+    ["Dates", (i) => i.dates_tba ? "TBA" : `<span class="num">${dateRange(i.open_date, i.close_date)}</span>`],
+    ["Price / min.", (i) => priceCell(i), "r"],
     ["GMP", (i) => gmpCell(i), "r"],
     ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
     ["Subscribed", (i) => subCell(i), "r"],
@@ -18,11 +17,12 @@ const COLS = {
   closed: [
     ["Company", (i) => company(i)],
     ["Lists on", (i) => `<span class="num">${date(i.listing_date)}</span>`],
-    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span>`, "r"],
-    ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
+    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span><br><small class="num" style="color:var(--muted)">${crore(i.issue_size)}</small>`, "r"],
     ["GMP", (i) => gmpCell(i), "r"],
     ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
     ["Subscribed", (i) => subCell(i), "r"],
+    ["Retail chance", (i) => chanceCell(allot(i).retail, i), "r ch-retail"],
+    ["HNI chance", (i) => chanceCell(allot(i).nii, i), "r ch-hni"],
   ],
   listed: [
     ["Company", (i) => company(i)],
@@ -34,7 +34,19 @@ const COLS = {
     ["Profit / lot now", (i) => profitCell(nowLotProfit(i), i, "if held"), "r"],
   ],
 };
-COLS.open = COLS.upcoming = COLS.live;
+COLS.upcoming = COLS.live;
+// Open issues: live columns + allotment chance, Retail first.
+COLS.open = [...COLS.live, COLS.closed[6], COLS.closed[7]];
+
+// "3–7 Dec" when both days are in one month, else "29 Nov – 3 Dec".
+function dateRange(a, b) {
+  if (!a || !b) return `${date(a)} – ${date(b)}`;
+  return a.slice(0, 7) === b.slice(0, 7) ? `${+a.slice(8, 10)}–${date(b)}` : `${date(a)} – ${date(b)}`;
+}
+const allot = (i) => allotment(i, state.det[i.slug]);
+function priceCell(i) {
+  return `${i.price_band ? `<span class="num">₹${esc(i.price_band)}</span>` : "—"}<br><small class="num" style="color:var(--muted)">min ${rupee(i.min_investment)} · ${fmt(i.lot_size)} sh</small>`;
+}
 
 function company(i) {
   const meta = [i.sector, i.industry].filter(Boolean).join(" · ");
@@ -53,7 +65,7 @@ let maxSub = 1;
 function subCell(i) {
   const s = num(i.subscription_total);
   if (s === null) return `<span class="num" style="color:var(--muted)">—</span>`;
-  const w = Math.max(3, Math.round((Math.log10(1 + s) / Math.log10(1 + maxSub)) * 60));
+  const w = Math.max(3, Math.round((Math.log10(1 + s) / Math.log10(1 + maxSub)) * 44));
   return `<span class="bar" style="width:${w}px"></span><span class="num">${times(s)}</span>`;
 }
 
@@ -83,6 +95,7 @@ function renderTable() {
     ? rows.map((i) => `<tr class="row" tabindex="0" data-s="${esc(i.slug)}">${cols.map(([, f, c]) => `<td class="${c || ""}">${f(i)}</td>`).join("")}</tr>`).join("")
     : `<tr><td colspan="${cols.length}" class="empty">No ${BUCKET_LABEL[state.tab].toLowerCase()} issues${state.q ? " match your search" : ""}.</td></tr>`;
   $("table").innerHTML = head + `<tbody>${body}</tbody>`;
+  renderChanceFoot();
 }
 
 function renderKPIs() {
@@ -198,8 +211,7 @@ function renderCharts() {
   }
 }
 
-// ---- Allotment chances (top panel) ----
-const live = () => state.data.ipos.filter((i) => ["open", "closed"].includes(bucket(i)));
+// ---- Allotment chances (columns in the board) ----
 
 // Detail files carry the split by category. Fetch them for live issues only.
 async function loadDetails() {
@@ -217,24 +229,13 @@ function chanceCell(r, i) {
   return `<b class="ch-pct ch-${chanceTone(r.p)}">${chanceText(r.p)}</b>${t}`;
 }
 
-function renderChances() {
-  const rank = { open: 0, closed: 1 };
-  const rows = live().map((i) => ({ i, a: allotment(i, state.det[i.slug]) }))
-    .sort((x, y) => rank[bucket(x.i)] - rank[bucket(y.i)] || (y.a.retail?.p ?? -1) - (x.a.retail?.p ?? -1));
-  const up = state.data.ipos.filter((i) => bucket(i) === "upcoming").length;
-  if (!rows.length) {
-    $("chTable").innerHTML = `<tbody><tr><td class="empty">No IPO is open right now.${up ? ` ${up} upcoming: chances show once they open.` : ""}</td></tr></tbody>`;
-  } else {
-    $("chTable").innerHTML = `<thead><tr><th>Company</th><th class="r ch-retail-h">Retail</th><th class="r">HNI / NII</th><th class="r hide-sm">QIB</th><th class="r hide-sm">Subscribed</th></tr></thead><tbody>` +
-      rows.map(({ i, a }) => `<tr class="row" data-s="${esc(i.slug)}" tabindex="0">
-        <td><div class="ch-co">${logo(i)}<div><b>${esc(i.display_name || i.name)}</b><small><span class="status ${bucket(i)}">${bucket(i) === "open" ? "Open" : "Closed"}</span> ${esc(i.type)}${a.at ? `<span class="hide-sm">· ${esc(a.at)}</span>` : ""}</small></div></div></td>
-        <td class="r ch-retail">${chanceCell(a.retail, i)}</td>
-        <td class="r">${chanceCell(a.nii, i)}</td>
-        <td class="r hide-sm">${chanceCell(a.rows.find((r) => r.key === "qib"), i)}</td>
-        <td class="r hide-sm num">${times(i.subscription_total)}</td>
-      </tr>`).join("") + "</tbody>";
-  }
-  $("chFoot").innerHTML = `<b>How it is worked out:</b> when a category gets more bids than shares, Retail and HNI shares go by a draw, so the chance is about 1 ÷ times subscribed. In Retail, more lots do not raise the chance; each PAN is one entry. Open issues can still change before bidding closes.${up ? ` ${up} upcoming issues show chances once they open.` : ""} An estimate for education only: the registrar's draw decides.`;
+// Note under the board: how chances are worked out.
+function renderChanceFoot() {
+  const show = state.tab === "open" || state.tab === "closed";
+  $("chFoot").hidden = !show;
+  if (!show) return;
+  const n = filtered().filter((i) => bucket(i) === state.tab && allot(i).rough).length;
+  $("chFoot").innerHTML = `<span class="ch-key"><span class="dot up"></span>50%+ <span class="dot mid"></span>10–50% <span class="dot down"></span>under 10%</span><b>Allotment chance:</b> when a category gets more bids than shares, Retail and HNI shares go by a draw, so the chance is about 1 ÷ times subscribed. In Retail, more lots do not raise the chance; each PAN is one entry.${n ? " <span class=\"rough\">rough</span> = the data has no split by category yet, so the overall figure is used." : ""} ${state.tab === "open" ? "Open issues can still change before bidding closes. " : ""}An estimate for education only: the registrar\u2019s draw decides.`;
 }
 
 const go = (slug) => (location.href = "ipo.html?s=" + encodeURIComponent(slug));
@@ -304,8 +305,6 @@ function wire() {
     renderTabs(); renderTable();
   });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; renderTabs(); renderTable(); });
-  $("chTable").addEventListener("click", (e) => { const r = e.target.closest("tr.row"); if (r) go(r.dataset.s); });
-  $("chTable").addEventListener("keydown", (e) => { const r = e.target.closest("tr.row"); if (r && e.key === "Enter") go(r.dataset.s); });
   $("table").addEventListener("click", (e) => { const r = e.target.closest("tr.row"); if (r) go(r.dataset.s); });
   $("table").addEventListener("keydown", (e) => { const r = e.target.closest("tr.row"); if (r && e.key === "Enter") go(r.dataset.s); });
 }
@@ -328,17 +327,17 @@ async function main() {
   const hash = location.hash.slice(1);
   state.tab = ORDER.includes(hash) ? hash : ORDER.find((b) => counts[b]) || "open";
 
-  renderChances(); renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions(); wire();
+  renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions(); wire();
   // Category split comes from the detail files; redraw once they are in.
-  loadDetails().then(() => { renderChances(); renderCalc(); });
+  loadDetails().then(() => { renderTable(); renderCalc(); });
 
   // Live: pick up new data without a page reload.
   autoRefresh(() => state.data.updated_at, (fresh) => {
     state.data = fresh;
     $("stamp").textContent = when(fresh.updated_at);
     state.det = {};
-    renderChances(); renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions();
-    loadDetails().then(() => { renderChances(); renderCalc(); });
+    renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions();
+    loadDetails().then(() => { renderTable(); renderCalc(); });
   });
 }
 main();
