@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062044";
 
 const state = { data: null, tab: null, board: "all", q: "" };
 const $ = (id) => document.getElementById(id);
@@ -273,6 +273,7 @@ async function main() {
     return;
   }
   const d = state.data;
+  document.body.dataset.ready = "1";
   $("banner").innerHTML = demoBanner(d);
   $("stamp").textContent = when(d.updated_at);
   const ageH = (Date.now() - new Date(d.updated_at)) / 3600e3;

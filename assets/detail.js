@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062044";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -9,11 +9,17 @@ async function main() {
   const main = $("main");
   if (!slug) { main.innerHTML = `<div class="loading">No IPO picked. <a href="./">See all IPOs</a></div>`; return; }
 
-  let list, hist = {}, det = null;
-  try { list = await getJSON("data/ipos.json"); }
-  catch { main.innerHTML = `<div class="loading">Could not load data.</div>`; return; }
-  try { hist = await getJSON("data/history.json"); } catch {}
-  try { det = await getJSON(`data/details/${encodeURIComponent(slug)}.json`); } catch {}
+  // All three files at once, not one after another.
+  const [l, h, dt] = await Promise.allSettled([
+    getJSON("data/ipos.json"),
+    getJSON("data/history.json"),
+    getJSON(`data/details/${encodeURIComponent(slug)}.json`),
+  ]);
+  if (l.status !== "fulfilled") { main.innerHTML = `<div class="loading">Could not load data. <a href="">Try again</a></div>`; return; }
+  const list = l.value;
+  const hist = h.status === "fulfilled" ? h.value : {};
+  const det = dt.status === "fulfilled" ? dt.value : null;
+  document.body.dataset.ready = "1";
 
   const row = list.ipos.find((i) => i.slug === slug);
   if (!row && !det) { main.innerHTML = `<div class="loading">This IPO is not in the last 3 months of data. <a href="./">See all IPOs</a></div>`; return; }
@@ -115,7 +121,7 @@ function facts(d, issue, listing) {
 }
 
 function companyBlocks(company, det) {
-  if (!det) return `<div class="locked">Company details for this issue are not fetched yet. The next scheduled update pulls them in.</div>`;
+  if (!det) return `<div class="locked">Company profile, financials and ratios for this issue are not on the free data plan. Dates, price, GMP, subscription and profit per lot above are live.</div>`;
   if (!company) return `<div class="locked"><b>Company financials, KPIs, strengths and risks</b> need the IPO Guru <b>Basic</b> plan (₹99/month). On the free plan this page shows dates, price, GMP and subscription only.</div>`;
 
   const kpis = (company.kpis || []).map(kpiPair).filter(Boolean);
@@ -170,15 +176,15 @@ function calculator(d, listing) {
   }
   const head = listed
     ? `<th class="r">At listing</th><th class="r">If held till now</th>`
-    : `<th class="r">Profit at GMP</th><th class="r">Return</th>`;
+    : `<th class="r">Profit at GMP</th><th class="r hide-sm">Return</th>`;
   const cells = (n) => {
     if (listed) {
       const a = listLotProfit({ ...d, ...listing }), b = nowLotProfit({ ...d, ...listing });
       return `<td class="r num ${tone(a)}-t">${a === null ? "—" : money(a * n)}</td><td class="r num ${tone(b)}-t">${b === null ? "—" : money(b * n)}</td>`;
     }
     return perShare === null
-      ? `<td class="r num">—</td><td class="r num">—</td>`
-      : `<td class="r num ${tone(perShare)}-t"><b>${money(perShare * lot * n)}</b></td><td class="r num">${pct((perShare / px) * 100)}</td>`;
+      ? `<td class="r num">—</td><td class="r num hide-sm">—</td>`
+      : `<td class="r num ${tone(perShare)}-t"><b>${money(perShare * lot * n)}</b></td><td class="r num hide-sm">${pct((perShare / px) * 100)}</td>`;
   };
   return `<section class="panel calc" style="margin-bottom:20px">
     <h3>Profit per lot</h3>
@@ -189,8 +195,8 @@ function calculator(d, listing) {
       <div class="calc-out"><span>Invest</span><b class="num" id="cInv">${rupee(lotAmt)}</b></div>
       <div class="calc-out"><span>${listed ? "Profit if held" : "Expected profit"}</span><b class="num" id="cPro"></b></div>
     </div>
-    <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r">Lots</th><th class="r">Amount</th>${head}</tr></thead>
-    <tbody>${rows.map(([l, n]) => `<tr><td>${l}</td><td class="r num">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}</tr>`).join("")}</tbody></table></div>
+    <div class="table-wrap"><table class="mini"><thead><tr><th>Application</th><th class="r hide-sm">Lots</th><th class="r">Amount</th>${head}</tr></thead>
+    <tbody>${rows.map(([l, n]) => `<tr><td>${l}</td><td class="r num hide-sm">${n}</td><td class="r num">${rupee(lotAmt * n)}</td>${cells(n)}</tr>`).join("")}</tbody></table></div>
     <p class="sub" style="margin:10px 0 0">Based on today's market value. You get shares only if allotted, and GMP can change before listing. For education only, not a tip or advice.</p>
   </section>`;
 }
