@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:19:00.917Z",
+ "plan": "free",
+ "data": {
+  "slug": "yogiraj-powertech-sme-ipo",
+  "name": "Yogiraj Powertech",
+  "display_name": "Yogiraj Powertech",
+  "type": "SME",
+  "sub_type": "NSE SME",
+  "sector": "Construction",
+  "industry": "Civil Construction",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/yogiraj-powertech-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-07",
+   "close_date": "2026-12-09",
+   "allotment_date": "2026-12-10",
+   "refund_date": "2026-12-11",
+   "credit_to_demat_date": "2026-12-11",
+   "listing_date": "2026-12-14"
+  },
+  "issue": {
+   "issue_size": "52.73",
+   "issue_price": "81",
+   "price_band": "81",
+   "price_min": 81,
+   "price_max": 81,
+   "face_value": "10",
+   "lot_size": 1600,
+   "min_investment": 129600,
+   "sale_type": "Fresh capital only",
+   "listing_on": "NSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "8",
+   "percentage": "9.88",
+   "kostak": null,
+   "subject_to_sauda": "4900",
+   "estimated_listing_price": 89,
+   "updated_at": "2026-12-06T20:18:07.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}

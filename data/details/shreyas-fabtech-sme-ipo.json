@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:20:04.320Z",
+ "plan": "free",
+ "data": {
+  "slug": "shreyas-fabtech-sme-ipo",
+  "name": "Shreyas Fabtech",
+  "display_name": "Shreyas Fabtech",
+  "type": "SME",
+  "sub_type": "NSE SME",
+  "sector": "Capital Goods",
+  "industry": "Iron & Steel Products",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/shreyas-fabtech-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-07",
+   "close_date": "2026-12-09",
+   "allotment_date": "2026-12-10",
+   "refund_date": "2026-12-11",
+   "credit_to_demat_date": "2026-12-11",
+   "listing_date": "2026-12-14"
+  },
+  "issue": {
+   "issue_size": "40.4",
+   "issue_price": "70",
+   "price_band": "66-70",
+   "price_min": 66,
+   "price_max": 70,
+   "face_value": "10",
+   "lot_size": 2000,
+   "min_investment": 140000,
+   "sale_type": "Fresh capital only",
+   "listing_on": "NSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "2",
+   "percentage": "2.86",
+   "kostak": null,
+   "subject_to_sauda": "3000",
+   "estimated_listing_price": 72,
+   "updated_at": "2026-12-06T20:18:07.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
