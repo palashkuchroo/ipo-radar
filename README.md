@@ -2,8 +2,10 @@
 
 A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE), hosted free on GitHub Pages.
 
-- **Home:** every open, upcoming, closed and recently listed IPO. GMP, price band, lot size, minimum investment, issue size, subscription. Charts for grey-market premium and listing gains.
-- **IPO page** (`ipo.html?s=<slug>`): timeline, all issue numbers, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
+- **Home:** every open, upcoming, closed and recently listed IPO. GMP, **profit per lot**, price band, lot size, minimum investment, subscription. Charts for grey-market premium and listing gains.
+- **Profit per lot:** GMP × lot size for live issues; real profit at listing and today for listed ones. A calculator on each IPO page shows profit for any number of lots.
+- **Live:** open pages re-check the data every 5 minutes and update by themselves.
+- **IPO page** (`ipo.html?s=<slug>`): timeline, all issue numbers, profit calculator, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
 - **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. Pages redeploys by itself.
 
 Data comes from the [IPO Guru API](https://www.ipoguru.in/ipo-gmp-details-developer-api). The site credits it on every page, as their terms ask.
