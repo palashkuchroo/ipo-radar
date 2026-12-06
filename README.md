@@ -1,0 +1,65 @@
+# IPO Radar
+
+A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE), hosted free on GitHub Pages.
+
+- **Home:** every open, upcoming, closed and recently listed IPO. GMP, price band, lot size, minimum investment, issue size, subscription. Charts for grey-market premium and listing gains.
+- **IPO page** (`ipo.html?s=<slug>`): timeline, all issue numbers, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
+- **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. Pages redeploys by itself.
+
+Data comes from the [IPO Guru API](https://www.ipoguru.in/ipo-gmp-details-developer-api). The site credits it on every page, as their terms ask.
+
+## Stack
+
+Plain HTML, CSS and JavaScript. Chart.js from a CDN. Node 20 script for the updater. No build step, no dependencies.
+
+## Go live
+
+1. Get a free API key: email info@ipoguru.in (subject "API Plan Request") or sign up at ipoguru.in/developer/login.
+2. In the repo: **Settings → Secrets and variables → Actions → New repository secret**, name `IPOGURU_API_KEY`.
+3. **Settings → Pages →** Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
+4. **Actions → Update IPO data → Run workflow** once. After that it runs on its own.
+
+The first real run replaces the demo data. The yellow "Demo data" banner goes away by itself.
+
+### Plans
+
+| Plan | Cost | What you get here |
+|---|---|---|
+| Free | ₹0 | IPO list, dates, price, GMP, total subscription. 10 calls a day. |
+| Basic | ₹99/month | + company financials, ratios, strengths/risks, lot calculator |
+| Standard | ₹299/month | + more calls a day (set repo variable `MAX_CALLS`, e.g. 20) |
+
+On the free plan each run uses 5 calls (1 list + 4 IPO details), so 2 runs a day fit the quota. The GMP trend chart is built by this site from its own runs, so it works on the free plan too.
+
+## Run locally
+
+```bash
+python3 -m http.server 4900      # open http://localhost:4900
+node scripts/demo.mjs            # rebuild the made-up demo data
+IPOGURU_API_KEY=xxx node scripts/update.mjs   # pull real data
+```
+
+Open it over http. Opening `index.html` as a file blocks the data fetch.
+
+## Layout
+
+```
+index.html            home: board + charts
+ipo.html              one IPO
+assets/common.js      number/date helpers, chart theme
+assets/home.js        home page
+assets/detail.js      IPO page
+assets/style.css
+data/ipos.json        IPO list (written by the updater)
+data/details/*.json   one file per IPO
+data/history.json     GMP + subscription points, one per run
+scripts/update.mjs    updater (runs in GitHub Actions)
+scripts/demo.mjs      demo data
+.github/workflows/update.yml
+```
+
+## Status
+
+- Site, charts, updater and workflow done and tested with demo data.
+- Real API not tested yet (needs a key). Field names follow the published v2 docs.
+- GMP is unofficial grey-market data. Nothing here is investment advice.
