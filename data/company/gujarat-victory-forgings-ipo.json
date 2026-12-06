@@ -1,0 +1,115 @@
+{
+ "slug": "gujarat-victory-forgings-ipo",
+ "fetched_at": "2026-12-06T21:42:05.562Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Gujarat Victory Forgings Ltd manufactures non‑ferrous metal products by processing and recycling copper scrap. It supplies high‑purity copper cathodes, copper‑related products and master copper alloys to power, EV, construction and renewable‑energy customers.",
+  "business": [
+   "High‑purity copper cathodes (99.96‑99.99% Cu)",
+   "Copper tubes, pipes, ingots, busbars, rods and coils",
+   "Master copper alloys (arsenic, phosphorus, nickel, chromium‑zirconium, silicon)",
+   "Brass tubes and pipes",
+   "Recycling of non‑ferrous metal scrap"
+  ],
+  "founded": "1990",
+  "location": "Vadodara, Gujarat",
+  "promoters": "Vijendrakumar Bishamber Gupta, Manjuben Vijendrakumar Gupta, Rahul Vijendra Agrawal",
+  "promoter_holding_pre": 67.47,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 98.8,
+   "ofs_cr": 182.4
+  },
+  "objects": [
+   {
+    "purpose": "Financing capital expenditure for expansion of Unit III (increase copper cathode capacity)",
+    "amount_cr": null
+   },
+   {
+    "purpose": "Pre‑payment / scheduled repayment of outstanding borrowings",
+    "amount_cr": null
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Expansion of existing Unit III at Vadodara to raise copper‑cathode capacity",
+   "Procurement and recycling of copper wire and PVC‑cable scrap for sustainable copper extraction",
+   "Diversification of product portfolio into additional copper alloys",
+   "Geographical expansion to increase presence beyond western India",
+   "Strengthening renewable‑energy powered manufacturing facilities",
+   "Potential new plant or capacity addition (as outlined in growth strategy)"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 511.151,
+     "pat": 9.305,
+     "ebitda": 15.339,
+     "net_worth": 64.324,
+     "total_debt": 25.496,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 607.65,
+     "pat": 20.375,
+     "ebitda": 28.379,
+     "net_worth": 87.009,
+     "total_debt": 26.732,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 816.985,
+     "pat": 49.923,
+     "ebitda": 55.295,
+     "net_worth": 134.254,
+     "total_debt": 40.857,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 1124,
+  "strengths": [
+   "Proven track record of sustained profitability",
+   "Diversified customer base across multiple end‑use industries",
+   "Broad supplier network and operational flexibility",
+   "Varied product portfolio covering cathodes, alloys and related products",
+   "Renewable‑energy powered manufacturing infrastructure"
+  ],
+  "risks": [
+   "Dependence on quality copper scrap sourcing and import regulations",
+   "Revenue concentration in copper cathodes",
+   "Reliance on a few key customers for a large share of revenue",
+   "Supplier relationship risks due to lack of long‑term contracts",
+   "Geographical revenue concentration in western India"
+  ],
+  "sources": [
+   {
+    "title": "Gujarat Victory Forgings Limited – Abridged Prospectus (RHP)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Gujarat%20Victory%20Forgings%20Limited%20AP_p.pdf"
+   },
+   {
+    "title": "Gujarat Victory Forgings IPO to open on December 7; price band fixed at Rs 142–152",
+    "url": "https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-ipo-to-open-on-december-7-price-band-fixed-at-rs-142-152-14093588.html"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

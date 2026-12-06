@@ -1,0 +1,111 @@
+{
+ "slug": "tmc-transformers-india-ipo",
+ "fetched_at": "2026-12-06T21:43:42.603Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "TMC Transformers India Limited designs, manufactures and supplies a wide range of power and distribution transformers for sectors such as railways, renewable energy, metro, utilities and industrial customers.",
+  "business": [
+   "Oil‑filled transformers up to 160 MVA / 220 kV",
+   "Dry‑type transformers up to 20 MVA / 36 kV",
+   "Cast resin (CSS) transformers up to 3 MVA / 36 kV",
+   "Traction, auto, furnace and inverter‑duty transformers",
+   "CRGO processing and backward‑integrated component manufacturing"
+  ],
+  "founded": "2009",
+  "location": "Vadodara, Gujarat",
+  "promoters": "Hriday Narayan R Shukla",
+  "promoter_holding_pre": 84.06,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 549.79,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Funding capital expenditure towards setting up the proposed facility",
+    "amount_cr": 231.78
+   },
+   {
+    "purpose": "Part funding of incremental working capital requirements",
+    "amount_cr": 165.95
+   }
+  ],
+  "projects": [
+   "Greenfield facility to expand into extra‑high‑voltage (EHV) transformer segment",
+   "Backward integration of transformer components (radiators, PICC, copper, tanks)",
+   "Expansion of CRGO processing capacity",
+   "Order book of ₹6,734.18 million indicating strong pipeline",
+   "Export expansion to USA, Nigeria, Middle East, Europe and Australia",
+   "Capacity utilisation improvements across manufacturing facilities"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 247.525,
+     "pat": 15.099,
+     "ebitda": 22.385,
+     "net_worth": 55.419,
+     "total_debt": 22.862,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 271.685,
+     "pat": 46.645,
+     "ebitda": 66.692,
+     "net_worth": 102.042,
+     "total_debt": 20.697,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 417.235,
+     "pat": 95.712,
+     "ebitda": 133.053,
+     "net_worth": 205.331,
+     "total_debt": 117.417,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Established transformer manufacturer with transition to higher MVA/kV classes",
+   "Proven track record in railway sector with RDSO approvals",
+   "In‑house design, engineering and testing infrastructure",
+   "Integrated manufacturing with backward‑integrated CRGO processing",
+   "Strong revenue growth and profitability with visible order book"
+  ],
+  "risks": [
+   "High dependence on railway sector sales (≈42% of revenue in FY26)",
+   "Revenue concentration: top 10 customers contribute >74% of revenue",
+   "Reliance on top 10 suppliers for raw materials (≈80% of COGS)",
+   "Potential delays in statutory dues and regulatory compliance",
+   "Risk of non‑compliance with Companies Act leading to penalties"
+  ],
+  "sources": [
+   {
+    "title": "SEBI – TMC Transformers India Limited – Draft Abridged Prospectus (DRHP)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/jul-2026/TMC%20Transformers%20India%20Limited%20-%20Abri_p.pdf"
+   },
+   {
+    "title": "Tmc Transformers (India) Ltd. Files DRHP: Check Issue Size and Key Details – Chittorgarh",
+    "url": "https://www.chittorgarh.com/news-detail/ipo-news/upcoming-ipo/tmc-transformers-india-ipo/1071/"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/jul-2026/tmc-transformers-india-limited-drhp_102680.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Market cap from the AI looked wrong and was left out.",
+  "checks": []
+ }
+}

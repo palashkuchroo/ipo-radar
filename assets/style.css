@@ -385,3 +385,4 @@ main > .grid2:last-child { margin-bottom: 40px; }
   .pl b { font-size: 28px; }
 }
 table.kv { width: 100%; table-layout: fixed; } table.kv td { white-space: normal; word-break: break-word; } table.kv td.r { width: 55%; }
+.hc-warn { margin: 6px 0 12px; padding: 10px 12px; border-radius: var(--r); background: var(--down-bg); color: var(--ink-2); font-size: 13px; border: 1px solid rgba(255,92,82,.35); } .hc-warn b { color: var(--down); }

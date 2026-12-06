@@ -1,6 +1,6 @@
 // Company facts gathered by AI (data/company/<slug>.json) and a plain health check.
 // The health check shows facts with a colour each. It never says buy, apply, sell or hold.
-import { num, fmt, esc, dateLong, C, valueLabels } from "./common.js?v=202612062129";
+import { num, fmt, esc, dateLong, C, valueLabels } from "./common.js?v=202612062201";
 
 const cr = (v) => (num(v) === null ? "—" : `${num(v) < 0 ? "−" : ""}₹${fmt(Math.abs(Math.round(num(v) * 100) / 100))} Cr`);
 const pc = (v, d = 1) => (v === null || !Number.isFinite(v) ? "—" : `${v > 0 ? "+" : ""}${v.toFixed(d)}%`);
@@ -60,8 +60,10 @@ export function healthChecks(c, d, alloc) {
     const roe = (num(last.pat) / num(last.net_worth)) * 100;
     now.push(check("Return on equity (ROE)", plain(roe), band(roe, 15, 8), "Profit for each ₹100 of the owners' money."));
   }
-  if (num(c.market_cap_cr) > 0 && last && num(last.pat) > 0) {
-    const pe = num(c.market_cap_cr) / num(last.pat);
+  const mc = num(c.market_cap_cr), size = num(d.issue_size);
+  const mcOk = mc > 0 && (!size || (mc >= size && mc <= size * 25));
+  if (mcOk && last && num(last.pat) > 0 && mc / num(last.pat) >= 2 && mc / num(last.pat) <= 150) {
+    const pe = mc / num(last.pat);
     now.push(check("Price vs profit (P/E)", `${pe.toFixed(1)}× at the upper price band`, "flat",
       "What you pay for each ₹1 of yearly profit. Compare it with listed companies in the same business."));
   }
@@ -146,6 +148,7 @@ export function snapshot(doc, d, alloc) {
     <div class="ch-head"><div><h3 id="hcT">Company health check</h3>
       <p class="sub">Facts from the offer document, each marked good, watch or weak. ${aiLine(doc)}</p></div>
       <p class="ch-key"><span class="dot up"></span>${count("up")} good <span class="dot mid"></span>${count("mid")} watch <span class="dot down"></span>${count("down")} weak</p></div>
+    ${c.checks?.length ? `<div class="hc-warn"><b>Check this data:</b> ${c.checks.map(esc).join(" ")}</div>` : ""}
     <div class="hc-top">${head}</div>
     ${now.length ? `<h4 class="hc-h">Right now</h4><div class="hc-list">${checkRows(now)}</div>` : ""}
     ${long.length ? `<h4 class="hc-h">For the long term</h4><div class="hc-list">${checkRows(long)}</div>` : ""}

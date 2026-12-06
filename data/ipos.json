@@ -42,7 +42,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/veritas-finance-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "incred-holdings-ipo",
@@ -83,7 +84,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/incred-holdings-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sobo-films-holdings-sme-ipo",
@@ -124,7 +126,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/sobo-films-holdings-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "aditya-creative-ornaments-sme-ipo",
@@ -165,7 +168,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/aditya-creative-ornaments-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "mehta-hitech-industries-ipo",
@@ -206,7 +210,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/mehta-hitech-industries-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "milestone-gears-ipo",
@@ -247,7 +252,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/milestone-gears-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "mother-agri-food-sme-ipo",
@@ -288,7 +294,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "gujarat-victory-forgings-ipo",
@@ -329,7 +336,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/gujarat-victory-forgings-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": true
   },
   {
    "slug": "yogiraj-powertech-sme-ipo",
@@ -370,7 +378,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "shreyas-fabtech-sme-ipo",
@@ -411,7 +420,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "cloud-interiors-sme-ipo",
@@ -452,7 +462,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/cloud-interiors-sme-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "tmc-transformers-india-ipo",
@@ -493,7 +504,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": true
   },
   {
    "slug": "travelstack-tech-ipo",
@@ -534,7 +546,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/travelstack-tech-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "integris-medtech-ipo",
@@ -575,7 +588,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/integris-medtech-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "shree-balajee-tapes-packaging-sme-ipo",
@@ -616,7 +630,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/shree-balajee-tapes-packaging-sme-ipo",
-   "has_details": true
+   "has_details": true,
+   "has_company": false
   },
   {
    "slug": "encube-ethicals-ipo",
@@ -657,7 +672,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/encube-ethicals-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vishwas-refoils-consumer-sme-ipo",
@@ -698,7 +714,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/vishwas-refoils-consumer-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "swara-baby-products-ipo",
@@ -739,7 +756,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/swara-baby-products-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "monomark-engineering-india-ipo",
@@ -780,7 +798,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/monomark-engineering-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "matangi-rubber-ipo",
@@ -821,7 +840,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/matangi-rubber-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "a-j-packaging-sme-ipo",
@@ -862,7 +882,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/a-j-packaging-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "airpro-technology-india-sme-ipo",
@@ -903,7 +924,8 @@
    "cmp": "100.20",
    "current_gain_percent": 1.21,
    "web_url": "https://www.ipoguru.in/ipo/airpro-technology-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "foodlink-fb-holdings-india-ipo",
@@ -944,7 +966,8 @@
    "cmp": "191.86",
    "current_gain_percent": 0.45,
    "web_url": "https://www.ipoguru.in/ipo/foodlink-fb-holdings-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shree-siddhivinayak-greentech-industries-sme-ipo",
@@ -985,7 +1008,8 @@
    "cmp": "120.95",
    "current_gain_percent": -14.82,
    "web_url": "https://www.ipoguru.in/ipo/shree-siddhivinayak-greentech-industries-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "mahanadi-coalfields-ipo",
@@ -1026,7 +1050,8 @@
    "cmp": "135.10",
    "current_gain_percent": -0.66,
    "web_url": "https://www.ipoguru.in/ipo/mahanadi-coalfields-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "watrana-rentals-sme-ipo",
@@ -1067,7 +1092,8 @@
    "cmp": "244.05",
    "current_gain_percent": -0.39,
    "web_url": "https://www.ipoguru.in/ipo/watrana-rentals-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "crystal-crop-protection-ipo",
@@ -1108,7 +1134,8 @@
    "cmp": "255.23",
    "current_gain_percent": -6.17,
    "web_url": "https://www.ipoguru.in/ipo/crystal-crop-protection-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vedant-poly-fabs-sme-ipo",
@@ -1149,7 +1176,8 @@
    "cmp": "35.30",
    "current_gain_percent": -62.45,
    "web_url": "https://www.ipoguru.in/ipo/vedant-poly-fabs-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "johnsoncab-electricals-sme-ipo",
@@ -1190,7 +1218,8 @@
    "cmp": "279.15",
    "current_gain_percent": 39.58,
    "web_url": "https://www.ipoguru.in/ipo/johnsoncab-electricals-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "hgs-india-sme-ipo",
@@ -1231,7 +1260,8 @@
    "cmp": "176.55",
    "current_gain_percent": 47.13,
    "web_url": "https://www.ipoguru.in/ipo/hgs-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "maxwell-engineering-solutions-sme-ipo",
@@ -1272,7 +1302,8 @@
    "cmp": "343.85",
    "current_gain_percent": 117.63,
    "web_url": "https://www.ipoguru.in/ipo/maxwell-engineering-solutions-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vectras-enprocon-sme-ipo",
@@ -1313,7 +1344,8 @@
    "cmp": "107.50",
    "current_gain_percent": 2.38,
    "web_url": "https://www.ipoguru.in/ipo/vectras-enprocon-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "bombay-coated-and-special-steels-ipo",
@@ -1354,7 +1386,8 @@
    "cmp": "81.95",
    "current_gain_percent": -0.06,
    "web_url": "https://www.ipoguru.in/ipo/bombay-coated-and-special-steels-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "antala-industries-sme-ipo",
@@ -1395,7 +1428,8 @@
    "cmp": "29.01",
    "current_gain_percent": -56.05,
    "web_url": "https://www.ipoguru.in/ipo/antala-industries-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "mksons-fine-jewels-ipo",
@@ -1436,7 +1470,8 @@
    "cmp": "160.50",
    "current_gain_percent": -0.93,
    "web_url": "https://www.ipoguru.in/ipo/mksons-fine-jewels-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "ajwa-projects-sme-ipo",
@@ -1477,7 +1512,8 @@
    "cmp": "60.90",
    "current_gain_percent": -70,
    "web_url": "https://www.ipoguru.in/ipo/ajwa-projects-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "carver-roboweld-sme-ipo",
@@ -1518,7 +1554,8 @@
    "cmp": "111.65",
    "current_gain_percent": 39.56,
    "web_url": "https://www.ipoguru.in/ipo/carver-roboweld-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sfc-environmental-technologies-ipo",
@@ -1559,7 +1596,8 @@
    "cmp": "459.55",
    "current_gain_percent": 39.26,
    "web_url": "https://www.ipoguru.in/ipo/sfc-environmental-technologies-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "bls-polymers-ipo",
@@ -1600,7 +1638,8 @@
    "cmp": "299.80",
    "current_gain_percent": 99.87,
    "web_url": "https://www.ipoguru.in/ipo/bls-polymers-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "wiscon-industries-sme-ipo",
@@ -1641,7 +1680,8 @@
    "cmp": "231.65",
    "current_gain_percent": 13.55,
    "web_url": "https://www.ipoguru.in/ipo/wiscon-industries-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "eaaa-india-alternatives-ipo",
@@ -1682,7 +1722,8 @@
    "cmp": "1970.70",
    "current_gain_percent": 18.36,
    "web_url": "https://www.ipoguru.in/ipo/eaaa-india-alternatives-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "core4-engineers-sme-ipo",
@@ -1723,7 +1764,8 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/core4-engineers-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "jio-platforms-ipo",
@@ -1764,7 +1806,8 @@
    "cmp": "1400.80",
    "current_gain_percent": 25.18,
    "web_url": "https://www.ipoguru.in/ipo/jio-platforms-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "paras-healthcare-ipo",
@@ -1805,7 +1848,8 @@
    "cmp": "887.00",
    "current_gain_percent": 27.99,
    "web_url": "https://www.ipoguru.in/ipo/paras-healthcare-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "zetwerk-manufacturing-business-ipo",
@@ -1846,7 +1890,8 @@
    "cmp": "201.55",
    "current_gain_percent": 33.48,
    "web_url": "https://www.ipoguru.in/ipo/zetwerk-manufacturing-business-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sahajanand-medical-technologies-ipo",
@@ -1887,7 +1932,8 @@
    "cmp": "514.95",
    "current_gain_percent": 49.69,
    "web_url": "https://www.ipoguru.in/ipo/sahajanand-medical-technologies-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "bonfiglioli-transmissions-ipo",
@@ -1928,7 +1974,8 @@
    "cmp": "797.60",
    "current_gain_percent": 36.11,
    "web_url": "https://www.ipoguru.in/ipo/bonfiglioli-transmissions-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "tonbo-imaging-india-ipo",
@@ -1969,7 +2016,8 @@
    "cmp": "1516.30",
    "current_gain_percent": 116.61,
    "web_url": "https://www.ipoguru.in/ipo/tonbo-imaging-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shellz-india-sme-ipo",
@@ -2010,7 +2058,8 @@
    "cmp": "197.50",
    "current_gain_percent": 10.34,
    "web_url": "https://www.ipoguru.in/ipo/shellz-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "fusion-cx-ipo",
@@ -2051,7 +2100,8 @@
    "cmp": "270.60",
    "current_gain_percent": -6.37,
    "web_url": "https://www.ipoguru.in/ipo/fusion-cx-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "ravita-engineering-services-sme-ipo",
@@ -2092,7 +2142,8 @@
    "cmp": "108.85",
    "current_gain_percent": -2.81,
    "web_url": "https://www.ipoguru.in/ipo/ravita-engineering-services-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "hd-fire-protect-ipo",
@@ -2133,7 +2184,8 @@
    "cmp": "310.55",
    "current_gain_percent": 14.59,
    "web_url": "https://www.ipoguru.in/ipo/hd-fire-protect-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vaibhav-vyapaar-sme-ipo",
@@ -2174,7 +2226,8 @@
    "cmp": "50.20",
    "current_gain_percent": -7.04,
    "web_url": "https://www.ipoguru.in/ipo/vaibhav-vyapaar-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "rkfashion-accessories-sme-ipo",
@@ -2215,7 +2268,8 @@
    "cmp": "57.90",
    "current_gain_percent": -29.39,
    "web_url": "https://www.ipoguru.in/ipo/rkfashion-accessories-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vishal-nirmiti-ipo",
@@ -2256,7 +2310,8 @@
    "cmp": "118.89",
    "current_gain_percent": -45.96,
    "web_url": "https://www.ipoguru.in/ipo/vishal-nirmiti-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "nityas-gems-jewellery-ipo",
@@ -2297,7 +2352,8 @@
    "cmp": "62.95",
    "current_gain_percent": -16.07,
    "web_url": "https://www.ipoguru.in/ipo/nityas-gems-jewellery-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "eventions-sme-ipo",
@@ -2338,7 +2394,8 @@
    "cmp": "55.50",
    "current_gain_percent": -52.97,
    "web_url": "https://www.ipoguru.in/ipo/eventions-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sjp-ultrasonic-sme-ipo",
@@ -2379,7 +2436,8 @@
    "cmp": "96.50",
    "current_gain_percent": 44.03,
    "web_url": "https://www.ipoguru.in/ipo/sjp-ultrasonic-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "tna-solutions-sme-ipo",
@@ -2420,7 +2478,8 @@
    "cmp": "48.03",
    "current_gain_percent": -31.39,
    "web_url": "https://www.ipoguru.in/ipo/tna-solutions-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "acme-india-industries-sme-ipo",
@@ -2461,7 +2520,8 @@
    "cmp": "160.00",
    "current_gain_percent": -18.37,
    "web_url": "https://www.ipoguru.in/ipo/acme-india-industries-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sollfege-smart-electronics-sme-ipo",
@@ -2502,7 +2562,8 @@
    "cmp": "54.97",
    "current_gain_percent": -0.05,
    "web_url": "https://www.ipoguru.in/ipo/sollfege-smart-electronics-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "dove-soft-sme-ipo",
@@ -2543,7 +2604,8 @@
    "cmp": "95.00",
    "current_gain_percent": -14.41,
    "web_url": "https://www.ipoguru.in/ipo/dove-soft-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "paramount-syntex-sme-ipo",
@@ -2584,7 +2646,8 @@
    "cmp": "55.03",
    "current_gain_percent": -56.67,
    "web_url": "https://www.ipoguru.in/ipo/paramount-syntex-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "omara-ventures-india-sme-ipo",
@@ -2625,7 +2688,8 @@
    "cmp": "351.00",
    "current_gain_percent": 12.86,
    "web_url": "https://www.ipoguru.in/ipo/omara-ventures-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vans-electroengineerings-sme-ipo",
@@ -2666,7 +2730,8 @@
    "cmp": "653.85",
    "current_gain_percent": 454.11,
    "web_url": "https://www.ipoguru.in/ipo/vans-electroengineerings-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "papadmalji-agro-foods-sme-ipo",
@@ -2707,7 +2772,8 @@
    "cmp": "46.10",
    "current_gain_percent": -35.97,
    "web_url": "https://www.ipoguru.in/ipo/papadmalji-agro-foods-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "black-opal-consultants-sme-ipo",
@@ -2748,7 +2814,8 @@
    "cmp": "115.70",
    "current_gain_percent": -41.27,
    "web_url": "https://www.ipoguru.in/ipo/black-opal-consultants-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "everestims-technologies-sme-ipo",
@@ -2789,7 +2856,8 @@
    "cmp": "69.61",
    "current_gain_percent": -18.11,
    "web_url": "https://www.ipoguru.in/ipo/everestims-technologies-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "srit-india-ipo",
@@ -2830,7 +2898,8 @@
    "cmp": "113.19",
    "current_gain_percent": -12.93,
    "web_url": "https://www.ipoguru.in/ipo/srit-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shah-investors-home-ipo",
@@ -2871,7 +2940,8 @@
    "cmp": "137.75",
    "current_gain_percent": -17.51,
    "web_url": "https://www.ipoguru.in/ipo/shah-investors-home-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shree-tnb-polymers-sme-ipo",
@@ -2912,7 +2982,8 @@
    "cmp": "50.35",
    "current_gain_percent": -5,
    "web_url": "https://www.ipoguru.in/ipo/shree-tnb-polymers-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "acme-universal-safezone-9-sme-ipo",
@@ -2953,7 +3024,8 @@
    "cmp": "99.38",
    "current_gain_percent": 39.97,
    "web_url": "https://www.ipoguru.in/ipo/acme-universal-safezone-9-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shivchem-agro-sme-ipo",
@@ -2994,7 +3066,8 @@
    "cmp": "29.40",
    "current_gain_percent": -52.58,
    "web_url": "https://www.ipoguru.in/ipo/shivchem-agro-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "pind-hospitality-sme-ipo",
@@ -3035,7 +3108,8 @@
    "cmp": "23.58",
    "current_gain_percent": -76.18,
    "web_url": "https://www.ipoguru.in/ipo/pind-hospitality-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "orient-cables-india-ipo",
@@ -3076,7 +3150,8 @@
    "cmp": "354.25",
    "current_gain_percent": 30.24,
    "web_url": "https://www.ipoguru.in/ipo/orient-cables-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "runwal-enterprises-ipo",
@@ -3117,7 +3192,8 @@
    "cmp": "265.16",
    "current_gain_percent": -13.06,
    "web_url": "https://www.ipoguru.in/ipo/runwal-enterprises-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "german-green-steel-power-ipo",
@@ -3158,7 +3234,8 @@
    "cmp": "109.46",
    "current_gain_percent": -21.25,
    "web_url": "https://www.ipoguru.in/ipo/german-green-steel-power-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "acevector-ipo",
@@ -3199,7 +3276,8 @@
    "cmp": "18.85",
    "current_gain_percent": -41.09,
    "web_url": "https://www.ipoguru.in/ipo/acevector-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "dudani-retail-sme-ipo",
@@ -3240,7 +3318,8 @@
    "cmp": "8.34",
    "current_gain_percent": -71.24,
    "web_url": "https://www.ipoguru.in/ipo/dudani-retail-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "himalayan-solar-sme-ipo",
@@ -3281,7 +3360,8 @@
    "cmp": "55.65",
    "current_gain_percent": -45.97,
    "web_url": "https://www.ipoguru.in/ipo/himalayan-solar-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "bench-mark-infotech-services-sme-ipo",
@@ -3322,7 +3402,8 @@
    "cmp": "192.90",
    "current_gain_percent": 75.36,
    "web_url": "https://www.ipoguru.in/ipo/bench-mark-infotech-services-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sai-urja-indo-ventures-sme-ipo",
@@ -3363,7 +3444,8 @@
    "cmp": "142.30",
    "current_gain_percent": 25.93,
    "web_url": "https://www.ipoguru.in/ipo/sai-urja-indo-ventures-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "moneyview-ipo",
@@ -3404,7 +3486,8 @@
    "cmp": "53.51",
    "current_gain_percent": 57.38,
    "web_url": "https://www.ipoguru.in/ipo/moneyview-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "a-one-steels-india-ipo",
@@ -3445,7 +3528,8 @@
    "cmp": "538.20",
    "current_gain_percent": 32.89,
    "web_url": "https://www.ipoguru.in/ipo/a-one-steels-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "green-asia-impex-sme-ipo",
@@ -3486,7 +3570,8 @@
    "cmp": "73.95",
    "current_gain_percent": -16.91,
    "web_url": "https://www.ipoguru.in/ipo/green-asia-impex-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "roopa-screen-sme-ipo",
@@ -3527,7 +3612,8 @@
    "cmp": "102.00",
    "current_gain_percent": 59.38,
    "web_url": "https://www.ipoguru.in/ipo/roopa-screen-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "peshwa-wheat-sme-ipo",
@@ -3568,7 +3654,8 @@
    "cmp": "30.09",
    "current_gain_percent": -70.21,
    "web_url": "https://www.ipoguru.in/ipo/peshwa-wheat-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "swastika-infra-ipo",
@@ -3609,7 +3696,8 @@
    "cmp": "188.94",
    "current_gain_percent": 2.13,
    "web_url": "https://www.ipoguru.in/ipo/swastika-infra-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "adroit-industries-india-ipo",
@@ -3650,7 +3738,8 @@
    "cmp": "172.68",
    "current_gain_percent": 28.87,
    "web_url": "https://www.ipoguru.in/ipo/adroit-industries-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "elevate-campuses-ipo",
@@ -3691,7 +3780,8 @@
    "cmp": "313.85",
    "current_gain_percent": -13.3,
    "web_url": "https://www.ipoguru.in/ipo/elevate-campuses-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "armee-infotech-ipo",
@@ -3732,7 +3822,8 @@
    "cmp": "306.05",
    "current_gain_percent": -18.39,
    "web_url": "https://www.ipoguru.in/ipo/armee-infotech-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "coreintegra-consulting-services-sme-ipo",
@@ -3773,7 +3864,8 @@
    "cmp": "153.45",
    "current_gain_percent": 96.73,
    "web_url": "https://www.ipoguru.in/ipo/coreintegra-consulting-services-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "pooja-logistics-sme-ipo",
@@ -3814,7 +3906,8 @@
    "cmp": "117.00",
    "current_gain_percent": 1.74,
    "web_url": "https://www.ipoguru.in/ipo/pooja-logistics-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "unitec-fibres-sme-ipo",
@@ -3855,7 +3948,8 @@
    "cmp": "95.94",
    "current_gain_percent": 9.02,
    "web_url": "https://www.ipoguru.in/ipo/unitec-fibres-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "liqvd-digital-india-sme-ipo",
@@ -3896,7 +3990,8 @@
    "cmp": "26.00",
    "current_gain_percent": -51.85,
    "web_url": "https://www.ipoguru.in/ipo/liqvd-digital-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "skoffset-sme-ipo",
@@ -3937,7 +4032,8 @@
    "cmp": "112.00",
    "current_gain_percent": -10.4,
    "web_url": "https://www.ipoguru.in/ipo/skoffset-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "varmora-granito-ipo",
@@ -3978,7 +4074,8 @@
    "cmp": "132.81",
    "current_gain_percent": -10.26,
    "web_url": "https://www.ipoguru.in/ipo/varmora-granito-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "anand-seamless-sme-ipo",
@@ -4019,7 +4116,8 @@
    "cmp": "69.00",
    "current_gain_percent": -4.17,
    "web_url": "https://www.ipoguru.in/ipo/anand-seamless-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "himalaya-nutravedics-india-sme-ipo",
@@ -4060,7 +4158,8 @@
    "cmp": "159.00",
    "current_gain_percent": 50,
    "web_url": "https://www.ipoguru.in/ipo/himalaya-nutravedics-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vivekanand-cotspin-sme-ipo",
@@ -4101,7 +4200,8 @@
    "cmp": "53.46",
    "current_gain_percent": 44.49,
    "web_url": "https://www.ipoguru.in/ipo/vivekanand-cotspin-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "fx-multitech-sme-ipo",
@@ -4142,7 +4242,8 @@
    "cmp": "122.50",
    "current_gain_percent": 5.6,
    "web_url": "https://www.ipoguru.in/ipo/fx-multitech-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "robokidz-eduventures-sme-ipo",
@@ -4183,7 +4284,8 @@
    "cmp": "167.40",
    "current_gain_percent": 57.92,
    "web_url": "https://www.ipoguru.in/ipo/robokidz-eduventures-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "axiom-gas-engineering-sme-ipo",
@@ -4224,7 +4326,8 @@
    "cmp": "40.85",
    "current_gain_percent": -24.35,
    "web_url": "https://www.ipoguru.in/ipo/axiom-gas-engineering-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "nse-ipo",
@@ -4265,7 +4368,8 @@
    "cmp": "2322.85",
    "current_gain_percent": 30.13,
    "web_url": "https://www.ipoguru.in/ipo/nse-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "sonaselection-india-ipo",
@@ -4306,7 +4410,8 @@
    "cmp": "139.75",
    "current_gain_percent": 41.16,
    "web_url": "https://www.ipoguru.in/ipo/sonaselection-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "spectraa-technology-solutions-sme-ipo",
@@ -4347,7 +4452,8 @@
    "cmp": "239.00",
    "current_gain_percent": 102.54,
    "web_url": "https://www.ipoguru.in/ipo/spectraa-technology-solutions-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "kheria-autocomp-sme-ipo",
@@ -4388,7 +4494,8 @@
    "cmp": "95.00",
    "current_gain_percent": -5.94,
    "web_url": "https://www.ipoguru.in/ipo/kheria-autocomp-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "hero-motors-ipo",
@@ -4429,7 +4536,8 @@
    "cmp": "112.48",
    "current_gain_percent": 33.9,
    "web_url": "https://www.ipoguru.in/ipo/hero-motors-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "ss-retail-ipo",
@@ -4470,7 +4578,8 @@
    "cmp": "654.50",
    "current_gain_percent": 54.36,
    "web_url": "https://www.ipoguru.in/ipo/ss-retail-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "jindal-supreme-india-ipo",
@@ -4511,7 +4620,8 @@
    "cmp": "165.75",
    "current_gain_percent": 78.23,
    "web_url": "https://www.ipoguru.in/ipo/jindal-supreme-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vama-wovenfab-sme-ipo",
@@ -4552,7 +4662,8 @@
    "cmp": "81.60",
    "current_gain_percent": -76.07,
    "web_url": "https://www.ipoguru.in/ipo/vama-wovenfab-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "shakti-polytarp-sme-ipo",
@@ -4593,7 +4704,8 @@
    "cmp": "43.65",
    "current_gain_percent": -26.02,
    "web_url": "https://www.ipoguru.in/ipo/shakti-polytarp-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "quanto-agroworld-sme-ipo",
@@ -4634,7 +4746,8 @@
    "cmp": "56.00",
    "current_gain_percent": -16.42,
    "web_url": "https://www.ipoguru.in/ipo/quanto-agroworld-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "manika-plastech-ipo",
@@ -4675,7 +4788,8 @@
    "cmp": "46.34",
    "current_gain_percent": 7.77,
    "web_url": "https://www.ipoguru.in/ipo/manika-plastech-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "injecto-polymers-sme-ipo",
@@ -4716,7 +4830,8 @@
    "cmp": "99.24",
    "current_gain_percent": -0.76,
    "web_url": "https://www.ipoguru.in/ipo/injecto-polymers-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "century-business-media-sme-ipo",
@@ -4757,7 +4872,8 @@
    "cmp": "49.10",
    "current_gain_percent": -33.65,
    "web_url": "https://www.ipoguru.in/ipo/century-business-media-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "veegaland-developers-ipo",
@@ -4798,7 +4914,8 @@
    "cmp": "165.09",
    "current_gain_percent": 17.92,
    "web_url": "https://www.ipoguru.in/ipo/veegaland-developers-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "maharaja-speedex-india-sme-ipo",
@@ -4839,7 +4956,8 @@
    "cmp": "264.20",
    "current_gain_percent": 42.04,
    "web_url": "https://www.ipoguru.in/ipo/maharaja-speedex-india-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "raksan-transformers-sme-ipo",
@@ -4880,7 +4998,8 @@
    "cmp": "168.70",
    "current_gain_percent": -38.21,
    "web_url": "https://www.ipoguru.in/ipo/raksan-transformers-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "om-galaxy-sme-ipo",
@@ -4921,7 +5040,8 @@
    "cmp": "89.28",
    "current_gain_percent": -0.8,
    "web_url": "https://www.ipoguru.in/ipo/om-galaxy-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "panchatv-bharat-sme-ipo",
@@ -4962,7 +5082,8 @@
    "cmp": "45.81",
    "current_gain_percent": -67.28,
    "web_url": "https://www.ipoguru.in/ipo/panchatv-bharat-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "karamtara-engineering-ipo",
@@ -5003,7 +5124,8 @@
    "cmp": "404.80",
    "current_gain_percent": 59.37,
    "web_url": "https://www.ipoguru.in/ipo/karamtara-engineering-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "lcc-projects-ipo",
@@ -5044,7 +5166,8 @@
    "cmp": "120.49",
    "current_gain_percent": -17.47,
    "web_url": "https://www.ipoguru.in/ipo/lcc-projects-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "steamhouse-india-ipo",
@@ -5085,7 +5208,8 @@
    "cmp": "173.06",
    "current_gain_percent": 113.65,
    "web_url": "https://www.ipoguru.in/ipo/steamhouse-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "manipal-payment-identity-solutions-ipo",
@@ -5126,7 +5250,8 @@
    "cmp": "303.65",
    "current_gain_percent": -10.43,
    "web_url": "https://www.ipoguru.in/ipo/manipal-payment-identity-solutions-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "asset-reconstruction-coindia-ipo",
@@ -5167,7 +5292,8 @@
    "cmp": "124.44",
    "current_gain_percent": -10.47,
    "web_url": "https://www.ipoguru.in/ipo/asset-reconstruction-coindia-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "rentomojo-ipo",
@@ -5208,7 +5334,8 @@
    "cmp": "607.40",
    "current_gain_percent": 50.35,
    "web_url": "https://www.ipoguru.in/ipo/rentomojo-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "infrax-renewable-sme-ipo",
@@ -5249,7 +5376,8 @@
    "cmp": "170.05",
    "current_gain_percent": 63.51,
    "web_url": "https://www.ipoguru.in/ipo/infrax-renewable-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "vinod-texworld-sme-ipo",
@@ -5290,7 +5418,8 @@
    "cmp": "22.00",
    "current_gain_percent": -76.6,
    "web_url": "https://www.ipoguru.in/ipo/vinod-texworld-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "amtech-esters-sme-ipo",
@@ -5331,7 +5460,8 @@
    "cmp": "70.49",
    "current_gain_percent": -6.01,
    "web_url": "https://www.ipoguru.in/ipo/amtech-esters-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "glass-wall-systems-india-ipo",
@@ -5372,7 +5502,8 @@
    "cmp": "259.45",
    "current_gain_percent": 42.55,
    "web_url": "https://www.ipoguru.in/ipo/glass-wall-systems-india-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "prasol-chemicals-ipo",
@@ -5413,7 +5544,8 @@
    "cmp": "776.00",
    "current_gain_percent": 14.79,
    "web_url": "https://www.ipoguru.in/ipo/prasol-chemicals-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "kanohar-electricals-ipo",
@@ -5454,7 +5586,8 @@
    "cmp": "1017.90",
    "current_gain_percent": 61.06,
    "web_url": "https://www.ipoguru.in/ipo/kanohar-electricals-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "pranav-constructions-ipo",
@@ -5495,7 +5628,8 @@
    "cmp": "86.03",
    "current_gain_percent": -30.62,
    "web_url": "https://www.ipoguru.in/ipo/pranav-constructions-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   },
   {
    "slug": "apana-logistics-sme-ipo",
@@ -5536,7 +5670,8 @@
    "cmp": "24.00",
    "current_gain_percent": -60,
    "web_url": "https://www.ipoguru.in/ipo/apana-logistics-sme-ipo",
-   "has_details": false
+   "has_details": false,
+   "has_company": false
   }
  ]
 }

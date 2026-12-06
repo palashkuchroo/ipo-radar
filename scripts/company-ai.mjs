@@ -55,6 +55,9 @@ financial news and IPO research pages. Use only what the sources say.
 
 ${facts}
 
+How to search: open at most 3 web pages. Do not open the full RHP or DRHP PDF (it is too long);
+the abridged prospectus, the exchange IPO notice, and IPO summary or news pages are fine.
+
 Return ONLY one JSON object, no other text, in this shape:
 {
   "about": "2 or 3 plain sentences: what the company does and for whom",
@@ -95,6 +98,8 @@ Rules:
 
 let geminiModel = process.env.GEMINI_MODEL || null;
 let geminiOff = false;
+// Groq models to use, in order. Each has its own daily token limit on the free tier.
+const groqModels = (process.env.GROQ_MODEL ? [process.env.GROQ_MODEL] : ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]);
 async function pickGeminiModel() {
   if (geminiModel) return geminiModel;
   const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": GEMINI } });
@@ -136,21 +141,64 @@ async function askGemini(text) {
 }
 
 async function askGroq(text) {
-  const model = process.env.GROQ_MODEL || "groq/compound";
-  const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST",
-    headers: { Authorization: "Bearer " + GROQ, "Content-Type": "application/json" },
-    body: JSON.stringify({ model, temperature: 0.1, messages: [{ role: "user", content: text }] }),
-  });
-  if (res.status === 429) throw Object.assign(new Error("Groq rate limit"), { stop: true });
-  if (!res.ok) throw new Error("Groq " + res.status + " " + (await res.text()).slice(0, 300));
+  // gpt-oss on Groq has a built-in web search tool; groq/compound searches on its own.
+  const model = groqModels[0];
+  if (!model) throw Object.assign(new Error("Groq daily limits used up"), { stop: true });
+  let content = text;
+  let res, errText = "";
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const body = { model, temperature: 0.1, max_completion_tokens: 4000, messages: [{ role: "user", content }] };
+    if (model.startsWith("openai/gpt-oss")) Object.assign(body, { tools: [{ type: "browser_search" }] });
+    res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + GROQ, "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (res.ok) break;
+    errText = await res.text();
+    if (res.status === 429) {
+      // Free tier: 8,000 tokens a minute. A long wait means the daily limit is used up.
+      const wait = Number(res.headers.get("retry-after")) || 60;
+      console.log("  Groq 429: " + ((errText.match(/"message":"([^"]+)"/) || [])[1] || "").slice(0, 200));
+      if (wait > 900) {
+        // This model's daily tokens are used up: move to the next model, if any.
+        groqModels.shift();
+        if (!groqModels.length) throw Object.assign(new Error(`Groq daily limit reached (retry in ${Math.round(wait / 60)} min)`), { stop: true });
+        console.log("  switching to " + groqModels[0]);
+        return askGroq(text);
+      }
+      console.log(`  Groq busy, waiting ${wait + 2}s`);
+      await sleep((wait + 2) * 1000);
+      continue;
+    }
+    if (res.status === 400 && /context_length_exceeded|output_parse_failed|tool_use_failed/.test(errText)) {
+      console.log("  Groq: " + (errText.match(/"code":"([a-z_]+)"/) || [])[1] + ", trying again with a shorter search");
+      content = text + "\n\nKeep it short: open only 1 or 2 small web pages, no PDF files.";
+      await sleep(30000);
+      continue;
+    }
+    break;
+  }
+  if (!res.ok) throw new Error("Groq " + res.status + " " + errText.slice(0, 200));
   const j = await res.json();
-  return { text: j.choices?.[0]?.message?.content || "", sources: [], provider: "Groq", model };
+  if (j.usage) console.log(`  tokens: ${j.usage.total_tokens}`);
+  const msg = j.choices?.[0]?.message || {};
+  // URLs the search tool opened, as extra sources.
+  const seen = new Set();
+  const sources = [];
+  for (const t of msg.executed_tools || []) {
+    for (const u of String(t.output || "").match(/https?:\/\/[^\s"'<>)\]]+/g) || []) {
+      const url = u.replace(/[.,;]+$/, "");
+      if (!seen.has(url) && !/groq\.com|bing\.com|google\.com\/search|exa\.ai\/search/.test(url)) { seen.add(url); sources.push({ title: new URL(url).hostname, url }); }
+    }
+  }
+  return { text: msg.content || "", sources: sources.slice(0, 6), provider: "Groq", model };
 }
 
 // ---------- parse + check ----------
 
 function parseJSON(text) {
+  text = text.replace(/【[^】]*】/g, "");
   const fenced = text.match(/```(?:json)?\s*([\s\S]*?)```/);
   const body = fenced ? fenced[1] : text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1);
   return JSON.parse(body);
@@ -173,7 +221,10 @@ function clean(raw, extraSources) {
     .slice(-5);
   const seen = new Set();
   const sources = [...(Array.isArray(raw.sources) ? raw.sources : []), ...extraSources]
+    .map((s) => (s && typeof s.url === "string" ? { ...s, url: s.url.replace(/\\/g, "").trim() } : s))
     .filter((s) => s && /^https?:\/\//.test(s.url || ""))
+    // Search-engine result pages are not sources.
+    .filter((s) => !/(exa\.ai\/search|bing\.com\/search|google\.[a-z.]+\/search|duckduckgo\.com)/.test(s.url))
     .filter((s) => (seen.has(s.url) ? false : seen.add(s.url)))
     .map((s) => ({ title: String(s.title || new URL(s.url).hostname).slice(0, 120), url: s.url }))
     .slice(0, 10);
@@ -200,6 +251,29 @@ function clean(raw, extraSources) {
   };
 }
 
+// Cross-check against the exchange data we already have. A big gap in issue
+// size usually means the AI read about a different company or issue.
+export function verify(i, data) {
+  const warn = [];
+  const size = toNum(i.issue_size);
+  const ai = (toNum(data.issue?.fresh_cr) ?? 0) + (toNum(data.issue?.ofs_cr) ?? 0);
+  if (size && ai && Math.abs(ai - size) / size > 0.1) warn.push(`Issue size from AI (₹${ai} Cr) does not match exchange data (₹${size} Cr).`);
+  // Market cap must be bigger than the issue and not wildly so; else it is a unit slip.
+  const mc = toNum(data.market_cap_cr);
+  const pat = toNum(data.financials.periods.filter((p) => /^FY/i.test(p.label) && !/M/i.test(p.label)).at(-1)?.pat);
+  if (mc !== null && ((size && (mc < size || mc > size * 25)) || (pat > 0 && (mc / pat < 2 || mc / pat > 150)))) {
+    data.market_cap_cr = null;
+    data.notes = [data.notes, "Market cap from the AI looked wrong and was left out."].filter(Boolean).join(" ");
+  }
+  if (!data.financials.periods.length) warn.push("No yearly figures found.");
+  if (!data.sources.length) warn.push("No sources given.");
+  if (warn.length) {
+    data.confidence = "low";
+    data.checks = warn;
+  } else data.checks = [];
+  return data;
+}
+
 // ---------- run ----------
 
 async function research(i) {
@@ -211,7 +285,7 @@ async function research(i) {
   for (const ask of tries) {
     try {
       const r = await ask(text);
-      const data = clean(parseJSON(r.text), r.sources);
+      const data = verify(i, clean(parseJSON(r.text), r.sources));
       if (!data.about && !data.financials.periods.length) throw new Error("empty answer");
       return { fetched_at: new Date().toISOString(), provider: r.provider, model: r.model, data };
     } catch (e) {
@@ -251,7 +325,9 @@ async function main() {
       console.log("  failed:", e.message);
       if (e.stop) break;
     }
-    await sleep(7000); // free tiers allow about 10 calls a minute
+    // Groq's free tier allows 8,000 tokens a minute, and one company uses more,
+    // so give the limit time to refill between companies.
+    await sleep(Number(process.env.AI_GAP_MS || (GROQ ? 60000 : 7000)));
   }
 
   // Tell the pages which issues have a company file.
