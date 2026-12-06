@@ -108,10 +108,10 @@ async function main() {
     const file = path.join(DATA, "details", ipo.slug + ".json");
     const have = existsSync(file);
     const s = (ipo.status || "").toLowerCase();
-    let score = have ? 0 : 100;
-    if (s === "open") score += 50;
-    else if (s === "upcoming") score += 30;
-    else if (!ipo.is_listed) score += 20;
+    // Live issues first (missing, then stale), old listed ones last.
+    let score = 0;
+    if (!ipo.is_listed) score = (have ? 40 : 100) + (s === "open" ? 20 : s === "upcoming" ? 10 : 5);
+    else if (!have) score = 10;
     return { ipo, file, have, score };
   };
   const queue = ipos.map(rank).sort((a, b) => b.score - a.score);
