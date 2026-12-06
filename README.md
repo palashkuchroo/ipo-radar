@@ -38,6 +38,7 @@ On the free plan each run uses 5 calls (1 list + 4 IPO details), so 2 runs a day
 ```bash
 python3 -m http.server 4900      # open http://localhost:4900
 node scripts/demo.mjs            # rebuild the made-up demo data
+node scripts/bump-version.mjs    # after editing assets/, so browsers load the new files
 IPOGURU_API_KEY=xxx node scripts/update.mjs   # pull real data
 ```
 
