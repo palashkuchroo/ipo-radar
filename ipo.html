@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPO · IPO Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2316150f'/><path d='M7 22l6-7 5 4 7-10' stroke='%2334d17f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><b>IPO Radar</b><span>India · NSE · BSE</span></a>
+    <div class="stamp"><i class="pulse" id="pulse"></i><span class="t">Updated</span> <span id="stamp">…</span></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <div class="loading">Loading…</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>IPO data by <a href="https://www.ipoguru.in/" target="_blank" rel="noopener">IPO Guru</a>. GMP is unofficial grey-market data, not a listing guarantee. Nothing here is investment advice. Read the RHP before you apply.</p>
+    <p class="mono"><a href="./">← All IPOs</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script type="module" src="assets/detail.js"></script>
+</body>
+</html>

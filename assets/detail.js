@@ -1,0 +1,233 @@
+import { num, fmt, rupee, crore, times, pct, tone, date, dateLong, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner } from "./common.js";
+
+const $ = (id) => document.getElementById(id);
+const slug = new URLSearchParams(location.search).get("s");
+
+const SUB_LABEL = { qib: "QIB", qib_ex_anchor: "QIB", nii: "NII", bnii: "bNII", snii: "sNII", retail: "Retail", rii: "Retail", employee: "Employee", shareholder: "Shareholder", total: "Total" };
+
+async function main() {
+  const main = $("main");
+  if (!slug) { main.innerHTML = `<div class="loading">No IPO picked. <a href="./">See all IPOs</a></div>`; return; }
+
+  let list, hist = {}, det = null;
+  try { list = await getJSON("data/ipos.json"); }
+  catch { main.innerHTML = `<div class="loading">Could not load data.</div>`; return; }
+  try { hist = await getJSON("data/history.json"); } catch {}
+  try { det = await getJSON(`data/details/${encodeURIComponent(slug)}.json`); } catch {}
+
+  const row = list.ipos.find((i) => i.slug === slug);
+  if (!row && !det) { main.innerHTML = `<div class="loading">This IPO is not in the last 3 months of data. <a href="./">See all IPOs</a></div>`; return; }
+
+  // The list refreshes every run; details less often. Take live numbers from the list.
+  const d = { ...(det?.data || {}), ...(row || {}) };
+  const tl = { ...(det?.data?.timeline || {}), ...pick(row, ["open_date", "close_date", "allotment_date", "listing_date"]) };
+  const issue = det?.data?.issue || {};
+  const listing = { ...(det?.data?.listing || {}), ...pick(row, ["listing_price", "listing_gain_percent", "cmp", "current_gain_percent"]) };
+  const company = det?.data?.company || null;
+  const b = bucket(d);
+
+  document.title = `${d.display_name || d.name} IPO · IPO Radar`;
+  $("stamp").textContent = when(list.updated_at);
+  if (list.demo) $("pulse").classList.add("off");
+
+  const g = d.gmp || {};
+  const priceBlock = b === "listed"
+    ? `<label>Gain since issue</label><strong class="${tone(listing.current_gain_percent)}-t">${pct(listing.current_gain_percent)}</strong><small>Listed at ${rupee(listing.listing_price)} (${pct(listing.listing_gain_percent)}) · now ${rupee(listing.cmp)}</small>`
+    : g.price != null
+      ? `<label>Grey-market premium</label><strong class="${tone(g.price)}-t">${rupee(g.price)} <span style="font-size:.5em">${pct(g.percentage)}</span></strong><small>Est. listing ${rupee(g.estimated_listing_price)} · ${esc(g.updated_at_label || when(g.updated_at))}</small>`
+      : `<label>Grey-market premium</label><strong style="color:var(--muted)">—</strong><small>No reading yet</small>`;
+
+  main.innerHTML = `
+    ${demoBanner(list)}
+    <a class="back" href="./#${b}">← ${BUCKET_LABEL[b]}</a>
+    <section class="d-hero">
+      <div class="d-id">${logo(d)}<div>
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px"><span class="status ${b}">${BUCKET_LABEL[b]}</span><span class="tag ${d.type === "SME" ? "sme" : ""}" style="margin:0">${esc(d.type || "")}</span></div>
+        <h1>${esc(d.display_name || d.name)}</h1>
+        <div class="d-meta">${esc([d.sector, d.industry].filter(Boolean).join(" · ") || "Sector not classified yet")}</div>
+      </div></div>
+      <div class="d-price">${priceBlock}</div>
+    </section>
+
+    ${steps(tl, d.dates_tba)}
+
+    <section class="facts">${facts(d, issue, listing)}</section>
+
+    <section class="grid2" style="margin-bottom:20px">
+      <div class="panel"><h3>GMP trend</h3><p class="sub">Premium in ₹, each point is one update of this site</p><div class="chart" id="gmpWrap"><canvas id="gmpChart"></canvas></div></div>
+      <div class="panel"><h3>Subscription</h3><p class="sub" id="subSub">Times subscribed, by investor category</p><div class="chart" id="subWrap"><canvas id="subChart"></canvas></div></div>
+    </section>
+
+    <section class="stack">${companyBlocks(company, det)}</section>
+
+    ${lotTable(det?.data?.lot_calculator)}
+
+    <p style="margin:24px 0 8px;font-size:14px;color:var(--muted)">Full page and RHP links: <a href="${esc(d.web_url || "https://www.ipoguru.in/")}" target="_blank" rel="noopener">${esc(d.name)} on IPO Guru ↗</a>${det ? ` · details fetched ${when(det.fetched_at)}` : ""}</p>
+  `;
+
+  if (!window.Chart) return;
+  chartDefaults();
+  gmpChart(hist[slug] || [], d);
+  subChart(det?.data?.subscription_summary, d);
+  if (company) finChart(company.financials);
+}
+
+const pick = (o, keys) => (o ? Object.fromEntries(keys.filter((k) => o[k] !== undefined && o[k] !== null).map((k) => [k, o[k]])) : {});
+
+function steps(tl, tba) {
+  if (tba) return `<div class="panel" style="margin:24px 0">Dates not announced yet. They come out when the RHP is filed or the price band is set.</div>`;
+  const today = todayIST();
+  const list = [
+    ["Opens", tl.open_date],
+    ["Closes", tl.close_date],
+    ["Allotment", tl.allotment_date],
+    ["Shares in demat", tl.credit_to_demat_date || tl.refund_date],
+    ["Listing", tl.listing_date],
+  ];
+  let nowIdx = -1;
+  list.forEach(([, dt], i) => { if (dt && dt <= today) nowIdx = i; });
+  return `<section class="steps">${list.map(([l, dt], i) => `<div class="step ${i < nowIdx ? "done" : ""} ${i === nowIdx ? "now" : ""}"><label>${l}</label><b>${dt ? date(dt) : "—"}</b></div>`).join("")}</section>`;
+}
+
+function facts(d, issue, listing) {
+  const f = [
+    ["Price band", d.price_band ? "₹" + d.price_band : "—"],
+    ["Issue price", rupee(d.issue_price ?? issue.issue_price)],
+    ["Lot size", d.lot_size ? fmt(d.lot_size) + " shares" : "—"],
+    ["Min. investment", rupee(d.min_investment ?? issue.min_investment)],
+    ["Issue size", crore(d.issue_size ?? issue.issue_size)],
+    ["Face value", rupee(issue.face_value)],
+    ["Issue type", esc(issue.sale_type || "—")],
+    ["Lists on", esc(issue.listing_on || (d.type === "SME" ? "SME platform" : "BSE, NSE"))],
+    ["Subscribed", times(d.subscription_total)],
+    ["Est. listing", rupee(d.gmp?.estimated_listing_price)],
+    ["Listing price", rupee(listing.listing_price)],
+    ["Price now", rupee(listing.cmp)],
+  ];
+  return f.map(([l, v]) => `<div class="fact"><label>${l}</label><b>${v}</b></div>`).join("");
+}
+
+function companyBlocks(company, det) {
+  if (!det) return `<div class="locked">Company details for this issue are not fetched yet. The next scheduled update pulls them in.</div>`;
+  if (!company) return `<div class="locked"><b>Company financials, KPIs, strengths and risks</b> need the IPO Guru <b>Basic</b> plan (₹99/month). On the free plan this page shows dates, price, GMP and subscription only.</div>`;
+
+  const kpis = (company.kpis || []).map(kpiPair).filter(Boolean);
+  const fin = company.financials;
+  const finRows = fin?.rows?.length
+    ? `<div class="table-wrap"><table class="mini"><thead><tr><th>${esc(fin.unit || "₹ Crore")}</th>${fin.headers.map((h) => `<th class="r">${esc(h)}</th>`).join("")}</tr></thead><tbody>${fin.rows.map((r) => `<tr><td>${esc(r.metric)}</td>${r.data.map((v) => `<td class="r num">${esc(v ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
+    : fin?.text ? `<p>${esc(fin.text)}</p>` : `<div class="empty">No financials published.</div>`;
+
+  const objects = company.objects_of_issue;
+  const objList = objects?.items?.length
+    ? `<ul style="margin:8px 0 0;padding-left:18px;color:var(--ink-2);font-size:14px">${objects.items.map((o) => `<li>${esc(typeof o === "string" ? o : o.text || o.name || Object.values(o).join(" — "))}</li>`).join("")}</ul>`
+    : objects?.text ? `<p>${esc(objects.text)}</p>` : "";
+
+  return `
+    <div class="panel">
+      <h3>Financials</h3><p class="sub">Restated, from the offer document. ${esc(fin?.unit || "₹ crore")}</p>
+      <div class="chart tall" id="finWrap"><canvas id="finChart"></canvas></div>
+      <div style="margin-top:14px">${finRows}</div>
+    </div>
+    <div class="grid2">
+      <div class="panel prose"><h3>About the company</h3><p class="sub"></p>${(company.about || company.description || "").split(/\n+/).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join("") || "<p>—</p>"}${objList ? `<h3 style="margin-top:16px">Money will be used for</h3>${objList}` : ""}</div>
+      <div class="panel"><h3>Key ratios</h3><p class="sub">As given in the offer document</p>${kpis.length ? `<table class="mini"><tbody>${kpis.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="r num">${esc(v)}</td></tr>`).join("")}</tbody></table>` : `<div class="empty">No KPIs published${"" }.</div>`}</div>
+    </div>
+    ${company.strengths?.length || company.risks?.length ? `<div class="lists">
+      <div class="panel good"><h3>Strengths</h3><ul>${(company.strengths || []).map((s) => `<li>${esc(s)}</li>`).join("") || "<li>—</li>"}</ul></div>
+      <div class="panel bad"><h3>Risks</h3><ul>${(company.risks || []).map((s) => `<li>${esc(s)}</li>`).join("") || "<li>—</li>"}</ul></div>
+    </div>` : ""}`;
+}
+
+function kpiPair(k) {
+  if (!k || typeof k !== "object") return null;
+  const key = k.kpi ?? k.name ?? k.label ?? k.metric;
+  const val = k.value ?? k.data ?? k.val;
+  if (key != null && val != null) return [String(key), Array.isArray(val) ? val.join(" / ") : String(val)];
+  const vals = Object.values(k).filter((v) => v != null);
+  return vals.length >= 2 ? [String(vals[0]), String(vals[1])] : null;
+}
+
+function lotTable(lots) {
+  if (!lots?.length) return "";
+  return `<section class="panel" style="margin-bottom:20px"><h3>How much to apply</h3><p class="sub">Application size by category at the upper price band</p>
+    <table class="mini"><thead><tr><th>Category</th><th class="r">Lots</th><th class="r">Shares</th><th class="r">Amount</th></tr></thead>
+    <tbody>${lots.map((l) => `<tr><td>${esc(l.label)}</td><td class="r num">${fmt(l.lots)}</td><td class="r num">${fmt(l.shares)}</td><td class="r num">${rupee(l.amount)}</td></tr>`).join("")}</tbody></table></section>`;
+}
+
+function gmpChart(points, d) {
+  const pts = points.filter((p) => p.gmp !== null);
+  if (pts.length < 2) {
+    const one = pts[0] || (d.gmp?.price != null ? { gmp: num(d.gmp.price) } : null);
+    $("gmpWrap").innerHTML = `<div class="empty">${one ? `Only one reading so far: ${rupee(one.gmp)}. The trend line builds up with every update.` : "No grey-market readings for this issue."}</div>`;
+    return;
+  }
+  const lab = (t) => new Date(t).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", timeZone: "Asia/Kolkata" });
+  new Chart($("gmpChart"), {
+    type: "line",
+    data: {
+      labels: pts.map((p) => lab(p.t)),
+      datasets: [{
+        label: "GMP ₹", data: pts.map((p) => p.gmp), borderColor: C.accent, backgroundColor: "rgba(29,63,214,.10)",
+        fill: true, tension: 0.3, pointRadius: 3, pointBackgroundColor: C.accent, borderWidth: 2,
+      }],
+    },
+    options: {
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` ₹${c.raw} (${pct(pts[c.dataIndex].pct)})` } } },
+      scales: { y: { ticks: { callback: (v) => "₹" + v } }, x: { grid: { display: false }, ticks: { maxTicksLimit: 6, maxRotation: 0 } } },
+    },
+  });
+}
+
+function subChart(sum, d) {
+  const rows = [];
+  if (sum && typeof sum === "object") {
+    for (const [k, v] of Object.entries(sum)) {
+      const key = k.toLowerCase();
+      if (!SUB_LABEL[key]) continue;
+      const val = num(v && typeof v === "object" ? v.times_value ?? v.times : v);
+      if (val !== null) rows.push([SUB_LABEL[key], val]);
+    }
+    if (sum.updated_at_label) $("subSub").textContent = `Times subscribed, by investor category · ${sum.updated_at_label}`;
+  }
+  if (!rows.length && num(d.subscription_total) !== null) rows.push(["Total", num(d.subscription_total)]);
+  if (!rows.length) { $("subWrap").innerHTML = `<div class="empty">Bidding has not started yet.</div>`; return; }
+  new Chart($("subChart"), {
+    type: "bar",
+    data: {
+      labels: rows.map((r) => r[0]),
+      datasets: [{ data: rows.map((r) => r[1]), backgroundColor: rows.map((r) => (r[0] === "Total" ? C.ink : r[1] >= 1 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 44 }],
+    },
+    options: {
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => ` ${fmt(c.raw)}× subscribed` } } },
+      scales: { y: { ticks: { callback: (v) => v + "×" } }, x: { grid: { display: false } } },
+    },
+  });
+}
+
+function finChart(fin) {
+  if (!fin?.rows?.length) { const w = $("finWrap"); if (w) w.remove(); return; }
+  const want = [/revenue|total income|income/i, /profit after tax|^pat|net profit/i, /net worth|equity/i, /borrow|debt/i, /asset/i];
+  const picked = [];
+  for (const re of want) {
+    const r = fin.rows.find((x) => re.test(x.metric) && !picked.includes(x));
+    if (r) picked.push(r);
+  }
+  if (!picked.length) { $("finWrap").remove(); return; }
+  // Headers usually come newest first. Plot oldest to newest.
+  const flip = fin.headers.length > 1 && yearOf(fin.headers[0]) > yearOf(fin.headers[fin.headers.length - 1]);
+  const order = (a) => (flip ? [...a].reverse() : a);
+  new Chart($("finChart"), {
+    type: "bar",
+    data: {
+      labels: order(fin.headers).map((h) => h.replace(/^\d+\s+/, "")),
+      datasets: picked.map((r, i) => ({ label: r.metric, data: order(r.data).map(num), backgroundColor: C.series[i % C.series.length], borderRadius: 3, maxBarThickness: 30 })),
+    },
+    options: {
+      plugins: { legend: { position: "top", align: "start" }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ₹${fmt(c.raw)} Cr` } } },
+      scales: { y: { ticks: { callback: (v) => "₹" + fmt(v) } }, x: { grid: { display: false } } },
+    },
+  });
+}
+const yearOf = (h) => { const m = String(h).match(/(19|20)\d\d/); return m ? Number(m[0]) : 0; };
+
+main();
