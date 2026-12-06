@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062058";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062100";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -9,16 +9,16 @@ async function main() {
   const main = $("main");
   if (!slug) { main.innerHTML = `<div class="loading">No IPO picked. <a href="./">See all IPOs</a></div>`; return; }
 
-  // All three files at once, not one after another.
-  const [l, h, dt] = await Promise.allSettled([
-    getJSON("data/ipos.json"),
-    getJSON("data/history.json"),
-    getJSON(`data/details/${encodeURIComponent(slug)}.json`),
-  ]);
+  // List and history at once; the detail file only when the updater saved one.
+  const [l, h] = await Promise.allSettled([getJSON("data/ipos.json"), getJSON("data/history.json")]);
   if (l.status !== "fulfilled") { main.innerHTML = `<div class="loading">Could not load data. <a href="">Try again</a></div>`; return; }
   const list = l.value;
   const hist = h.status === "fulfilled" ? h.value : {};
-  const det = dt.status === "fulfilled" ? dt.value : null;
+  const listed = list.ipos.find((i) => i.slug === slug);
+  let det = null;
+  if (listed && listed.has_details !== false) {
+    try { det = await getJSON(`data/details/${encodeURIComponent(slug)}.json`); } catch {}
+  }
   document.body.dataset.ready = "1";
 
   const row = list.ipos.find((i) => i.slug === slug);
