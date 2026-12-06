@@ -1,0 +1,204 @@
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner } from "./common.js";
+
+const state = { data: null, tab: null, board: "all", q: "" };
+const $ = (id) => document.getElementById(id);
+
+const ORDER = ["open", "upcoming", "closed", "listed"];
+
+const COLS = {
+  live: [
+    ["Company", (i) => company(i)],
+    ["Dates", (i) => i.dates_tba ? "TBA" : `<span class="num">${date(i.open_date)} – ${date(i.close_date)}</span>`],
+    ["Price band", (i) => i.price_band ? `<span class="num">₹${esc(i.price_band)}</span>` : "—", "r"],
+    ["Min. invest", (i) => `<span class="num">${rupee(i.min_investment)}</span><br><small class="num" style="color:var(--muted)">${fmt(i.lot_size)} sh</small>`, "r"],
+    ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
+    ["GMP", (i) => gmpCell(i), "r"],
+    ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
+    ["Subscribed", (i) => subCell(i), "r"],
+  ],
+  closed: [
+    ["Company", (i) => company(i)],
+    ["Lists on", (i) => `<span class="num">${date(i.listing_date)}</span>`],
+    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span>`, "r"],
+    ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
+    ["GMP", (i) => gmpCell(i), "r"],
+    ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
+    ["Subscribed", (i) => subCell(i), "r"],
+  ],
+  listed: [
+    ["Company", (i) => company(i)],
+    ["Listed", (i) => `<span class="num">${date(i.listing_date)}</span>`],
+    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span>`, "r"],
+    ["Subscribed", (i) => `<span class="num">${times(i.subscription_total)}</span>`, "r"],
+    ["Listing price", (i) => `<span class="num">${rupee(i.listing_price)}</span>`, "r"],
+    ["Listing gain", (i) => `<span class="chip ${tone(i.listing_gain_percent)}">${pct(i.listing_gain_percent)}</span>`, "r"],
+    ["Price now", (i) => `<span class="num">${rupee(i.cmp)}</span>`, "r"],
+    ["Gain now", (i) => `<span class="chip ${tone(i.current_gain_percent)}">${pct(i.current_gain_percent)}</span>`, "r"],
+  ],
+};
+COLS.open = COLS.upcoming = COLS.live;
+
+function company(i) {
+  const meta = [i.sector, i.industry].filter(Boolean).join(" · ");
+  return `<div class="co">${logo(i)}<div><b>${esc(i.display_name || i.name)}<span class="tag ${i.type === "SME" ? "sme" : ""}">${esc(i.type)}</span></b><small>${esc(meta || "—")}</small></div></div>`;
+}
+function gmpCell(i) {
+  const g = i.gmp || {};
+  if (g.price === null || g.price === undefined) return `<span class="num" style="color:var(--muted)">—</span>`;
+  return `<span class="chip ${tone(g.price)}">${rupee(g.price)} · ${pct(g.percentage, false)}</span>`;
+}
+let maxSub = 1;
+function subCell(i) {
+  const s = num(i.subscription_total);
+  if (s === null) return `<span class="num" style="color:var(--muted)">—</span>`;
+  const w = Math.max(3, Math.round((Math.log10(1 + s) / Math.log10(1 + maxSub)) * 60));
+  return `<span class="bar" style="width:${w}px"></span><span class="num">${times(s)}</span>`;
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return state.data.ipos.filter((i) =>
+    (state.board === "all" || i.type === state.board) &&
+    (!q || (i.name + " " + (i.display_name || "") + " " + (i.sector || "")).toLowerCase().includes(q)));
+}
+
+function renderTabs() {
+  const all = filtered();
+  $("tabs").innerHTML = ORDER.map((b) => {
+    const c = all.filter((i) => bucket(i) === b).length;
+    return `<button class="tab" role="tab" aria-selected="${state.tab === b}" data-b="${b}">${BUCKET_LABEL[b]}<span class="c">${c}</span></button>`;
+  }).join("");
+}
+
+function renderTable() {
+  const rows = filtered().filter((i) => bucket(i) === state.tab);
+  if (state.tab === "upcoming") rows.sort((a, b) => (a.open_date || "9999").localeCompare(b.open_date || "9999"));
+  if (state.tab === "open") rows.sort((a, b) => (num(b.gmp?.percentage) ?? -99) - (num(a.gmp?.percentage) ?? -99));
+  maxSub = Math.max(1, ...rows.map((i) => num(i.subscription_total) || 0));
+  const cols = COLS[state.tab];
+  const head = `<thead><tr>${cols.map(([h, , c]) => `<th class="${c || ""}">${h}</th>`).join("")}</tr></thead>`;
+  const body = rows.length
+    ? rows.map((i) => `<tr class="row" tabindex="0" data-s="${esc(i.slug)}">${cols.map(([, f, c]) => `<td class="${c || ""}">${f(i)}</td>`).join("")}</tr>`).join("")
+    : `<tr><td colspan="${cols.length}" class="empty">No ${BUCKET_LABEL[state.tab].toLowerCase()} issues${state.q ? " match your search" : ""}.</td></tr>`;
+  $("table").innerHTML = head + `<tbody>${body}</tbody>`;
+}
+
+function renderKPIs() {
+  const ipos = state.data.ipos;
+  const by = (b) => ipos.filter((i) => bucket(i) === b);
+  const live = ipos.filter((i) => !i.is_listed && num(i.gmp?.percentage) !== null);
+  const avg = live.length ? live.reduce((s, i) => s + num(i.gmp.percentage), 0) / live.length : null;
+  const top = [...live].sort((a, b) => num(b.gmp.percentage) - num(a.gmp.percentage))[0];
+  const listed = by("listed").filter((i) => num(i.listing_gain_percent) !== null);
+  const pos = listed.filter((i) => num(i.listing_gain_percent) > 0).length;
+  const open = by("open");
+  const openMoney = open.reduce((s, i) => s + (num(i.issue_size) || 0), 0);
+  const k = [
+    ["Open now", open.length, open.length ? `${crore(openMoney)} raising` : "No issue open today"],
+    ["Upcoming", by("upcoming").length, (() => { const n = by("upcoming").filter((i) => i.open_date).sort((a, b) => a.open_date.localeCompare(b.open_date))[0]; return n ? `Next: ${n.display_name || n.name}, ${date(n.open_date)}` : "None scheduled"; })()],
+    ["Avg. GMP", avg === null ? "—" : pct(avg), top ? `Top: ${top.display_name || top.name} ${pct(top.gmp.percentage)}` : "No GMP readings"],
+    ["Listed in profit", listed.length ? `${pos}/${listed.length}` : "—", "Last 3 months, on listing day"],
+  ];
+  $("kpis").innerHTML = k.map(([l, v, s]) => `<div class="kpi"><label>${l}</label><strong>${v}</strong><small title="${esc(s)}">${esc(s)}</small></div>`).join("");
+}
+
+let charts = [];
+function renderCharts() {
+  if (!window.Chart) return;
+  charts.forEach((c) => c.destroy());
+  charts = [];
+  chartDefaults();
+  const short = (s) => (s.length > 22 ? s.slice(0, 21) + "…" : s);
+
+  const live = state.data.ipos
+    .filter((i) => !i.is_listed && num(i.gmp?.percentage) !== null)
+    .sort((a, b) => num(b.gmp.percentage) - num(a.gmp.percentage))
+    .slice(0, 12);
+  if (!live.length) $("gmpWrap").innerHTML = `<div class="empty">No GMP readings for live issues yet.</div>`;
+  else {
+    $("gmpWrap").style.height = Math.max(200, live.length * 30 + 40) + "px";
+    charts.push(new Chart($("gmpChart"), {
+      type: "bar",
+      data: {
+        labels: live.map((i) => short(i.display_name || i.name)),
+        datasets: [{
+          data: live.map((i) => num(i.gmp.percentage)),
+          backgroundColor: live.map((i) => (num(i.gmp.percentage) >= 0 ? C.up : C.down)),
+          borderRadius: 3, barThickness: 16,
+        }],
+      },
+      options: {
+        indexAxis: "y",
+        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => { const i = live[c.dataIndex]; return ` GMP ₹${i.gmp.price} (${pct(i.gmp.percentage)}) · est. ₹${fmt(i.gmp.estimated_listing_price)}`; } } } },
+        scales: { x: { ticks: { callback: (v) => v + "%" }, grid: { color: C.grid } }, y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 12 } } } },
+        onClick: (e, el) => el[0] && go(live[el[0].index].slug),
+      },
+    }));
+  }
+
+  const listed = state.data.ipos
+    .filter((i) => i.is_listed && num(i.listing_gain_percent) !== null)
+    .sort((a, b) => (b.listing_date || "").localeCompare(a.listing_date || ""))
+    .slice(0, 10).reverse();
+  if (!listed.length) $("listWrap").innerHTML = `<div class="empty">No listings in the last 3 months.</div>`;
+  else {
+    charts.push(new Chart($("listChart"), {
+      type: "bar",
+      data: {
+        labels: listed.map((i) => short(i.display_name || i.name)),
+        datasets: [
+          { label: "Listing day", data: listed.map((i) => num(i.listing_gain_percent)), backgroundColor: C.accent, borderRadius: 3, maxBarThickness: 22 },
+          { label: "Today", data: listed.map((i) => num(i.current_gain_percent)), backgroundColor: listed.map((i) => (num(i.current_gain_percent) >= 0 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 22 },
+        ],
+      },
+      options: {
+        plugins: { legend: { position: "top", align: "end", labels: { generateLabels: (ch) => Chart.defaults.plugins.legend.labels.generateLabels(ch).map((l) => (l.text === "Today" ? { ...l, fillStyle: C.up, strokeStyle: C.up } : l)) } }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${pct(c.raw)}` } } },
+        scales: { y: { ticks: { callback: (v) => v + "%" } }, x: { grid: { display: false }, ticks: { maxRotation: 40, minRotation: 0, autoSkip: false, font: { size: 10 } } } },
+        onClick: (e, el) => el[0] && go(listed[el[0].index].slug),
+      },
+    }));
+  }
+}
+
+const go = (slug) => (location.href = "ipo.html?s=" + encodeURIComponent(slug));
+
+function wire() {
+  $("tabs").addEventListener("click", (e) => {
+    const b = e.target.closest(".tab");
+    if (!b) return;
+    state.tab = b.dataset.b;
+    history.replaceState(null, "", "#" + state.tab);
+    renderTabs(); renderTable();
+  });
+  $("board").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    state.board = b.dataset.v;
+    [...$("board").children].forEach((x) => x.setAttribute("aria-pressed", x === b));
+    renderTabs(); renderTable();
+  });
+  $("q").addEventListener("input", (e) => { state.q = e.target.value; renderTabs(); renderTable(); });
+  $("table").addEventListener("click", (e) => { const r = e.target.closest("tr.row"); if (r) go(r.dataset.s); });
+  $("table").addEventListener("keydown", (e) => { const r = e.target.closest("tr.row"); if (r && e.key === "Enter") go(r.dataset.s); });
+}
+
+async function main() {
+  try {
+    state.data = await getJSON("data/ipos.json");
+  } catch (e) {
+    $("table").innerHTML = `<tr><td class="empty">Could not load data/ipos.json. Serve the folder over http, not file://.</td></tr>`;
+    return;
+  }
+  const d = state.data;
+  $("banner").innerHTML = demoBanner(d);
+  $("stamp").textContent = when(d.updated_at);
+  const ageH = (Date.now() - new Date(d.updated_at)) / 3600e3;
+  if (d.demo || ageH > 26) $("pulse").classList.add("off");
+
+  const counts = Object.fromEntries(ORDER.map((b) => [b, d.ipos.filter((i) => bucket(i) === b).length]));
+  const hash = location.hash.slice(1);
+  state.tab = ORDER.includes(hash) ? hash : ORDER.find((b) => counts[b]) || "open";
+
+  renderKPIs(); renderCharts(); renderTabs(); renderTable(); wire();
+}
+main();

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPO Radar · Live Indian IPO tracker</title>
+<meta name="description" content="Every open and upcoming Mainboard and SME IPO in India, with GMP, subscription, company financials and charts. Updates twice a day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2316150f'/><path d='M7 22l6-7 5 4 7-10' stroke='%2334d17f' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><b>IPO Radar</b><span>India · NSE · BSE</span></a>
+    <div class="stamp"><i class="pulse" id="pulse"></i><span class="t">Updated</span> <span id="stamp">…</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner"></div>
+
+  <section class="hero">
+    <div>
+      <h1>Every IPO in the market, <em>at a glance.</em></h1>
+      <p>Open, upcoming and just-listed issues on the Mainboard and SME boards. Grey-market premium, subscription and listing gains, refreshed twice a day. Tap any company for its full financials.</p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>Grey-market premium</h2>
+      <p class="sub">Open and upcoming issues, GMP as % of upper price band</p>
+      <div class="chart" id="gmpWrap"><canvas id="gmpChart" aria-label="GMP percent by IPO"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>How recent listings did</h2>
+      <p class="sub">Listing-day gain and gain today, vs issue price</p>
+      <div class="chart" id="listWrap"><canvas id="listChart" aria-label="Listing gains by IPO"></canvas></div>
+    </div>
+  </section>
+
+  <section class="board">
+    <div class="controls">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="seg" id="board" role="group" aria-label="Board">
+        <button aria-pressed="true" data-v="all">All</button>
+        <button aria-pressed="false" data-v="Mainboard">Mainboard</button>
+        <button aria-pressed="false" data-v="SME">SME</button>
+      </div>
+      <input class="search" id="q" type="search" placeholder="Search company" aria-label="Search company">
+    </div>
+    <div class="table-wrap"><table id="table"></table></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>IPO data by <a href="https://www.ipoguru.in/" target="_blank" rel="noopener">IPO Guru</a>. GMP is unofficial grey-market data, not a listing guarantee. Nothing here is investment advice. Read the RHP before you apply.</p>
+    <p class="mono">Auto-updated by GitHub Actions</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script type="module" src="assets/home.js"></script>
+</body>
+</html>
