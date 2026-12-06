@@ -43,6 +43,23 @@
     </div>
   </section>
 
+  <section class="panel calc home-calc" id="calc" aria-labelledby="calcTitle">
+    <h2 id="calcTitle">IPO profit calculator</h2>
+    <p class="sub">Pick a company and how many lots you want. See the money you need and the profit at today's grey-market price.</p>
+    <div class="calc-in">
+      <div class="calc-field grow">
+        <label for="cIpo">Company</label>
+        <select id="cIpo"></select>
+      </div>
+      <div class="calc-field">
+        <label for="cLots">Lots</label>
+        <input id="cLots" type="number" min="1" max="500" value="5" inputmode="numeric">
+      </div>
+    </div>
+    <div class="calc-grid" id="cOut"></div>
+    <p class="sub" id="cNote" style="margin:10px 0 0"></p>
+  </section>
+
   <section class="board">
     <div class="controls">
       <div class="tabs" role="tablist" id="tabs"></div>

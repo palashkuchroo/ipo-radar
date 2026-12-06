@@ -170,7 +170,47 @@ function renderCharts() {
 
 const go = (slug) => (location.href = "ipo.html?s=" + encodeURIComponent(slug));
 
+// Home calculator: company + lots -> money needed and profit.
+function calcList() {
+  return state.data.ipos
+    .filter((i) => !i.is_listed && num(i.lot_size) !== null && (num(i.issue_price) ?? num(i.price_max)) !== null)
+    .sort((a, b) => (gmpLotProfit(b) ?? -1e9) - (gmpLotProfit(a) ?? -1e9));
+}
+function renderCalcOptions() {
+  const sel = $("cIpo");
+  const keep = sel.value;
+  const list = calcList();
+  sel.innerHTML = list.map((i) => `<option value="${esc(i.slug)}">${esc(i.display_name || i.name)} · ${esc(i.type)} · ${BUCKET_LABEL[bucket(i)]}</option>`).join("")
+    || `<option value="">No live IPOs right now</option>`;
+  if (keep && list.some((i) => i.slug === keep)) sel.value = keep;
+  renderCalc();
+}
+function renderCalc() {
+  const i = state.data.ipos.find((x) => x.slug === $("cIpo").value);
+  if (!i) { $("cOut").innerHTML = ""; $("cNote").textContent = ""; return; }
+  const n = Math.max(1, Math.min(500, Math.floor(num($("cLots").value) || 1)));
+  const px = num(i.issue_price) ?? num(i.price_max);
+  const lot = num(i.lot_size);
+  const shares = lot * n;
+  const need = px * shares;
+  const g = num(i.gmp?.price);
+  const profit = g === null ? null : g * shares;
+  const value = g === null ? null : (px + g) * shares;
+  const box = (label, val, cls = "", sub = "") => `<div class="calc-box"><span>${label}</span><b class="num ${cls}">${val}</b>${sub ? `<small>${sub}</small>` : ""}</div>`;
+  $("cOut").innerHTML = [
+    box("Money needed", rupee(need), "", `${fmt(n)} lots × ${fmt(lot)} shares × ${rupee(px)}`),
+    box("Shares", fmt(shares), "", `${fmt(lot)} per lot`),
+    box("Expected profit", money(profit), profit === null ? "" : tone(profit) + "-t", g === null ? "No GMP yet" : `GMP ${rupee(g)} per share (${pct(i.gmp.percentage)})`),
+    box("Value at listing", rupee(value), "", g === null ? "—" : `Est. listing ${rupee(i.gmp.estimated_listing_price)} per share`),
+  ].join("");
+  const warn = i.type !== "SME" && need > 200000 && need <= 1000000 ? "Above ₹2 L: this is a Small HNI (sNII) application, not retail. "
+    : i.type !== "SME" && need > 1000000 ? "Above ₹10 L: this is a Big HNI (bNII) application. " : "";
+  $("cNote").innerHTML = `${warn}Profit only if shares are allotted. GMP is unofficial and changes daily. <a href="ipo.html?s=${encodeURIComponent(i.slug)}">Full details →</a>`;
+}
+
 function wire() {
+  $("cIpo").addEventListener("change", renderCalc);
+  $("cLots").addEventListener("input", renderCalc);
   $("tabs").addEventListener("click", (e) => {
     const b = e.target.closest(".tab");
     if (!b) return;
@@ -207,13 +247,13 @@ async function main() {
   const hash = location.hash.slice(1);
   state.tab = ORDER.includes(hash) ? hash : ORDER.find((b) => counts[b]) || "open";
 
-  renderKPIs(); renderCharts(); renderTabs(); renderTable(); wire();
+  renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions(); wire();
 
   // Live: pick up new data without a page reload.
   autoRefresh(() => state.data.updated_at, (fresh) => {
     state.data = fresh;
     $("stamp").textContent = when(fresh.updated_at);
-    renderKPIs(); renderCharts(); renderTabs(); renderTable();
+    renderKPIs(); renderCharts(); renderTabs(); renderTable(); renderCalcOptions();
   });
 }
 main();
