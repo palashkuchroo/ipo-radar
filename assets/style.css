@@ -106,10 +106,10 @@ code { font-family: var(--mono); font-size: .88em; background: rgba(255,255,255,
 table { width: 100%; border-collapse: collapse; }
 th { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); text-align: left; padding: 12px 10px 8px; white-space: nowrap; }
 th.r, td.r { text-align: right; }
-td { padding: 12px 10px; border-top: 1px solid var(--line); vertical-align: middle; white-space: nowrap; }
+td { padding: 12px 9px; border-top: 1px solid var(--line); vertical-align: middle; white-space: nowrap; }
 tr.row { cursor: pointer; transition: background .12s; }
 tr.row:hover { background: var(--card); }
-.co { display: flex; align-items: center; gap: 12px; min-width: 220px; }
+.co { display: flex; align-items: center; gap: 12px; min-width: 200px; }
 .co b { font-weight: 700; display: block; letter-spacing: -.01em; }
 .co small { color: var(--muted); font-size: 12px; }
 .logo { width: 34px; height: 34px; border-radius: 6px; object-fit: contain; background: #f4f4f2; border: 1px solid var(--line); flex: none; }
@@ -210,7 +210,7 @@ b.profit { font-size: 14px; }
 @media (max-width: 900px) { .d-price { align-items: flex-start; } }
 
 /* home calculator */
-.home-calc { margin: 28px 0 0; }
+.home-calc { margin: 0 0 20px; }
 .calc-field { display: flex; flex-direction: column; gap: 6px; }
 .calc-field.grow { flex: 1 1 320px; }
 .calc-field label { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: auto; margin: 0; }
@@ -253,3 +253,8 @@ footer a { color: var(--accent); }
   .calc .mini td, .calc .mini th { padding-left: 6px; padding-right: 6px; }
   .calc .mini td:first-child { white-space: normal; }
 }
+/* long company names wrap instead of widening the table */
+#table td:first-child { white-space: normal; }
+#table .co { min-width: 190px; max-width: 280px; }
+#table .co b { line-height: 1.25; }
+#table .co small { display: block; line-height: 1.3; margin-top: 2px; }

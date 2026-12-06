@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062052";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062058";
 
 const state = { data: null, tab: null, board: "all", q: "" };
 const $ = (id) => document.getElementById(id);
@@ -13,7 +13,6 @@ const COLS = {
     ["Min. invest", (i) => `<span class="num">${rupee(i.min_investment)}</span><br><small class="num" style="color:var(--muted)">${fmt(i.lot_size)} sh</small>`, "r"],
     ["GMP", (i) => gmpCell(i), "r"],
     ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
-    ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
     ["Subscribed", (i) => subCell(i), "r"],
   ],
   closed: [
@@ -23,19 +22,15 @@ const COLS = {
     ["Size", (i) => `<span class="num">${crore(i.issue_size)}</span>`, "r"],
     ["GMP", (i) => gmpCell(i), "r"],
     ["Profit / lot", (i) => profitCell(gmpLotProfit(i), i), "r"],
-    ["Est. listing", (i) => `<span class="num">${rupee(i.gmp?.estimated_listing_price)}</span>`, "r"],
     ["Subscribed", (i) => subCell(i), "r"],
   ],
   listed: [
     ["Company", (i) => company(i)],
     ["Listed", (i) => `<span class="num">${date(i.listing_date)}</span>`],
-    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span>`, "r"],
-    ["Subscribed", (i) => `<span class="num">${times(i.subscription_total)}</span>`, "r"],
-    ["Listing price", (i) => `<span class="num">${rupee(i.listing_price)}</span>`, "r"],
-    ["Listing gain", (i) => `<span class="chip ${tone(i.listing_gain_percent)}">${pct(i.listing_gain_percent)}</span>`, "r"],
+    ["Issue price", (i) => `<span class="num">${rupee(i.issue_price ?? i.price_max)}</span><br><small class="num" style="color:var(--muted)">${times(i.subscription_total)} subscribed</small>`, "r"],
+    ["Listing day", (i) => `<span class="chip ${tone(i.listing_gain_percent)}">${pct(i.listing_gain_percent)}</span><br><small class="num" style="color:var(--muted)">at ${rupee(i.listing_price)}</small>`, "r"],
     ["Profit / lot", (i) => profitCell(listLotProfit(i), i, "at listing"), "r"],
-    ["Price now", (i) => `<span class="num">${rupee(i.cmp)}</span>`, "r"],
-    ["Gain now", (i) => `<span class="chip ${tone(i.current_gain_percent)}">${pct(i.current_gain_percent)}</span>`, "r"],
+    ["Today", (i) => `<span class="chip ${tone(i.current_gain_percent)}">${pct(i.current_gain_percent)}</span><br><small class="num" style="color:var(--muted)">at ${rupee(i.cmp)}</small>`, "r"],
     ["Profit / lot now", (i) => profitCell(nowLotProfit(i), i, "if held"), "r"],
   ],
 };

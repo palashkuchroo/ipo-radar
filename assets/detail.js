@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062052";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062058";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
