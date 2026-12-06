@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:34:40.099Z",
+ "plan": "free",
+ "data": {
+  "slug": "integris-medtech-ipo",
+  "name": "Integris Medtech",
+  "display_name": "Integris Medtech",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Healthcare",
+  "industry": "Medical Equipment & Supplies",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/integris-medtech-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-04",
+   "close_date": "2026-12-08",
+   "allotment_date": "2026-12-09",
+   "refund_date": "2026-12-10",
+   "credit_to_demat_date": "2026-12-10",
+   "listing_date": "2026-12-11"
+  },
+  "issue": {
+   "issue_size": "1112.6",
+   "issue_price": "473",
+   "price_band": "450-473",
+   "price_min": 450,
+   "price_max": 473,
+   "face_value": "1",
+   "lot_size": 31,
+   "min_investment": 14663,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": "8118",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "14",
+   "percentage": "2.96",
+   "kostak": null,
+   "subject_to_sauda": "400,,5600",
+   "estimated_listing_price": 487,
+   "updated_at": "2026-12-06T20:18:03.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.08",
+   "qib": "0.00",
+   "nii": "0.07",
+   "retail": "0.31",
+   "employee": "0",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-06T12:30:35.000000Z",
+   "updated_at_label": "06 Dec 2026, 06:00 PM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/integris-medtech-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}

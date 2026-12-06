@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:35:42.165Z",
+ "plan": "free",
+ "data": {
+  "slug": "shree-balajee-tapes-packaging-sme-ipo",
+  "name": "Shree Balajee Tapes & Packaging",
+  "display_name": "Shree Balajee Tapes & Packaging",
+  "type": "SME",
+  "sub_type": "NSE SME",
+  "sector": "Capital Goods",
+  "industry": "Packaging",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/shree-balajee-tapes-packaging-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-04",
+   "close_date": "2026-12-08",
+   "allotment_date": "2026-12-09",
+   "refund_date": "2026-12-10",
+   "credit_to_demat_date": "2026-12-10",
+   "listing_date": "2026-12-11"
+  },
+  "issue": {
+   "issue_size": "16.54",
+   "issue_price": "114",
+   "price_band": "114",
+   "price_min": 114,
+   "price_max": 114,
+   "face_value": "10",
+   "lot_size": 1200,
+   "min_investment": 136800,
+   "sale_type": "Fresh capital only",
+   "listing_on": "NSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": "SBTAPES",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": "0",
+   "estimated_listing_price": 114,
+   "updated_at": "2026-12-06T20:18:07.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.25",
+   "qib": "0",
+   "nii": "0.12",
+   "retail": "0.39",
+   "employee": "0",
+   "shareholder": null,
+   "anchor": null,
+   "applications": "115",
+   "updated_at": "2026-12-06T12:30:47.000000Z",
+   "updated_at_label": "06 Dec 2026, 06:00 PM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/shree-balajee-tapes-packaging-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:33:38.142Z",
+ "plan": "free",
+ "data": {
+  "slug": "travelstack-tech-ipo",
+  "name": "Travelstack Tech",
+  "display_name": "Travelstack Tech",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Consumer Services",
+  "industry": "Tour, Travel Related Services",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5186-91f280d1f3c7.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-04",
+   "close_date": "2026-12-08",
+   "allotment_date": "2026-12-09",
+   "refund_date": "2026-12-10",
+   "credit_to_demat_date": "2026-12-10",
+   "listing_date": "2026-12-11"
+  },
+  "issue": {
+   "issue_size": "662.65",
+   "issue_price": "175",
+   "price_band": "166-175",
+   "price_min": 166,
+   "price_max": 175,
+   "face_value": "1",
+   "lot_size": 85,
+   "min_investment": 14875,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": "8116",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "2.5",
+   "percentage": "1.43",
+   "kostak": null,
+   "subject_to_sauda": "100,,1400",
+   "estimated_listing_price": 177.5,
+   "updated_at": "2026-12-06T20:18:03.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.15",
+   "qib": "0.24",
+   "nii": "0.01",
+   "retail": "0.09",
+   "employee": "0",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-06T12:30:38.000000Z",
+   "updated_at_label": "06 Dec 2026, 06:00 PM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/travelstack-tech-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}

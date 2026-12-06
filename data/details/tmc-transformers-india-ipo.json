@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-06T20:32:35.563Z",
+ "plan": "free",
+ "data": {
+  "slug": "tmc-transformers-india-ipo",
+  "name": "TMC Transformers India",
+  "display_name": "TMC Transformers India",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Capital Goods",
+  "industry": "Heavy Electrical Equipment",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5235-4448ce533e27.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-04",
+   "close_date": "2026-12-08",
+   "allotment_date": "2026-12-09",
+   "refund_date": "2026-12-10",
+   "credit_to_demat_date": "2026-12-10",
+   "listing_date": "2026-12-11"
+  },
+  "issue": {
+   "issue_size": "549.79",
+   "issue_price": "642",
+   "price_band": "611-642",
+   "price_min": 611,
+   "price_max": 642,
+   "face_value": "10",
+   "lot_size": 23,
+   "min_investment": 14766,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE, NSE",
+   "employee_discount": "Rs 61.00 per share",
+   "bse_scrip_code": "8115",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "32",
+   "percentage": "4.98",
+   "kostak": null,
+   "subject_to_sauda": "600,,8400",
+   "estimated_listing_price": 674,
+   "updated_at": "2026-12-06T20:18:04.000000Z",
+   "updated_at_label": "07 Dec 2026, 01:48 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.14",
+   "qib": "0.00",
+   "nii": "0.11",
+   "retail": "0.57",
+   "employee": "0.92",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-06T12:30:42.000000Z",
+   "updated_at_label": "06 Dec 2026, 06:00 PM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/tmc-transformers-india-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
