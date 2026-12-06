@@ -31,6 +31,14 @@ jobs:
           MAX_CALLS: ${{ vars.MAX_CALLS || '5' }}
         run: node scripts/update.mjs
 
+      - name: Research companies with AI
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          MAX_AI: ${{ vars.MAX_AI || '10' }}
+        run: node scripts/company-ai.mjs
+
       - name: Commit if changed
         run: |
           git config user.name "Palash Kuchroo"

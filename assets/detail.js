@@ -1,4 +1,6 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062115";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062129";
+
+import { snapshot, details as companyDetails, drawChart as drawCompanyChart } from "./company.js?v=202612062129";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -15,10 +17,13 @@ async function main() {
   const list = l.value;
   const hist = h.status === "fulfilled" ? h.value : {};
   const listed = list.ipos.find((i) => i.slug === slug);
-  let det = null;
-  if (listed && listed.has_details !== false) {
-    try { det = await getJSON(`data/details/${encodeURIComponent(slug)}.json`); } catch {}
-  }
+  // Detail file (IPO Guru) and AI company research, both only when saved.
+  const [dr, cr] = await Promise.allSettled([
+    listed && listed.has_details !== false ? getJSON(`data/details/${encodeURIComponent(slug)}.json`) : Promise.reject(),
+    listed && listed.has_company ? getJSON(`data/company/${encodeURIComponent(slug)}.json`) : Promise.reject(),
+  ]);
+  const det = dr.status === "fulfilled" ? dr.value : null;
+  const cdoc = cr.status === "fulfilled" ? cr.value : null;
   document.body.dataset.ready = "1";
 
   const row = list.ipos.find((i) => i.slug === slug);
@@ -59,6 +64,8 @@ async function main() {
 
     ${chancePanel(d, det)}
 
+    ${snapshot(cdoc, d, allotment(d, det))}
+
     ${steps(tl, d.dates_tba)}
 
     <section class="facts">${facts(d, issue, listing)}</section>
@@ -70,7 +77,7 @@ async function main() {
       <div class="panel"><h3>Subscription</h3><p class="sub" id="subSub">Times subscribed, by investor category</p><div class="chart" id="subWrap"><canvas id="subChart"></canvas></div></div>
     </section>
 
-    <section class="stack">${companyBlocks(company, det)}</section>
+    <section class="stack" id="company">${cdoc ? companyDetails(cdoc) : company ? companyBlocks(company, det) : companyPending(d)}</section>
 
 
     <p style="margin:24px 0 8px;font-size:14px;color:var(--muted)">Full page and RHP links: <a href="${esc(d.web_url || "https://www.ipoguru.in/")}" target="_blank" rel="noopener">${esc(d.name)} on IPO Guru ↗</a>${det ? ` · details fetched ${when(det.fetched_at)}` : ""}</p>
@@ -84,7 +91,8 @@ async function main() {
   chartDefaults();
   gmpChart(hist[slug] || [], d);
   subChart(det?.data?.subscription_summary, d);
-  if (company) finChart(company.financials);
+  if (cdoc) drawCompanyChart(cdoc);
+  else if (company) finChart(company.financials);
 }
 
 const pick = (o, keys) => (o ? Object.fromEntries(keys.filter((k) => o[k] !== undefined && o[k] !== null).map((k) => [k, o[k]])) : {});
@@ -120,6 +128,13 @@ function facts(d, issue, listing) {
     ["Price now", rupee(listing.cmp)],
   ];
   return f.map(([l, v]) => `<div class="fact"><label>${l}</label><b>${v}</b></div>`).join("");
+}
+
+function companyPending(d) {
+  const recent = d.is_listed && d.listing_date && (Date.now() - new Date(d.listing_date)) / 864e5 <= 30;
+  return `<div class="locked"><b>Company profit or loss, projects and health check.</b> ${!d.is_listed || recent
+    ? "AI research for this IPO is not done yet. It runs with each data update (11:30 AM and 6:30 PM IST) and fills this page in."
+    : "AI company research covers open, upcoming, closed and recently listed IPOs only."}</div>`;
 }
 
 function companyBlocks(company, det) {

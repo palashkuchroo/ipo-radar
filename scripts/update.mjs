@@ -128,7 +128,10 @@ async function main() {
   }
 
   // Mark which issues have a detail file, so the page only asks for those.
-  for (const ipo of ipos) ipo.has_details = existsSync(path.join(DATA, "details", ipo.slug + ".json"));
+  for (const ipo of ipos) {
+    ipo.has_details = existsSync(path.join(DATA, "details", ipo.slug + ".json"));
+    ipo.has_company = existsSync(path.join(DATA, "company", ipo.slug + ".json"));
+  }
   await write(path.join(DATA, "ipos.json"), { demo: false, plan, updated_at: now, ipos });
 
   console.log(`Done. ${calls} calls this run, ${remaining} left today.`);
