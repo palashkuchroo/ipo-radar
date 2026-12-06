@@ -124,6 +124,92 @@ export const C = {
   series: ["#f5b73b", "#2ee07f", "#5aa9ff", "#c08bff", "#ff5c52", "#3fd5d0"],
 };
 
+const rgba = (hex, a) => {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+};
+
+// Bar fill that fades in from the zero line to the bar's end.
+export function fade(color, { horizontal = false, faint = 0.18, strong = 1 } = {}) {
+  return (ctx) => {
+    const chart = ctx.chart, a = chart.chartArea;
+    const scale = horizontal ? chart.scales.x : chart.scales.y;
+    if (!a || !scale) return color;
+    const v = ctx.raw;
+    const g = horizontal
+      ? chart.ctx.createLinearGradient(a.left, 0, a.right, 0)
+      : chart.ctx.createLinearGradient(0, a.bottom, 0, a.top);
+    const span = horizontal ? a.right - a.left : a.bottom - a.top;
+    const zeroPx = scale.getPixelForValue(0);
+    let z = horizontal ? (zeroPx - a.left) / span : (a.bottom - zeroPx) / span;
+    z = Math.min(1, Math.max(0, z));
+    if (v < 0) { g.addColorStop(0, rgba(color, strong)); g.addColorStop(z, rgba(color, faint)); g.addColorStop(1, rgba(color, faint)); }
+    else { g.addColorStop(0, rgba(color, faint)); g.addColorStop(z, rgba(color, faint)); g.addColorStop(1, rgba(color, strong)); }
+    return g;
+  };
+}
+
+// Area fill under a line: color at the top, clear at the bottom.
+export function areaFill(color, top = 0.35) {
+  return (ctx) => {
+    const a = ctx.chart.chartArea;
+    if (!a) return rgba(color, 0.1);
+    const g = ctx.chart.ctx.createLinearGradient(0, a.top, 0, a.bottom);
+    g.addColorStop(0, rgba(color, top));
+    g.addColorStop(1, rgba(color, 0));
+    return g;
+  };
+}
+
+// Writes each bar's value at its tip. options.plugins.valueLabels.format(v, i, di) -> text
+export const valueLabels = {
+  id: "valueLabels",
+  afterDatasetsDraw(chart, _args, opts) {
+    if (!opts || !opts.format) return;
+    const { ctx } = chart;
+    const horiz = chart.options.indexAxis === "y";
+    ctx.save();
+    ctx.font = `600 ${opts.size || 11}px 'JetBrains Mono', monospace`;
+    chart.data.datasets.forEach((ds, di) => {
+      const meta = chart.getDatasetMeta(di);
+      if (meta.hidden) return;
+      meta.data.forEach((el, i) => {
+        const v = ds.data[i];
+        if (v === null || v === undefined) return;
+        const txt = opts.format(v, i, di);
+        if (!txt) return;
+        ctx.fillStyle = opts.color ? opts.color(v, i, di) : C.ink;
+        if (horiz) {
+          ctx.textBaseline = "middle";
+          ctx.textAlign = v < 0 ? "right" : "left";
+          ctx.fillText(txt, el.x + (v < 0 ? -7 : 7), el.y);
+        } else {
+          ctx.textAlign = "center";
+          ctx.textBaseline = v < 0 ? "top" : "bottom";
+          ctx.fillText(txt, el.x, el.y + (v < 0 ? 6 : -6));
+        }
+      });
+    });
+    ctx.restore();
+  },
+};
+
+// Soft glow behind line charts.
+export const glow = {
+  id: "glow",
+  beforeDatasetDraw(chart, args, opts) {
+    if (!opts || !opts.color) return;
+    chart.ctx.save();
+    chart.ctx.shadowColor = opts.color;
+    chart.ctx.shadowBlur = opts.blur ?? 14;
+    chart.ctx.shadowOffsetY = 4;
+  },
+  afterDatasetDraw(chart, args, opts) {
+    if (!opts || !opts.color) return;
+    chart.ctx.restore();
+  },
+};
+
 export function chartDefaults() {
   const Chart = window.Chart;
   Chart.defaults.font.family = "'JetBrains Mono', ui-monospace, monospace";
@@ -135,8 +221,19 @@ export function chartDefaults() {
   Chart.defaults.plugins.tooltip.backgroundColor = "#1f1f24";
   Chart.defaults.plugins.tooltip.borderColor = "#34343a";
   Chart.defaults.plugins.tooltip.borderWidth = 1;
-  Chart.defaults.plugins.tooltip.padding = 10;
-  Chart.defaults.plugins.tooltip.cornerRadius = 4;
+  Chart.defaults.plugins.tooltip.padding = 12;
+  Chart.defaults.plugins.tooltip.cornerRadius = 8;
+  Chart.defaults.plugins.tooltip.titleFont = { family: "'Inter Tight', sans-serif", size: 13, weight: "600" };
+  Chart.defaults.plugins.tooltip.bodyFont = { family: "'JetBrains Mono', monospace", size: 12 };
+  Chart.defaults.plugins.tooltip.displayColors = false;
+  Chart.defaults.plugins.legend.labels.usePointStyle = true;
+  Chart.defaults.plugins.legend.labels.pointStyle = "circle";
+  Chart.defaults.plugins.legend.labels.padding = 14;
+  Chart.defaults.scale.border.display = false;
+  Chart.defaults.scale.border.dash = [3, 5];
+  Chart.defaults.scale.grid.color = C.grid;
+  Chart.defaults.scale.grid.drawTicks = false;
+  Chart.defaults.scale.ticks.padding = 8;
   Chart.defaults.maintainAspectRatio = false;
   Chart.defaults.animation.duration = 500;
 }

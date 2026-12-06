@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh } from "./common.js";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js";
 
 const state = { data: null, tab: null, board: "all", q: "" };
 const $ = (id) => document.getElementById(id);
@@ -116,52 +116,87 @@ function renderCharts() {
   charts.forEach((c) => c.destroy());
   charts = [];
   chartDefaults();
-  const short = (s) => (s.length > 22 ? s.slice(0, 21) + "…" : s);
+  const short = (s) => (s.length > 20 ? s.slice(0, 19) + "…" : s);
+  const nameTicks = { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 12, weight: "500" } };
 
+  // 1. GMP of issues not listed yet: horizontal, fading bars, % + profit per lot at the tip.
   const live = state.data.ipos
     .filter((i) => !i.is_listed && num(i.gmp?.percentage) !== null)
     .sort((a, b) => num(b.gmp.percentage) - num(a.gmp.percentage))
     .slice(0, 12);
   if (!live.length) $("gmpWrap").innerHTML = `<div class="empty">No GMP readings for live issues yet.</div>`;
   else {
-    $("gmpWrap").style.height = Math.max(200, live.length * 30 + 40) + "px";
+    $("gmpWrap").style.height = Math.max(220, live.length * 34 + 30) + "px";
     charts.push(new Chart($("gmpChart"), {
       type: "bar",
+      plugins: [valueLabels],
       data: {
         labels: live.map((i) => short(i.display_name || i.name)),
         datasets: [{
           data: live.map((i) => num(i.gmp.percentage)),
-          backgroundColor: live.map((i) => (num(i.gmp.percentage) >= 0 ? C.up : C.down)),
-          borderRadius: 3, barThickness: 16,
+          backgroundColor: (ctx) => fade(ctx.raw >= 0 ? C.up : C.down, { horizontal: true, faint: 0.12 })(ctx),
+          hoverBackgroundColor: live.map((i) => (num(i.gmp.percentage) >= 0 ? C.up : C.down)),
+          borderRadius: 999, borderSkipped: false, barThickness: 14,
         }],
       },
       options: {
         indexAxis: "y",
-        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (c) => { const i = live[c.dataIndex]; return [` GMP ₹${i.gmp.price} (${pct(i.gmp.percentage)}) · est. ₹${fmt(i.gmp.estimated_listing_price)}`, ` Profit per lot: ${money(gmpLotProfit(i))}`]; } } } },
-        scales: { x: { ticks: { callback: (v) => v + "%" }, grid: { color: C.grid } }, y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 12 } } } },
+        layout: { padding: { right: 118 } },
+        plugins: {
+          legend: { display: false },
+          valueLabels: {
+            format: (v, i) => `${pct(v)}  ${money(gmpLotProfit(live[i]))}/lot`,
+            color: (v) => (v > 0 ? C.up : v < 0 ? C.down : C.muted),
+          },
+          tooltip: { callbacks: {
+            title: (c) => live[c[0].dataIndex].display_name || live[c[0].dataIndex].name,
+            label: (c) => { const i = live[c.dataIndex]; return [`GMP ₹${i.gmp.price} · ${pct(i.gmp.percentage)}`, `Est. listing ₹${fmt(i.gmp.estimated_listing_price)}`, `Profit / lot ${money(gmpLotProfit(i))}`]; },
+          } },
+        },
+        scales: {
+          x: { display: false, beginAtZero: true },
+          y: { grid: { display: false }, ticks: nameTicks },
+        },
+        onHover: (e, el) => (e.native.target.style.cursor = el.length ? "pointer" : "default"),
         onClick: (e, el) => el[0] && go(live[el[0].index].slug),
       },
     }));
   }
 
+  // 2. Recent listings: listing-day gain vs today, horizontal pairs around a zero line.
   const listed = state.data.ipos
     .filter((i) => i.is_listed && num(i.listing_gain_percent) !== null)
     .sort((a, b) => (b.listing_date || "").localeCompare(a.listing_date || ""))
-    .slice(0, 10).reverse();
+    .slice(0, 10);
   if (!listed.length) $("listWrap").innerHTML = `<div class="empty">No listings in the last 3 months.</div>`;
   else {
+    $("listWrap").style.height = Math.max(280, listed.length * 54 + 60) + "px";
     charts.push(new Chart($("listChart"), {
       type: "bar",
+      plugins: [valueLabels],
       data: {
         labels: listed.map((i) => short(i.display_name || i.name)),
         datasets: [
-          { label: "Listing day", data: listed.map((i) => num(i.listing_gain_percent)), backgroundColor: C.accent, borderRadius: 3, maxBarThickness: 22 },
-          { label: "Today", data: listed.map((i) => num(i.current_gain_percent)), backgroundColor: listed.map((i) => (num(i.current_gain_percent) >= 0 ? C.up : C.down)), borderRadius: 3, maxBarThickness: 22 },
+          { label: "Listing day", data: listed.map((i) => num(i.listing_gain_percent)), backgroundColor: fade(C.accent, { horizontal: true, faint: 0.15 }), hoverBackgroundColor: C.accent, borderRadius: 999, borderSkipped: false, barThickness: 10, categoryPercentage: 0.78, barPercentage: 1 },
+          { label: "Today", data: listed.map((i) => num(i.current_gain_percent)), backgroundColor: (ctx) => fade(ctx.raw >= 0 ? C.up : C.down, { horizontal: true, faint: 0.15 })(ctx), borderRadius: 999, borderSkipped: false, barThickness: 10, categoryPercentage: 0.78, barPercentage: 1 },
         ],
       },
       options: {
-        plugins: { legend: { position: "top", align: "end", labels: { generateLabels: (ch) => Chart.defaults.plugins.legend.labels.generateLabels(ch).map((l) => (l.text === "Today" ? { ...l, fillStyle: C.up, strokeStyle: C.up } : l)) } }, tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: ${pct(c.raw)}` } } },
-        scales: { y: { ticks: { callback: (v) => v + "%" } }, x: { grid: { display: false }, ticks: { maxRotation: 40, minRotation: 0, autoSkip: false, font: { size: 10 } } } },
+        indexAxis: "y",
+        layout: { padding: { right: 8, left: 4 } },
+        plugins: {
+          legend: { position: "top", align: "end", labels: { generateLabels: (ch) => Chart.defaults.plugins.legend.labels.generateLabels(ch).map((l, k) => ({ ...l, fillStyle: k === 0 ? C.accent : C.up, strokeStyle: "transparent" })) } },
+          valueLabels: { size: 10, format: (v) => (Math.abs(v) < 0.05 ? "" : pct(v)), color: (v, i, di) => (di === 0 ? C.accent : v >= 0 ? C.up : C.down) },
+          tooltip: { callbacks: {
+            title: (c) => listed[c[0].dataIndex].display_name || listed[c[0].dataIndex].name,
+            label: (c) => { const i = listed[c.dataIndex]; return c.datasetIndex === 0 ? `Listing day ${pct(c.raw)} · ${money(listLotProfit(i))}/lot` : `Today ${pct(c.raw)} · ${money(nowLotProfit(i))}/lot`; },
+          } },
+        },
+        scales: {
+          x: { grace: "22%", ticks: { display: false }, grid: { color: (c) => (c.tick.value === 0 ? "rgba(255,255,255,.28)" : "transparent"), lineWidth: (c) => (c.tick.value === 0 ? 1.5 : 0) }, border: { display: false, dash: [] } },
+          y: { grid: { display: false }, ticks: nameTicks },
+        },
+        onHover: (e, el) => (e.native.target.style.cursor = el.length ? "pointer" : "default"),
         onClick: (e, el) => el[0] && go(listed[el[0].index].slug),
       },
     }));
@@ -205,7 +240,7 @@ function renderCalc() {
   ].join("");
   const warn = i.type !== "SME" && need > 200000 && need <= 1000000 ? "Above ₹2 L: this is a Small HNI (sNII) application, not retail. "
     : i.type !== "SME" && need > 1000000 ? "Above ₹10 L: this is a Big HNI (bNII) application. " : "";
-  $("cNote").innerHTML = `${warn}Profit only if shares are allotted. GMP is unofficial and changes daily. <a href="ipo.html?s=${encodeURIComponent(i.slug)}">Full details →</a>`;
+  $("cNote").innerHTML = `${warn}Estimate from today's market value (GMP). You profit only if shares are allotted. For education only, not a tip or advice. <a href="ipo.html?s=${encodeURIComponent(i.slug)}">Full details →</a>`;
 }
 
 function wire() {
