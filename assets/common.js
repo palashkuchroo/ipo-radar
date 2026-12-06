@@ -169,7 +169,7 @@ export const valueLabels = {
     const { ctx } = chart;
     const horiz = chart.options.indexAxis === "y";
     ctx.save();
-    ctx.font = `600 ${opts.size || 11}px 'JetBrains Mono', monospace`;
+    ctx.font = `700 ${opts.size || 11}px 'JetBrains Mono', monospace`;
     chart.data.datasets.forEach((ds, di) => {
       const meta = chart.getDatasetMeta(di);
       if (meta.hidden) return;
@@ -213,6 +213,7 @@ export const glow = {
 export function chartDefaults() {
   const Chart = window.Chart;
   Chart.defaults.font.family = "'JetBrains Mono', ui-monospace, monospace";
+  Chart.defaults.font.weight = "600";
   Chart.defaults.font.size = 11;
   Chart.defaults.color = C.muted;
   Chart.defaults.borderColor = C.grid;
@@ -223,7 +224,7 @@ export function chartDefaults() {
   Chart.defaults.plugins.tooltip.borderWidth = 1;
   Chart.defaults.plugins.tooltip.padding = 12;
   Chart.defaults.plugins.tooltip.cornerRadius = 8;
-  Chart.defaults.plugins.tooltip.titleFont = { family: "'Inter Tight', sans-serif", size: 13, weight: "600" };
+  Chart.defaults.plugins.tooltip.titleFont = { family: "'Inter', sans-serif", size: 13, weight: "600" };
   Chart.defaults.plugins.tooltip.bodyFont = { family: "'JetBrains Mono', monospace", size: 12 };
   Chart.defaults.plugins.tooltip.displayColors = false;
   Chart.defaults.plugins.legend.labels.usePointStyle = true;

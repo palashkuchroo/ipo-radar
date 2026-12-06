@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062044";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels } from "./common.js?v=202612062050";
 
 const state = { data: null, tab: null, board: "all", q: "" };
 const $ = (id) => document.getElementById(id);
@@ -117,7 +117,7 @@ function renderCharts() {
   charts = [];
   chartDefaults();
   const short = (s) => (s.length > 20 ? s.slice(0, 19) + "…" : s);
-  const nameTicks = { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 12, weight: "500" } };
+  const nameTicks = { color: C.ink, font: { family: "'Inter', sans-serif", size: 12, weight: "500" } };
 
   // 1. GMP of issues not listed yet: horizontal, fading bars, % + profit per lot at the tip.
   const live = state.data.ipos

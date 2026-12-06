@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062044";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow } from "./common.js?v=202612062050";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");
@@ -300,7 +300,7 @@ function subChart(sum, d) {
       },
       scales: {
         x: { display: false, beginAtZero: true },
-        y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter Tight', sans-serif", size: 13, weight: "500" } } },
+        y: { grid: { display: false }, ticks: { color: C.ink, font: { family: "'Inter', sans-serif", size: 13, weight: "500" } } },
       },
     },
   });
