@@ -1,0 +1,177 @@
+{
+ "fetched_at": "2026-12-06T20:08:24.289Z",
+ "plan": "demo",
+ "data": {
+  "slug": "mock-fintech-systems-ipo",
+  "name": "Mock Fintech Systems",
+  "display_name": "Mock Fintech Systems",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Financial Services",
+  "industry": "Fintech",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "logo": null,
+  "open_date": "2026-12-14",
+  "close_date": "2026-12-16",
+  "allotment_date": "2026-12-17",
+  "listing_date": "2026-12-19",
+  "price_band": "512-540",
+  "price_min": 512,
+  "price_max": 540,
+  "issue_price": null,
+  "issue_size": "3,800.00",
+  "lot_size": 27,
+  "min_investment": 14580,
+  "gmp": {
+   "price": "45",
+   "percentage": "8.33",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 585,
+   "updated_at": "2026-12-06T20:08:24.286Z",
+   "updated_at_label": "Demo reading"
+  },
+  "subscription_total": null,
+  "listing_price": null,
+  "listing_gain_percent": null,
+  "cmp": null,
+  "current_gain_percent": null,
+  "web_url": "https://www.ipoguru.in/",
+  "timeline": {
+   "open_date": "2026-12-14",
+   "close_date": "2026-12-16",
+   "allotment_date": "2026-12-17",
+   "refund_date": "2026-12-17",
+   "credit_to_demat_date": "2026-12-19",
+   "listing_date": "2026-12-19"
+  },
+  "issue": {
+   "issue_size": "3,800.00",
+   "issue_price": null,
+   "price_band": "512-540",
+   "price_min": 512,
+   "price_max": 540,
+   "face_value": "2",
+   "lot_size": 27,
+   "min_investment": 14580,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE"
+  },
+  "subscription_summary": null,
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "lot_calculator": [
+   {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 27,
+    "amount": 14580
+   },
+   {
+    "label": "Retail (Max)",
+    "lots": 13,
+    "shares": 351,
+    "amount": 189540
+   },
+   {
+    "label": "S-HNI (Min)",
+    "lots": 14,
+    "shares": 378,
+    "amount": 204120
+   }
+  ],
+  "company": {
+   "about": "Mock Fintech Systems is a fictional company used as sample data. It shows how a real fintech IPO will look on this page once live data is connected.",
+   "strengths": [
+    "Revenue has grown every year for three years.",
+    "Low debt compared with peers.",
+    "Wide customer base, no single client above 10% of sales."
+   ],
+   "risks": [
+    "Margins depend on raw material prices.",
+    "Part of the issue is an offer for sale, so not all money goes to the company.",
+    "Sample data only. Not a real company."
+   ],
+   "financials": {
+    "headers": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "unit": "Rs. Crore",
+    "rows": [
+     {
+      "metric": "Assets",
+      "data": [
+       "1,468.8",
+       "1,080",
+       "794.12"
+      ]
+     },
+     {
+      "metric": "Total Income",
+      "data": [
+       "1,088",
+       "800",
+       "588.24"
+      ]
+     },
+     {
+      "metric": "Profit After Tax",
+      "data": [
+       "108.8",
+       "68",
+       "41.18"
+      ]
+     },
+     {
+      "metric": "Net Worth",
+      "data": [
+       "598.4",
+       "440",
+       "323.53"
+      ]
+     },
+     {
+      "metric": "Total Borrowing",
+      "data": [
+       "239.36",
+       "216",
+       "188.24"
+      ]
+     }
+    ]
+   },
+   "kpis": [
+    {
+     "kpi": "ROE",
+     "value": "20.00%"
+    },
+    {
+     "kpi": "ROCE",
+     "value": "20.00%"
+    },
+    {
+     "kpi": "Debt/Equity",
+     "value": "0.20"
+    },
+    {
+     "kpi": "PAT Margin",
+     "value": "9.00%"
+    },
+    {
+     "kpi": "P/E (post issue)",
+     "value": "31.00"
+    }
+   ]
+  }
+ }
+}

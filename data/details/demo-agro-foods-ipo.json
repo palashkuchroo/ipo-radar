@@ -1,0 +1,185 @@
+{
+ "fetched_at": "2026-12-06T20:08:24.288Z",
+ "plan": "demo",
+ "data": {
+  "slug": "demo-agro-foods-ipo",
+  "name": "Demo Agro Foods",
+  "display_name": "Demo Agro Foods",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "FMCG",
+  "industry": "Packaged Foods",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "logo": null,
+  "open_date": "2026-12-07",
+  "close_date": "2026-12-09",
+  "allotment_date": "2026-12-10",
+  "listing_date": "2026-12-12",
+  "price_band": "96-101",
+  "price_min": 96,
+  "price_max": 101,
+  "issue_price": "101",
+  "issue_size": "612.00",
+  "lot_size": 148,
+  "min_investment": 14948,
+  "gmp": {
+   "price": "6.5",
+   "percentage": "6.44",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 107.5,
+   "updated_at": "2026-12-06T20:08:24.285Z",
+   "updated_at_label": "Demo reading"
+  },
+  "subscription_total": "1.15",
+  "listing_price": null,
+  "listing_gain_percent": null,
+  "cmp": null,
+  "current_gain_percent": null,
+  "web_url": "https://www.ipoguru.in/",
+  "timeline": {
+   "open_date": "2026-12-07",
+   "close_date": "2026-12-09",
+   "allotment_date": "2026-12-10",
+   "refund_date": "2026-12-10",
+   "credit_to_demat_date": "2026-12-12",
+   "listing_date": "2026-12-12"
+  },
+  "issue": {
+   "issue_size": "612.00",
+   "issue_price": "101",
+   "price_band": "96-101",
+   "price_min": 96,
+   "price_max": 101,
+   "face_value": "2",
+   "lot_size": 148,
+   "min_investment": 14948,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE"
+  },
+  "subscription_summary": {
+   "qib": "2.18",
+   "nii": "1.49",
+   "retail": "0.69",
+   "employee": "0.46",
+   "total": "1.15",
+   "applications": "56150",
+   "updated_at_label": "Demo reading"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "lot_calculator": [
+   {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 148,
+    "amount": 14948
+   },
+   {
+    "label": "Retail (Max)",
+    "lots": 13,
+    "shares": 1924,
+    "amount": 194324
+   },
+   {
+    "label": "S-HNI (Min)",
+    "lots": 14,
+    "shares": 2072,
+    "amount": 209272
+   }
+  ],
+  "company": {
+   "about": "Demo Agro Foods is a fictional company used as sample data. It shows how a real packaged foods IPO will look on this page once live data is connected.",
+   "strengths": [
+    "Revenue has grown every year for three years.",
+    "Low debt compared with peers.",
+    "Wide customer base, no single client above 10% of sales."
+   ],
+   "risks": [
+    "Margins depend on raw material prices.",
+    "Part of the issue is an offer for sale, so not all money goes to the company.",
+    "Sample data only. Not a real company."
+   ],
+   "financials": {
+    "headers": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "unit": "Rs. Crore",
+    "rows": [
+     {
+      "metric": "Assets",
+      "data": [
+       "1,219.05",
+       "896.36",
+       "659.09"
+      ]
+     },
+     {
+      "metric": "Total Income",
+      "data": [
+       "903",
+       "663.97",
+       "488.21"
+      ]
+     },
+     {
+      "metric": "Profit After Tax",
+      "data": [
+       "90.3",
+       "56.44",
+       "34.17"
+      ]
+     },
+     {
+      "metric": "Net Worth",
+      "data": [
+       "496.65",
+       "365.18",
+       "268.52"
+      ]
+     },
+     {
+      "metric": "Total Borrowing",
+      "data": [
+       "198.66",
+       "179.27",
+       "156.23"
+      ]
+     }
+    ]
+   },
+   "kpis": [
+    {
+     "kpi": "ROE",
+     "value": "15.00%"
+    },
+    {
+     "kpi": "ROCE",
+     "value": "22.00%"
+    },
+    {
+     "kpi": "Debt/Equity",
+     "value": "0.50"
+    },
+    {
+     "kpi": "PAT Margin",
+     "value": "10.00%"
+    },
+    {
+     "kpi": "P/E (post issue)",
+     "value": "26.00"
+    }
+   ]
+  }
+ }
+}

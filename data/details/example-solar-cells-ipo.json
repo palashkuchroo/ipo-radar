@@ -1,0 +1,185 @@
+{
+ "fetched_at": "2026-12-06T20:08:24.288Z",
+ "plan": "demo",
+ "data": {
+  "slug": "example-solar-cells-ipo",
+  "name": "Example Solar Cells",
+  "display_name": "Example Solar Cells",
+  "type": "SME",
+  "sub_type": "Equity",
+  "sector": "Power",
+  "industry": "Solar Equipment",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "logo": null,
+  "open_date": "2026-12-05",
+  "close_date": "2026-12-07",
+  "allotment_date": "2026-12-08",
+  "listing_date": "2026-12-10",
+  "price_band": "118-124",
+  "price_min": 118,
+  "price_max": 124,
+  "issue_price": "124",
+  "issue_size": "48.36",
+  "lot_size": 1000,
+  "min_investment": 124000,
+  "gmp": {
+   "price": "22",
+   "percentage": "17.74",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 146,
+   "updated_at": "2026-12-06T20:08:24.285Z",
+   "updated_at_label": "Demo reading"
+  },
+  "subscription_total": "38.70",
+  "listing_price": null,
+  "listing_gain_percent": null,
+  "cmp": null,
+  "current_gain_percent": null,
+  "web_url": "https://www.ipoguru.in/",
+  "timeline": {
+   "open_date": "2026-12-05",
+   "close_date": "2026-12-07",
+   "allotment_date": "2026-12-08",
+   "refund_date": "2026-12-08",
+   "credit_to_demat_date": "2026-12-10",
+   "listing_date": "2026-12-10"
+  },
+  "issue": {
+   "issue_size": "48.36",
+   "issue_price": "124",
+   "price_band": "118-124",
+   "price_min": 118,
+   "price_max": 124,
+   "face_value": "10",
+   "lot_size": 1000,
+   "min_investment": 124000,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "NSE SME"
+  },
+  "subscription_summary": {
+   "qib": "73.53",
+   "nii": "50.31",
+   "retail": "23.22",
+   "employee": "15.48",
+   "total": "38.70",
+   "applications": "1595700",
+   "updated_at_label": "Demo reading"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "lot_calculator": [
+   {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 1000,
+    "amount": 124000
+   },
+   {
+    "label": "Retail (Max)",
+    "lots": 1,
+    "shares": 1000,
+    "amount": 124000
+   },
+   {
+    "label": "S-HNI (Min)",
+    "lots": 2,
+    "shares": 2000,
+    "amount": 248000
+   }
+  ],
+  "company": {
+   "about": "Example Solar Cells is a fictional company used as sample data. It shows how a real solar equipment IPO will look on this page once live data is connected.",
+   "strengths": [
+    "Revenue has grown every year for three years.",
+    "Low debt compared with peers.",
+    "Wide customer base, no single client above 10% of sales."
+   ],
+   "risks": [
+    "Margins depend on raw material prices.",
+    "Part of the issue is an offer for sale, so not all money goes to the company.",
+    "Sample data only. Not a real company."
+   ],
+   "financials": {
+    "headers": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "unit": "Rs. Crore",
+    "rows": [
+     {
+      "metric": "Assets",
+      "data": [
+       "1,418.85",
+       "1,091.42",
+       "839.56"
+      ]
+     },
+     {
+      "metric": "Total Income",
+      "data": [
+       "1,051",
+       "808.46",
+       "621.89"
+      ]
+     },
+     {
+      "metric": "Profit After Tax",
+      "data": [
+       "105.1",
+       "68.72",
+       "43.53"
+      ]
+     },
+     {
+      "metric": "Net Worth",
+      "data": [
+       "578.05",
+       "444.65",
+       "342.04"
+      ]
+     },
+     {
+      "metric": "Total Borrowing",
+      "data": [
+       "231.22",
+       "218.28",
+       "199.01"
+      ]
+     }
+    ]
+   },
+   "kpis": [
+    {
+     "kpi": "ROE",
+     "value": "19.00%"
+    },
+    {
+     "kpi": "ROCE",
+     "value": "19.00%"
+    },
+    {
+     "kpi": "Debt/Equity",
+     "value": "0.50"
+    },
+    {
+     "kpi": "PAT Margin",
+     "value": "14.00%"
+    },
+    {
+     "kpi": "P/E (post issue)",
+     "value": "30.00"
+    }
+   ]
+  }
+ }
+}

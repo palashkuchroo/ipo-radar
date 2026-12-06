@@ -1,0 +1,185 @@
+{
+ "fetched_at": "2026-12-06T20:08:24.288Z",
+ "plan": "demo",
+ "data": {
+  "slug": "sample-granite-works-ipo",
+  "name": "Sample Granite Works",
+  "display_name": "Sample Granite Works",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Consumer Durables",
+  "industry": "Ceramics",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "logo": null,
+  "open_date": "2026-12-06",
+  "close_date": "2026-12-08",
+  "allotment_date": "2026-12-09",
+  "listing_date": "2026-12-11",
+  "price_band": "210-222",
+  "price_min": 210,
+  "price_max": 222,
+  "issue_price": "222",
+  "issue_size": "1,140.50",
+  "lot_size": 67,
+  "min_investment": 14874,
+  "gmp": {
+   "price": "31",
+   "percentage": "13.96",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 253,
+   "updated_at": "2026-12-06T20:08:24.277Z",
+   "updated_at_label": "Demo reading"
+  },
+  "subscription_total": "4.82",
+  "listing_price": null,
+  "listing_gain_percent": null,
+  "cmp": null,
+  "current_gain_percent": null,
+  "web_url": "https://www.ipoguru.in/",
+  "timeline": {
+   "open_date": "2026-12-06",
+   "close_date": "2026-12-08",
+   "allotment_date": "2026-12-09",
+   "refund_date": "2026-12-09",
+   "credit_to_demat_date": "2026-12-11",
+   "listing_date": "2026-12-11"
+  },
+  "issue": {
+   "issue_size": "1,140.50",
+   "issue_price": "222",
+   "price_band": "210-222",
+   "price_min": 210,
+   "price_max": 222,
+   "face_value": "2",
+   "lot_size": 67,
+   "min_investment": 14874,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE"
+  },
+  "subscription_summary": {
+   "qib": "9.16",
+   "nii": "6.27",
+   "retail": "2.89",
+   "employee": "1.93",
+   "total": "4.82",
+   "applications": "206620",
+   "updated_at_label": "Demo reading"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "lot_calculator": [
+   {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 67,
+    "amount": 14874
+   },
+   {
+    "label": "Retail (Max)",
+    "lots": 13,
+    "shares": 871,
+    "amount": 193362
+   },
+   {
+    "label": "S-HNI (Min)",
+    "lots": 14,
+    "shares": 938,
+    "amount": 208236
+   }
+  ],
+  "company": {
+   "about": "Sample Granite Works is a fictional company used as sample data. It shows how a real ceramics IPO will look on this page once live data is connected.",
+   "strengths": [
+    "Revenue has grown every year for three years.",
+    "Low debt compared with peers.",
+    "Wide customer base, no single client above 10% of sales."
+   ],
+   "risks": [
+    "Margins depend on raw material prices.",
+    "Part of the issue is an offer for sale, so not all money goes to the company.",
+    "Sample data only. Not a real company."
+   ],
+   "financials": {
+    "headers": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "unit": "Rs. Crore",
+    "rows": [
+     {
+      "metric": "Assets",
+      "data": [
+       "1,468.8",
+       "1,080",
+       "794.12"
+      ]
+     },
+     {
+      "metric": "Total Income",
+      "data": [
+       "1,088",
+       "800",
+       "588.24"
+      ]
+     },
+     {
+      "metric": "Profit After Tax",
+      "data": [
+       "108.8",
+       "68",
+       "41.18"
+      ]
+     },
+     {
+      "metric": "Net Worth",
+      "data": [
+       "598.4",
+       "440",
+       "323.53"
+      ]
+     },
+     {
+      "metric": "Total Borrowing",
+      "data": [
+       "239.36",
+       "216",
+       "188.24"
+      ]
+     }
+    ]
+   },
+   "kpis": [
+    {
+     "kpi": "ROE",
+     "value": "20.00%"
+    },
+    {
+     "kpi": "ROCE",
+     "value": "20.00%"
+    },
+    {
+     "kpi": "Debt/Equity",
+     "value": "0.20"
+    },
+    {
+     "kpi": "PAT Margin",
+     "value": "9.00%"
+    },
+    {
+     "kpi": "P/E (post issue)",
+     "value": "31.00"
+    }
+   ]
+  }
+ }
+}

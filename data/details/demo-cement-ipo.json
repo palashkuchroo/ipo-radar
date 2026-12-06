@@ -1,0 +1,183 @@
+{
+ "fetched_at": "2026-12-06T20:08:24.289Z",
+ "plan": "demo",
+ "data": {
+  "slug": "demo-cement-ipo",
+  "name": "Demo Cement",
+  "display_name": "Demo Cement",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Construction Materials",
+  "industry": "Cement",
+  "status": "Closed",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": true,
+  "logo": null,
+  "open_date": "2026-11-17",
+  "close_date": "2026-11-19",
+  "allotment_date": "2026-11-20",
+  "listing_date": "2026-11-22",
+  "price_band": "145-152",
+  "price_min": 145,
+  "price_max": 152,
+  "issue_price": "152",
+  "issue_size": "1,980.00",
+  "lot_size": 98,
+  "min_investment": 14896,
+  "gmp": {
+   "price": null,
+   "percentage": null,
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "subscription_total": "0.86",
+  "listing_price": "142.73",
+  "listing_gain_percent": -6.1,
+  "cmp": "137.86",
+  "current_gain_percent": -9.3,
+  "web_url": "https://www.ipoguru.in/",
+  "timeline": {
+   "open_date": "2026-11-17",
+   "close_date": "2026-11-19",
+   "allotment_date": "2026-11-20",
+   "refund_date": "2026-11-20",
+   "credit_to_demat_date": "2026-11-22",
+   "listing_date": "2026-11-22"
+  },
+  "issue": {
+   "issue_size": "1,980.00",
+   "issue_price": "152",
+   "price_band": "145-152",
+   "price_min": 145,
+   "price_max": 152,
+   "face_value": "2",
+   "lot_size": 98,
+   "min_investment": 14896,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE"
+  },
+  "subscription_summary": {
+   "qib": "1.63",
+   "nii": "1.12",
+   "retail": "0.52",
+   "employee": "0.34",
+   "total": "0.86",
+   "applications": "44260",
+   "updated_at_label": "Demo reading"
+  },
+  "listing": {
+   "listing_price": "142.73",
+   "listing_gain_percent": -6.1,
+   "cmp": "137.86",
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": -9.3
+  },
+  "lot_calculator": [
+   {
+    "label": "Retail (Min)",
+    "lots": 1,
+    "shares": 98,
+    "amount": 14896
+   },
+   {
+    "label": "Retail (Max)",
+    "lots": 13,
+    "shares": 1274,
+    "amount": 193648
+   },
+   {
+    "label": "S-HNI (Min)",
+    "lots": 14,
+    "shares": 1372,
+    "amount": 208544
+   }
+  ],
+  "company": {
+   "about": "Demo Cement is a fictional company used as sample data. It shows how a real cement IPO will look on this page once live data is connected.",
+   "strengths": [
+    "Revenue has grown every year for three years.",
+    "Low debt compared with peers.",
+    "Wide customer base, no single client above 10% of sales."
+   ],
+   "risks": [
+    "Margins depend on raw material prices.",
+    "Part of the issue is an offer for sale, so not all money goes to the company.",
+    "Sample data only. Not a real company."
+   ],
+   "financials": {
+    "headers": [
+     "31 Mar 2026",
+     "31 Mar 2025",
+     "31 Mar 2024"
+    ],
+    "unit": "Rs. Crore",
+    "rows": [
+     {
+      "metric": "Assets",
+      "data": [
+       "1,019.25",
+       "910.04",
+       "812.54"
+      ]
+     },
+     {
+      "metric": "Total Income",
+      "data": [
+       "755",
+       "674.11",
+       "601.88"
+      ]
+     },
+     {
+      "metric": "Profit After Tax",
+      "data": [
+       "75.5",
+       "57.3",
+       "42.13"
+      ]
+     },
+     {
+      "metric": "Net Worth",
+      "data": [
+       "415.25",
+       "370.76",
+       "331.03"
+      ]
+     },
+     {
+      "metric": "Total Borrowing",
+      "data": [
+       "166.1",
+       "182.01",
+       "192.6"
+      ]
+     }
+    ]
+   },
+   "kpis": [
+    {
+     "kpi": "ROE",
+     "value": "20.00%"
+    },
+    {
+     "kpi": "ROCE",
+     "value": "18.00%"
+    },
+    {
+     "kpi": "Debt/Equity",
+     "value": "0.50"
+    },
+    {
+     "kpi": "PAT Margin",
+     "value": "12.00%"
+    },
+    {
+     "kpi": "P/E (post issue)",
+     "value": "22.00"
+    }
+   ]
+  }
+ }
+}
