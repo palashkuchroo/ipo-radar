@@ -221,3 +221,9 @@ b.profit { font-size: 14px; }
 .home-calc #cNote a { color: var(--accent); }
 @media (max-width: 900px) { .calc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .calc-box b { font-size: 20px; } }
 .calc-field input { height: 46px; padding: 4px 10px; }
+
+/* education disclaimer */
+.edu-note { margin: 0 0 22px; padding: 12px 16px 12px 44px; position: relative; border: 1px solid rgba(245,183,59,.28); background: var(--accent-bg); border-radius: var(--r); color: var(--ink-2); font-size: 13.5px; line-height: 1.55; }
+.edu-note::before { content: "i"; position: absolute; left: 14px; top: 12px; width: 18px; height: 18px; border-radius: 50%; background: var(--accent); color: #111; font: 700 12px/18px var(--mono); text-align: center; }
+.edu-note b { color: var(--accent); }
+.d-hero + .edu-note { margin-top: 22px; margin-bottom: 0; }
