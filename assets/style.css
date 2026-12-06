@@ -212,9 +212,9 @@ b.profit { font-size: 14px; }
 /* home calculator */
 .home-calc { margin: 0 0 20px; }
 .calc-field { display: flex; flex-direction: column; gap: 6px; }
-.calc-field.grow { flex: 1 1 320px; }
+.calc-field.grow { flex: 1 1 320px; min-width: 0; }
 .calc-field label { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: auto; margin: 0; }
-.calc-field select { font: 500 15px var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; height: 46px; }
+.calc-field select { width: 100%; max-width: 100%; min-width: 0; text-overflow: ellipsis; font: 500 15px var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; height: 46px; }
 .calc-field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .calc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .calc-box { border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; min-width: 0; }
