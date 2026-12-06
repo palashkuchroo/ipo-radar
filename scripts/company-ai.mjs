@@ -2,9 +2,11 @@
 // and writes them to data/company/<slug>.json.
 //
 //   GROQ_API_KEY=xxx   node scripts/company-ai.mjs     (Groq compound + web search, free tier)
+//   OPENAI_API_KEY=xxx node scripts/company-ai.mjs     (ChatGPT + web search, paid)
 //   GEMINI_API_KEY=xxx node scripts/company-ai.mjs     (Gemini + Google Search; needs a key with search quota)
 //
-// Both keys may be set: Groq is tried first, Gemini is the backup.
+// Any mix of keys may be set: Groq first, then ChatGPT, then Gemini. A provider
+// that runs out of quota is skipped for the rest of the run.
 // MAX_AI caps companies per run (default 10). ONLY=<slug> does one company.
 // The AI is told to use the RHP / DRHP and other public sources, to give
 // sources, and to leave a field empty when it is not sure. The page says
@@ -19,12 +21,13 @@ const DATA = path.join(ROOT, "data");
 const OUT = path.join(DATA, "company");
 const GEMINI = process.env.GEMINI_API_KEY;
 const GROQ = process.env.GROQ_API_KEY;
+const OPENAI = process.env.OPENAI_API_KEY;
 const MAX = Number(process.env.MAX_AI || 10);
 const ONLY = process.env.ONLY || "";
 const REFRESH_DAYS = 10;
 
-if (!GEMINI && !GROQ) {
-  console.log("No GEMINI_API_KEY or GROQ_API_KEY. Skipping company research.");
+if (!GEMINI && !GROQ && !OPENAI) {
+  console.log("No GROQ_API_KEY, OPENAI_API_KEY or GEMINI_API_KEY. Skipping company research.");
   process.exit(0);
 }
 
@@ -195,6 +198,32 @@ async function askGroq(text) {
   return { text: msg.content || "", sources: sources.slice(0, 6), provider: "Groq", model };
 }
 
+async function askOpenAI(text) {
+  const model = process.env.OPENAI_MODEL || "gpt-5-mini";
+  const res = await fetch("https://api.openai.com/v1/responses", {
+    method: "POST",
+    headers: { Authorization: "Bearer " + OPENAI, "Content-Type": "application/json" },
+    body: JSON.stringify({ model, tools: [{ type: "web_search" }], input: text }),
+  });
+  if (res.status === 429 || res.status === 401) {
+    const t = await res.text();
+    throw Object.assign(new Error("OpenAI " + res.status + " " + ((t.match(/"code":\s*"([a-z_]+)"/) || [])[1] || "")), { stop: true });
+  }
+  if (!res.ok) throw new Error("OpenAI " + res.status + " " + (await res.text()).slice(0, 200));
+  const j = await res.json();
+  let out = j.output_text || "";
+  const sources = [];
+  for (const o of j.output || []) {
+    if (o.type !== "message") continue;
+    for (const c of o.content || []) {
+      if (!j.output_text && c.text) out += c.text;
+      for (const a of c.annotations || []) if (a.type === "url_citation" && a.url && !sources.some((x) => x.url === a.url)) sources.push({ title: a.title || new URL(a.url).hostname, url: a.url.replace(/[?&]utm_source=openai/, "") });
+    }
+  }
+  if (j.usage) console.log(`  tokens: ${j.usage.total_tokens}`);
+  return { text: out, sources: sources.slice(0, 6), provider: "ChatGPT", model };
+}
+
 // ---------- parse + check ----------
 
 function parseJSON(text) {
@@ -276,10 +305,12 @@ export function verify(i, data) {
 
 // ---------- run ----------
 
+const offProviders = new Set();
+
 async function research(i) {
   const text = prompt(i);
   // Groq first when its key is set (its free tier includes web search), then Gemini.
-  const tries = [GROQ && askGroq, GEMINI && !geminiOff && askGemini].filter(Boolean);
+  const tries = [GROQ && askGroq, OPENAI && askOpenAI, GEMINI && !geminiOff && askGemini].filter((f) => f && !offProviders.has(f.name));
   if (!tries.length) throw Object.assign(new Error("no AI with web search left for this run"), { stop: true });
   let lastErr;
   for (const ask of tries) {
@@ -291,9 +322,12 @@ async function research(i) {
     } catch (e) {
       lastErr = e;
       console.log(`  ${ask.name}: ${e.message}`);
-      if (e.stop) throw e;
+      // Out of quota: skip this provider for the rest of the run, try the next one.
+      if (e.stop) offProviders.add(ask.name);
     }
   }
+  if ([GROQ && "askGroq", OPENAI && "askOpenAI", GEMINI && "askGemini"].filter(Boolean).every((n) => offProviders.has(n) || (n === "askGemini" && geminiOff)))
+    throw Object.assign(lastErr || new Error("no AI left"), { stop: true });
   throw lastErr;
 }
 
