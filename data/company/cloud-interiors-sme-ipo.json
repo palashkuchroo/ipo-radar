@@ -1,0 +1,125 @@
+{
+ "slug": "cloud-interiors-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:11Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Cloud Interiors does interior fit-out and contracting for corporate and commercial spaces, from design work to handover. Its work covers partitions, ceilings, joinery, HVAC, electrical and fire safety. It also makes custom furniture and joinery in-house.",
+  "business": [
+   "Office and commercial interior fit-outs",
+   "Mechanical and electrical works (HVAC, electrical, fire safety)",
+   "Partitions, ceilings and finishing work",
+   "In-house furniture, joinery and upholstery"
+  ],
+  "founded": "2014",
+  "location": "Kanchipuram, Tamil Nadu",
+  "promoters": "Mugundhan Sekar, Ishwarya Packirysamy",
+  "promoter_holding_pre": 86.67,
+  "promoter_holding_post": 54.91,
+  "issue": {
+   "fresh_cr": 36.43,
+   "ofs_cr": 6.6
+  },
+  "objects": [
+   {
+    "purpose": "Capex for a new manufacturing facility",
+    "amount_cr": 7.6
+   },
+   {
+    "purpose": "Extra working capital",
+    "amount_cr": 15.0
+   },
+   {
+    "purpose": "Repay or prepay some unsecured loans",
+    "amount_cr": 3.4
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "New manufacturing facility funded from the IPO",
+   "Six ongoing projects worth ₹8.37 crore as of 30 June 2026",
+   "More than 50 projects completed in the last three financial years"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 28.28,
+     "pat": 1.09,
+     "ebitda": 2.69,
+     "net_worth": 2.98,
+     "total_debt": 9.75,
+     "total_assets": 21.21
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 33.0,
+     "pat": 3.3,
+     "ebitda": 6.25,
+     "net_worth": 6.28,
+     "total_debt": 10.16,
+     "total_assets": 31.38
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 51.19,
+     "pat": 8.49,
+     "ebitda": 13.59,
+     "net_worth": 21.61,
+     "total_debt": 19.86,
+     "total_assets": 63.62
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 13.37,
+     "pat": 2.28,
+     "ebitda": 3.61,
+     "net_worth": 23.89,
+     "total_debt": 24.99,
+     "total_assets": 68.86
+    }
+   ]
+  },
+  "market_cap_cr": 120.2,
+  "strengths": [
+   "End-to-end fit-out: interior, mechanical and electrical work",
+   "In-house furniture and joinery manufacturing",
+   "Skilled team with fit-out experience",
+   "Works across corporate and commercial spaces",
+   "Order book gives some view of near-term work"
+  ],
+  "risks": [
+   "A few clients give a large share of revenue; work orders are not long-term",
+   "Revenue is concentrated in Tamil Nadu",
+   "Materials are about 84% of expenses; no ongoing supplier contracts",
+   "Tight project timelines bring delay and penalty risk",
+   "Borrowings rose to ₹24.99 crore at June 2026 (debt/equity about 1.05)"
+  ],
+  "sources": [
+   {
+    "title": "Cloud Interiors IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/"
+   },
+   {
+    "title": "Cloud Interiors Limited IPO Opens on December 7 - DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/cloud-interiors-limited-ipo-opens-on-december-7-price-band-financials-and-issue-details-60794"
+   },
+   {
+    "title": "Cloud Interiors Ltd. IPO: Price Band, Issue Size, Dates and Business Overview - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/cloud-interiors-ltd-ipo-cmx64e7cs000048p8a8qtuvi3"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Revenue is total income; revenue and PAT match between Chittorgarh and DSIJ (₹ lakh converted). One Multibagg article shows different FY26 figures (revenue ₹42.93 crore, PAT ₹7.53 crore, possibly from the draft prospectus) and ₹2.40 crore for loan repayment; Chittorgarh figures used (objects add to ₹26.00 crore). EBITDA, net worth, debt and assets come from Chittorgarh only. Basis not stated; standalone assumed. Fresh issue 55.20 lakh shares incl. market maker portion; OFS 10 lakh shares by the two promoters.",
+  "checks": []
+ }
+}

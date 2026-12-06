@@ -1,0 +1,118 @@
+{
+ "slug": "monomark-engineering-india-ipo",
+ "fetched_at": "2026-12-06T22:06:07Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Monomark Engineering (India) gives industrial operations and maintenance (O&M) services, metal fabrication and industrial project work such as erection, installation and commissioning. Its clients are large companies in metals, cement, ports and engineering, such as Vedanta, Adani, Aditya Birla, L&T and Tata groups. It is based in Chittorgarh, Rajasthan and has a UAE subsidiary.",
+  "business": [
+   "Industrial operations and maintenance (O&M) services",
+   "Metal fabrication (4,000 MT a year facility at Kapasan, Chittorgarh)",
+   "Industrial project execution: EPC, on-site fabrication, erection, installation and commissioning",
+   "Overseas O&M work through Monomark Engineering FZE (UAE)"
+  ],
+  "founded": "2005",
+  "location": "Chittorgarh, Rajasthan",
+  "promoters": "Narendra Chordia, Meena Chordia, Nitesh Chordia, Gaurav Chordia and Kirti",
+  "promoter_holding_pre": 91.37,
+  "promoter_holding_post": 65.69,
+  "issue": {
+   "fresh_cr": 175.5,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Funding incremental working capital needs",
+    "amount_cr": 120.0
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "28 ongoing projects as of 30 Sep 2026 (21 O&M, 7 project execution)",
+   "Unexecuted order book of about ₹1,761.92 crore as of 30 Sep 2026",
+   "O&M services in the UAE to Fujairah Gold FZC through its subsidiary",
+   "Fleet of 232 owned industrial vehicles and equipment"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 389.86,
+     "pat": 14.83,
+     "ebitda": 31.89,
+     "net_worth": 60.11,
+     "total_debt": 80.16,
+     "total_assets": 240.81
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 475.03,
+     "pat": 18.21,
+     "ebitda": 39.26,
+     "net_worth": 73.26,
+     "total_debt": 84.77,
+     "total_assets": 293.52
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 561.9,
+     "pat": 25.9,
+     "ebitda": 48.74,
+     "net_worth": 116.74,
+     "total_debt": 87.34,
+     "total_assets": 342.19
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 142.31,
+     "pat": 3.02,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 624.27,
+  "strengths": [
+   "Large order book gives revenue visibility",
+   "Integrated O&M, fabrication and project execution services",
+   "Long track record with leading industrial clients; repeat clients gave 93.41% of FY25 business",
+   "Own fleet of 232 industrial vehicles and equipment and in-house fabrication facility",
+   "Presence across metals, cement, ports and engineering sectors, plus UAE operations"
+  ],
+  "risks": [
+   "Top five customers gave 79.30% of FY26 sales",
+   "Thin net margins (about 4% PAT margin)",
+   "Unbilled revenue and retention money delay cash collection; operating cash flow was negative in the six months to Sep 2025",
+   "Large workforce (over 7,000) brings wage, labour and safety compliance risk",
+   "Business depends on industrial cycles in metals and cement"
+  ],
+  "sources": [
+   {
+    "title": "Monomark Engineering (India) IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/"
+   },
+   {
+    "title": "Monomark Engineering IPO: Should Investors Subscribe? - DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/monomark-engineering-ipo-should-investors-subscribe-60723"
+   },
+   {
+    "title": "Monomark Engineering IPO Fixes ₹60-65 Price Band - Kotak Neo",
+    "url": "https://www.kotakneo.com/news/ipos/monomark-engineering-ipo-opens-on-2-december-at-60-65-price-band-to-raise-175-crore/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue is revenue from operations: FY24 and FY25 from DSIJ, FY26 and Q1 FY27 from Kotak Neo; Chittorgarh total income is 392.14 / 477.29 / 564.74. EBITDA and PAT for FY24-FY25 match across Chittorgarh and DSIJ. Market cap ₹624.27 crore is from Chittorgarh; Kotak Neo gives ₹642.3 crore. Promoter 'Kirti' is listed without a surname on Chittorgarh. Whole issue is fresh, no OFS.",
+  "checks": []
+ }
+}

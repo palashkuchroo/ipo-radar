@@ -1,0 +1,119 @@
+{
+ "slug": "integris-medtech-ipo",
+ "fetched_at": "2026-12-06T22:07:26Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Integris Medtech is an India-based medical products and laboratory solutions company. It makes and sells cardiovascular devices, clinical diagnostics and scientific laboratory products to hospitals, research labs and diagnostic labs. It sells in India, Europe, Asia and other markets, and earns most of its revenue outside India.",
+  "business": [
+   "Cardiovascular devices",
+   "Clinical diagnostics",
+   "Scientific laboratory solutions",
+   "Two reported segments: Lab Solutions and Cardiovascular"
+  ],
+  "founded": "2008",
+  "location": "Gurugram, Haryana (corporate office); registered office in New Delhi",
+  "promoters": "Evercure Holdings Pte. Ltd., Medicore Holdings Pte. Ltd., Gurmit Singh Chugh and Punita Sharma",
+  "promoter_holding_pre": 83.07,
+  "promoter_holding_post": 66.28,
+  "issue": {
+   "fresh_cr": 600,
+   "ofs_cr": 512.6
+  },
+  "objects": [
+   {
+    "purpose": "Repay or prepay borrowings of subsidiaries (Translumina Therapeutics, Transhealth, CPC Diagnostics, Chemopharm, Research Instruments)",
+    "amount_cr": 509.85
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Manufacturing plants in India, Germany and the Netherlands",
+   "Products sold in more than 68 markets outside India",
+   "Growth through acquisitions; RHP includes pro forma figures for recent acquisitions",
+   "Plans to expand lab solutions with local manufacturing and digital tools",
+   "Plans to expand cardiovascular devices globally"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 1553.38,
+     "pat": -4.88,
+     "ebitda": 190.45,
+     "net_worth": 2681.02,
+     "total_debt": 813.1,
+     "total_assets": 2989.2
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1902.47,
+     "pat": 70.68,
+     "ebitda": 309.4,
+     "net_worth": 2752.52,
+     "total_debt": 1729.46,
+     "total_assets": 3641.34
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 2578.6,
+     "pat": 291.65,
+     "ebitda": 412.38,
+     "net_worth": 3789.75,
+     "total_debt": 832.46,
+     "total_assets": 4196.89
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 734.23,
+     "pat": 43.9,
+     "ebitda": 124.08,
+     "net_worth": 3836.3,
+     "total_debt": 831.14,
+     "total_assets": 4182.04
+    }
+   ]
+  },
+  "market_cap_cr": 5724.39,
+  "strengths": [
+   "Second largest India-headquartered diversified MedTech platform by FY25 operating revenue (F&S report cited in RHP)",
+   "Diversified across cardiovascular, diagnostics and lab solutions",
+   "Track record of growth through acquisitions",
+   "Plants in India, Germany and the Netherlands with R&D capability",
+   "Low customer concentration: top 5 customers were about 10% of FY26 revenue"
+  ],
+  "risks": [
+   "Loss in FY24; FY26 profit includes a one-time gain of ₹169.50 crore (profit without it was ₹122.15 crore)",
+   "About 71% of FY26 revenue came from outside India",
+   "Some material approvals have expired",
+   "Acquisition-led model brings integration risk",
+   "Product recalls, quality issues and strong price competition"
+  ],
+  "sources": [
+   {
+    "title": "Integris Medtech Limited - Abridged Prospectus (RHP dated Nov 28, 2026), SEBI",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Integris%20Medtech%20Limited-p_p.PDF"
+   },
+   {
+    "title": "Integris Medtech IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/"
+   },
+   {
+    "title": "Integris Medtech sets price band at ₹450-473 - Angel One",
+    "url": "https://www.angelone.in/news/ipos/integris-medtech-sets-price-band-at-450-473-opens-on-december-4-2026"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue, EBITDA, PAT, net worth and borrowings are from the abridged prospectus (₹ million converted to crore). Total assets, post-issue promoter holding and market cap are from Chittorgarh. Pre-issue promoter holding 83.07% is from the prospectus (fully diluted); Chittorgarh shows 83.24%. FY26 PAT of ₹291.65 crore includes a ₹169.50 crore exceptional gain from deemed disposal of investments. Pro forma FY26 revenue including recent acquisitions was ₹2,699.85 crore. Debt repayment amount is ₹5,098.51 million in the prospectus.",
+  "checks": []
+ }
+}

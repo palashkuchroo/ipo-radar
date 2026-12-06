@@ -1,0 +1,114 @@
+{
+ "slug": "veritas-finance-ipo",
+ "fetched_at": "2026-12-06T22:07:46Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Veritas Finance is a non-deposit-taking NBFC (RBI Middle Layer) based in Chennai. It gives loans to small businesses (MSMEs) and self-employed people in rural, semi-urban and urban areas, mostly secured loans.",
+  "business": [
+   "Small business (MSME) loans, mainly secured",
+   "Rural business and home construction loans",
+   "Home loans",
+   "Used commercial vehicle loans",
+   "Working capital loans"
+  ],
+  "founded": "2015",
+  "location": "Chennai, Tamil Nadu",
+  "promoters": null,
+  "promoter_holding_pre": null,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 900.0,
+   "ofs_cr": 283.57
+  },
+  "objects": [
+   {
+    "purpose": "Add to capital base for future business needs, mainly onward lending",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Fresh issue money to grow the loan book (onward lending) in FY27",
+   "Branch network of 444 branches in 10 states and 1 union territory (March 2026)",
+   "Loans under management of about ₹10,547 crore as of Sep 30, 2026"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 1111.2,
+     "pat": 245.05,
+     "ebitda": null,
+     "net_worth": 2329.55,
+     "total_debt": 3995.81,
+     "total_assets": 6421.59
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1550.68,
+     "pat": 295.11,
+     "ebitda": null,
+     "net_worth": 2783.18,
+     "total_debt": 5629.24,
+     "total_assets": 8515.63
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1844.21,
+     "pat": 330.4,
+     "ebitda": null,
+     "net_worth": 3127.66,
+     "total_debt": 7374.1,
+     "total_assets": 10633.65
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 1093.93,
+     "pat": 209.18,
+     "ebitda": null,
+     "net_worth": 3336.71,
+     "total_debt": 8908.97,
+     "total_assets": 12426.33
+    }
+   ]
+  },
+  "market_cap_cr": 5508.08,
+  "strengths": [
+   "Fast-growing, diversified loan book, over 94% secured",
+   "Data-driven credit checks and risk management",
+   "Wide branch network in rural and semi-urban markets",
+   "Funding from a broad set of lenders; CARE AA- (stable) rating",
+   "Experienced management team"
+  ],
+  "risks": [
+   "Gross Stage 3 loans of ₹246.42 crore (2.34% of AUM) as of Sep 30, 2026",
+   "Rural business and home construction loans are 61.40% of AUM",
+   "54.79% of borrowings come from the 10 largest lenders",
+   "72.94% of borrowings are at floating rates, so rate rises can cut profit",
+   "First-time borrowers are 19.35% of AUM"
+  ],
+  "sources": [
+   {
+    "title": "Veritas Finance IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/"
+   },
+   {
+    "title": "Veritas Finance IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-veritas-finance-ipo-rhp-cmx8phz0f000nskomm3kw7125"
+   },
+   {
+    "title": "Veritas Finance's ₹1,184-crore IPO opens December 9 - Free Press Journal",
+    "url": "https://www.freepressjournal.in/business/veritas-finances-1184-crore-ipo-opens-december-9"
+   }
+  ],
+  "confidence": "high",
+  "notes": "No identifiable promoter; the board classed it as professionally managed in Dec 2024, so promoter holding is null. Revenue is revenue from operations (RHP figures via Multibagg). Total assets from Chittorgarh; Chittorgarh labels the FY24 column '30 Sep 2024' but its PAT, net worth and borrowings match FY24 (Mar 31, 2024) in the RHP analysis, so it is used as FY24. Basis assumed standalone (company has no reported subsidiaries in sources); sources say only 'restated'. EBITDA left null as it is not a useful measure for a lender. Amount for the capital-base object not stated (gross fresh issue ₹900 crore less issue expenses). OFS sellers: Lok Capital Growth Fund, British International Investment, Growth Catalyst Partners, Vidya Arulmany.",
+  "checks": []
+ }
+}

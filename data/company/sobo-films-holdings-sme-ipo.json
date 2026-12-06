@@ -1,0 +1,102 @@
+{
+ "slug": "sobo-films-holdings-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:46Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Sobo Films Holding is a Mumbai-based multimedia content production company. It handles shows from idea to final delivery for broadcasters, TV channels, OTT platforms and digital media.",
+  "business": [
+   "Commissioned TV and digital productions for broadcasters and OTT",
+   "IP-owned productions",
+   "Casting, production management and shooting",
+   "Post-production and delivery"
+  ],
+  "founded": "2012",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Smruti Sushilkumar Shinde and Harvindar Singh Arora",
+  "promoter_holding_pre": 100.0,
+  "promoter_holding_post": 70.01,
+  "issue": {
+   "fresh_cr": 27.8,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Working capital",
+    "amount_cr": 20.0
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 4.0
+   }
+  ],
+  "projects": [],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 68.83,
+     "pat": 4.27,
+     "ebitda": 6.81,
+     "net_worth": 13.76,
+     "total_debt": 6.41,
+     "total_assets": 30.26
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 22.35,
+     "pat": 2.0,
+     "ebitda": 3.89,
+     "net_worth": 15.77,
+     "total_debt": 10.18,
+     "total_assets": 37.19
+    },
+    {
+     "label": "4M FY27",
+     "period_end": "2026-07-31",
+     "revenue": 21.5,
+     "pat": 1.9,
+     "ebitda": 3.09,
+     "net_worth": 17.55,
+     "total_debt": 11.56,
+     "total_assets": 43.02
+    }
+   ]
+  },
+  "market_cap_cr": 92.68,
+  "strengths": [
+   "Experienced promoters in TV and entertainment production",
+   "End-to-end production from idea to delivery",
+   "Long-standing ties with broadcasters, TV channels and OTT platforms",
+   "Work on both fiction and non-fiction, domestic and international projects"
+  ],
+  "risks": [
+   "Revenue fell about 68% and PAT about 53% in FY26 vs FY25",
+   "Top five customers gave 95.82% of FY25 consolidated revenue",
+   "Upfront production spending puts pressure on working capital",
+   "Project delays, cost overruns and changing audience taste",
+   "Client contracts can often be ended with notice and no penalty"
+  ],
+  "sources": [
+   {
+    "title": "Sobo Films Holdings IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/"
+   },
+   {
+    "title": "Sobo Films Holdings IPO - NiftyTrader",
+    "url": "https://www.niftytrader.in/ipo/sobo-films-holdings-ipo"
+   },
+   {
+    "title": "SOBO Films Holding Limited IPO - Bajaj Broking",
+    "url": "https://www.bajajbroking.in/ipo/sobo-films-holding-limited-ipo"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Fixed-price issue at ₹81, so market cap is at the issue price. Revenue here is total income (revenue from operations not given for all periods; FY25 revenue from operations was ₹68.30 crore). Consolidated figures exist only from FY25; restated standalone FY24 was total income ₹18.47 crore and PAT ₹1.93 crore. Financial table from Chittorgarh only; decline percentages and FY25 revenue match NiftyTrader. Net proceeds ₹24.00 crore vs gross ₹27.80 crore (difference is issue expenses). Founded year is the incorporation year (Jan 2012) from company registry sites, not the RHP. Issue includes 1,74,400 market-maker shares.",
+  "checks": []
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "swara-baby-products-ipo",
+ "fetched_at": "2026-12-06T22:06:07Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Swara Baby Products makes disposable hygiene products such as baby diapers, adult diapers and sanitary products. Most of its output is contract manufacturing for other brands, and it also sells its own brands Cuddles and Shields. It runs four factories in Pithampur and Indore, Madhya Pradesh.",
+  "business": [
+   "Baby diapers (about 79% of FY26 product sales)",
+   "Adult incontinence diapers (about 16% of FY26 product sales)",
+   "Feminine hygiene products (sanitary napkins, panty liners)",
+   "Contract manufacturing for other brands (about 76% of FY26 revenue)",
+   "Own brands Cuddles and Shields"
+  ],
+  "founded": "2016",
+  "location": "Pithampur, Dhar, Madhya Pradesh",
+  "promoters": "Alok Birla, Sangita Birla, Udit Alok Birla, Brainbees Solutions Ltd. and Anadya Bon Merchari LLP",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 75.09,
+  "issue": {
+   "fresh_cr": 499.88,
+   "ofs_cr": 300.0
+  },
+  "objects": [
+   {
+    "purpose": "Part-financing capital expenditure for the Pithampur project",
+    "amount_cr": 198.21
+   },
+   {
+    "purpose": "Repayment or prepayment of certain company borrowings",
+    "amount_cr": 100.0
+   },
+   {
+    "purpose": "Investment in subsidiaries (Solis Hygiene, Swara Hygiene, KAEHPL) to repay their debt",
+    "amount_cr": 27.5
+   },
+   {
+    "purpose": "Unidentified acquisitions, strategic initiatives and general corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Pithampur expansion project, total cost about ₹554.85 crore, ₹234.39 crore already spent by 30 Sep 2026",
+   "Project adds 1,464 million baby-diaper units and 252 million adult-diaper units a year, plus a sanitary-napkin machine",
+   "Plan: civil works by March 2027, final machinery by March 2028, trial runs by June 2028",
+   "Entered feminine hygiene by buying K.A. Enterprises (Hygiene) Pvt Ltd (KAEHPL) in December 2025",
+   "20 manufacturing lines across four facilities, FY26 installed capacity 3,543 million units"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 749.96,
+     "pat": 93.97,
+     "ebitda": 153.59,
+     "net_worth": 319.36,
+     "total_debt": 260.08,
+     "total_assets": 780.15
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 942.98,
+     "pat": 80.67,
+     "ebitda": 162.72,
+     "net_worth": 399.92,
+     "total_debt": 354.82,
+     "total_assets": 1002.31
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1163.9,
+     "pat": 95.59,
+     "ebitda": 192.77,
+     "net_worth": 553.22,
+     "total_debt": 443.06,
+     "total_assets": 1368.2
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 322.88,
+     "pat": 16.61,
+     "ebitda": 42.5,
+     "net_worth": 570.47,
+     "total_debt": 443.84,
+     "total_assets": 1437.15
+    }
+   ]
+  },
+  "market_cap_cr": 3211.56,
+  "strengths": [
+   "India's largest contract manufacturer of disposable hygiene products in FY25 (about 37% share in baby diapers and 36% in adult diapers, per industry report in RHP)",
+   "Diversified product range across baby care, adult care and feminine hygiene",
+   "Own consumer brands Cuddles and Shields along with contract manufacturing",
+   "Long customer relationships, central R&D and quality systems",
+   "Revenue grew from ₹749.96 crore in FY24 to ₹1,163.90 crore in FY26"
+  ],
+  "risks": [
+   "Top 10 customers gave 80.31% of FY26 revenue; Brainbees Solutions (FirstCry), also a promoter and seller, gave 22.64%",
+   "All four factories are in Madhya Pradesh",
+   "Borrowings rose from ₹260.08 crore (FY24) to ₹443.06 crore (FY26) and margins have fallen",
+   "Heavy reliance on imported raw materials (40.82% of purchases) and a few suppliers",
+   "Promoter Alok Birla was listed as a wilful defaulter in CIBIL records from 2011 to 2014 (settled with ARCIL in May 2026)"
+  ],
+  "sources": [
+   {
+    "title": "Swara Baby Products IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/"
+   },
+   {
+    "title": "Swara Baby Products IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-swara-baby-products-ipo-rhp-cmx0h15v500011dqj3jx98q2w"
+   },
+   {
+    "title": "Swara Baby Products IPO: Business, Financials & Risks Explained from the RHP - Ipoji",
+    "url": "https://www.ipoji.com/blog/swara-baby-products-ipo-business-financials/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue is revenue from operations (Multibagg RHP analysis); total income per Chittorgarh is 766.61 / 959.67 / 1,212.44 / 334.83. PAT, EBITDA, net worth and debt match across two sources. Location is the company address given by Chittorgarh; it is not labelled as registered office. Objects total listed as ₹325.71 crore before the unquantified general/acquisition portion.",
+  "checks": []
+ }
+}

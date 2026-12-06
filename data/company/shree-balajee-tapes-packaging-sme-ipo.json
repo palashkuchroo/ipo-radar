@@ -1,0 +1,129 @@
+{
+ "slug": "shree-balajee-tapes-packaging-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:26Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Shree Balajee Tapes & Packaging makes packaging products such as BOPP tapes, paper tubes, cores and cones, HDPE bags and box strapping. It sells mainly to FMCG, printing, textile, pharma and industrial customers, mostly in North-East India. It also trades stretch film, shrink film, boxes and packaging machines.",
+  "business": [
+   "BOPP tapes (about 49% of FY26 revenue)",
+   "Paper tubes, cores and cones",
+   "HM-HDPE polybags and sleeves",
+   "Box strapping",
+   "Trading of films, corrugated boxes and packaging machines"
+  ],
+  "founded": "2005",
+  "location": "Guwahati, Assam",
+  "promoters": "Alok Sonthalia and Sinu Sonthalia",
+  "promoter_holding_pre": 98.37,
+  "promoter_holding_post": 72.3,
+  "issue": {
+   "fresh_cr": 16.54,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Capital expenditure (expand and renovate plant, new machinery)",
+    "amount_cr": 9.35
+   },
+   {
+    "purpose": "Working capital",
+    "amount_cr": 3
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 2.2
+   },
+   {
+    "purpose": "Issue expenses",
+    "amount_cr": 1.98
+   }
+  ],
+  "projects": [
+   "Expand and renovate Manufacturing Facility I with more space and machinery",
+   "Raise BOPP tape capacity",
+   "In-house water-based and chemical-based inks and adhesives at Changsari",
+   "Rooftop solar plant, air compressor system and tankers for adhesive transport",
+   "Subsidiary Jeripack LLP plant at Kamalpur, Assam for LLDPE shrink and stretch films (under construction)",
+   "First export order, from Bhutan (May 2026)"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 8.0,
+     "pat": 0.79,
+     "ebitda": 1.35,
+     "net_worth": 3.29,
+     "total_debt": 1.98,
+     "total_assets": 7.83
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 11.59,
+     "pat": 1.29,
+     "ebitda": 2.4,
+     "net_worth": 4.02,
+     "total_debt": 1.47,
+     "total_assets": 8.22
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 14.01,
+     "pat": 2.8,
+     "ebitda": 3.92,
+     "net_worth": 6.82,
+     "total_debt": 2.62,
+     "total_assets": 13.68
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 8.24,
+     "pat": 2.01,
+     "ebitda": 2.98,
+     "net_worth": 8.82,
+     "total_debt": 6.59,
+     "total_assets": 22.97
+    }
+   ]
+  },
+  "market_cap_cr": 62.4,
+  "strengths": [
+   "Range of packaging products made across several plants in Assam and Rajasthan",
+   "ISO 9001:2015 certified quality system",
+   "Long relationships with customers and suppliers",
+   "Custom packaging for industrial needs",
+   "Revenue and profit grew each year from FY24 to FY26"
+  ],
+  "risks": [
+   "About 81% of FY26 revenue came from Assam",
+   "Top 10 customers gave about 59% of FY26 revenue",
+   "Raw material prices (such as BOPP film) can swing",
+   "New plants are not yet running; returns depend on execution",
+   "Borrowings rose from ₹2.62 crore (Mar 2026) to ₹6.59 crore (Sep 2026)"
+  ],
+  "sources": [
+   {
+    "title": "Shree Balajee Tapes & Packaging IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/"
+   },
+   {
+    "title": "Shree Balajee Tapes & Packaging IPO: Issue Details, Financials, Valuation and Risks - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/shree-balajee-tapes-packaging-ipo-cmx4d81h60000wrmtyk5efnwd"
+   },
+   {
+    "title": "Shree Balajee Tapes Packaging IPO - IPO Ji",
+    "url": "https://www.ipoji.com/ipo/shree-balajee-tapes-packaging-ipo"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "RHP not read directly; figures match across Chittorgarh and IPO Ji. FY24 to FY26 revenue is revenue from operations (Multibagg); the 6M FY27 figure (8.24) is total income, as revenue from operations for that period was not found. Chittorgarh labels the table restated consolidated but says FY24 and FY25 are standalone. The company was a partnership (Shree Balajee Enterprises) from 2005 and became a limited company in March 2025. General corporate purposes amount (₹2.20 crore) is from Chittorgarh only. Fixed price ₹114, NSE SME.",
+  "checks": []
+ }
+}

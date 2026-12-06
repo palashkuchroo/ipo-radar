@@ -1,0 +1,123 @@
+{
+ "slug": "mehta-hitech-industries-ipo",
+ "fetched_at": "2026-12-06T22:07:46Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Mehta Hitech Industries makes CNC and laser-based machines and digital printing equipment in Ahmedabad, Gujarat. It has supplied over 6,500 machines to more than 4,400 customers in over 29 countries, and also earns from after-sales service and consumables.",
+  "business": [
+   "Fibre laser equipment (largest segment, about 45% of FY26 revenue)",
+   "CO2 laser equipment",
+   "CNC routers",
+   "Digital printers",
+   "After-sales service and consumables"
+  ],
+  "founded": "2000",
+  "location": "Ahmedabad, Gujarat",
+  "promoters": "Shailesh Narayanchand Mehta, Sangita Mehta, Riya Mehta, Raj Shailesh Mehta and Spectron Lasers LLP",
+  "promoter_holding_pre": 95.16,
+  "promoter_holding_post": 69.85,
+  "issue": {
+   "fresh_cr": 153.5,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Capex for new manufacturing facility at Sanand GIDC, Ahmedabad district",
+    "amount_cr": 75.0
+   },
+   {
+    "purpose": "Working capital",
+    "amount_cr": 30.0
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "New unit at Sanand GIDC: project cost ₹110.50 crore, ₹32.05 crore spent by Sep 30, 2026",
+   "Sanand unit phase 1 handover expected May 2027, phase 2 March 2028",
+   "16 existing manufacturing units in Kathwada GIDC and Sanand GIDC",
+   "SKUs grew from 224 in FY24 to 462 by June 30, 2026"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 195.03,
+     "pat": 6.61,
+     "ebitda": 15.33,
+     "net_worth": 22.8,
+     "total_debt": 32.57,
+     "total_assets": 111.88
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 256.12,
+     "pat": 18.53,
+     "ebitda": 29.56,
+     "net_worth": 41.35,
+     "total_debt": 45.4,
+     "total_assets": 141.95
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 329.15,
+     "pat": 11.98,
+     "ebitda": 19.89,
+     "net_worth": 68.98,
+     "total_debt": 43.09,
+     "total_assets": 199.9
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 86.79,
+     "pat": 4.32,
+     "ebitda": 6.06,
+     "net_worth": 72.98,
+     "total_debt": 53.3,
+     "total_assets": 226.0
+    }
+   ]
+  },
+  "market_cap_cr": 577.24,
+  "strengths": [
+   "In-house design, engineering and manufacturing",
+   "After-sales service and consumables business",
+   "Wide product range across CNC, laser and digital printing",
+   "Domestic and export distribution network",
+   "Over 25 years in the industry"
+  ],
+  "risks": [
+   "Most units and the head office are on leases of less than a year",
+   "All manufacturing is in Ahmedabad district, Gujarat",
+   "Negative operating cash flow in some periods and high working capital needs",
+   "About 29.61% of raw materials (Q1 FY27) come from China",
+   "PAT fell 35% in FY26 even as revenue grew 28.5%"
+  ],
+  "sources": [
+   {
+    "title": "Mehta Hitech Industries Limited - Abridged Prospectus (SEBI)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Mehta%20Hitech%20Industries%20Limitd%20-%20Abridged%20Prospectus_p.pdf"
+   },
+   {
+    "title": "Mehta Hitech Industries IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/"
+   },
+   {
+    "title": "Mehta Hitech IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-mehta-hitech-industries-ipo-rhp-cmx670wru000wfzmlyqb8pf28"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue, PAT, EBITDA, net worth and borrowings from the abridged prospectus (₹ million converted to ₹ crore). Total assets from Chittorgarh (restated). Q1 FY27 figures are not annualised. Promoter post-issue holding is Chittorgarh's estimate at full subscription.",
+  "checks": []
+ }
+}

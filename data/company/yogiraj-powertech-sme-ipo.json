@@ -1,0 +1,117 @@
+{
+ "slug": "yogiraj-powertech-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:11Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Yogiraj Powertech is an EPC contractor for electrical, mechanical and automation work on public infrastructure. It builds and maintains power distribution, substations, water supply, pumping stations, irrigation and SCADA systems. Most of its revenue comes from government bodies and PSUs in Maharashtra.",
+  "business": [
+   "Internal and external electrification",
+   "Power transmission and distribution works",
+   "Urban infrastructure and smart-city projects",
+   "Water supply, pumping and irrigation works",
+   "Operation and maintenance (O&M) contracts"
+  ],
+  "founded": "2010",
+  "location": "Navi Mumbai, Maharashtra",
+  "promoters": "Ravindra Ganesh Nene, Rohan Ravindra Nene, Yogesh Ganesh Deshmukh, Prasanna Vinayak Date, Madhura Rohan Nene",
+  "promoter_holding_pre": 99.96,
+  "promoter_holding_post": 70.48,
+  "issue": {
+   "fresh_cr": 52.73,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Working capital",
+    "amount_cr": 40.29
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 7.0
+   },
+   {
+    "purpose": "Issue expenses",
+    "amount_cr": 5.45
+   }
+  ],
+  "projects": [
+   "Order book of ₹315.49 crore awarded, with ₹120.50 crore not yet executed (as of 1 Oct 2026)",
+   "Four more projects where it is the lowest bidder (L1); order book with these is ₹185.82 crore"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 86.54,
+     "pat": 2.67,
+     "ebitda": 10.32,
+     "net_worth": 22.57,
+     "total_debt": 44.6,
+     "total_assets": 86.59
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 91.79,
+     "pat": 8.07,
+     "ebitda": 16.43,
+     "net_worth": 30.64,
+     "total_debt": 48.5,
+     "total_assets": 90.39
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 96.52,
+     "pat": 11.41,
+     "ebitda": 22.0,
+     "net_worth": 42.05,
+     "total_debt": 50.84,
+     "total_assets": 132.33
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 31.56,
+     "pat": 3.11,
+     "ebitda": 7.29,
+     "net_worth": 45.16,
+     "total_debt": 54.83,
+     "total_assets": 113.91
+    }
+   ]
+  },
+  "market_cap_cr": 178.77,
+  "strengths": [
+   "Does both EPC projects and O&M contracts",
+   "Experience in government tender work",
+   "Holds many government registrations (CPWD, CIDCO, MJP, MCGM)",
+   "Skills across electrical, mechanical and automation work",
+   "Founder has about 38 years of experience"
+  ],
+  "risks": [
+   "Top five customers gave 83.34% of FY26 revenue; largest gave 36.35%",
+   "Maharashtra was 97.80% of FY26 turnover",
+   "Contingent liabilities of ₹29.32 crore, plus stayed service-tax demands of ₹137.89 crore linked to former joint ventures",
+   "Work comes only from tenders; fixed-price contracts with limited cost escalation",
+   "Large working capital needs; borrowings ₹54.83 crore at Sept 2026 (debt/equity 1.21)"
+  ],
+  "sources": [
+   {
+    "title": "Yogiraj Powertech IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/"
+   },
+   {
+    "title": "Yogiraj Powertech IPO Prospectus Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-yogiraj-powertech-ipo-rhp-cmx659oqa0001fzmlj08rrc13"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Fixed price issue at ₹81 (an older Chittorgarh FAQ page shows ₹75; current pages show ₹81). Revenue is revenue from operations from the prospectus analysis; EBITDA, PAT, net worth and debt match Chittorgarh. Total assets from Chittorgarh. Sources do not state standalone or consolidated; standalone assumed. Promoter holding 99.96%/70.48% per prospectus analysis; Chittorgarh rounds to 100%/70.50%. Objects total ₹52.73 crore including ₹5.45 crore issue expenses.",
+  "checks": []
+ }
+}

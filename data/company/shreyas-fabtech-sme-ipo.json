@@ -1,0 +1,120 @@
+{
+ "slug": "shreyas-fabtech-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:11Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Shreyas Fabtech makes precision metal parts for industrial and infrastructure uses at four units in Nashik, Maharashtra. It supplies Indian OEMs and fabricators and exports hot-dip galvanised telecom assemblies, mainly to the USA. Exports were about 59% of FY26 revenue.",
+  "business": [
+   "Hot-dip galvanised telecom assemblies",
+   "Aluminium extrusion parts",
+   "Structural fabrication parts",
+   "Deep-drawn parts for pneumatic actuators",
+   "Panel mounting and diesel engine brackets"
+  ],
+  "founded": "2022",
+  "location": "Nashik, Maharashtra",
+  "promoters": "Shreyas Kantilal Patel, Ushma Shreyas Patel, Rakesh Vithalrao Deore, Arjav Shreyas Patel, Kshama Anil Bhatnagar",
+  "promoter_holding_pre": 99.96,
+  "promoter_holding_post": 71.97,
+  "issue": {
+   "fresh_cr": 40.4,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Buy new machinery",
+    "amount_cr": 3.0
+   },
+   {
+    "purpose": "Working capital",
+    "amount_cr": 27.0
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Six new machines costing about ₹3.62 crore (₹3 crore from IPO); they do not add plant capacity",
+   "Plan for a US warehouse through its wholly owned US subsidiary"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 35.27,
+     "pat": 4.91,
+     "ebitda": 6.99,
+     "net_worth": 16.49,
+     "total_debt": 4.56,
+     "total_assets": 29.59
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 75.55,
+     "pat": 9.2,
+     "ebitda": 11.59,
+     "net_worth": 25.69,
+     "total_debt": 6.36,
+     "total_assets": 40.6
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 64.81,
+     "pat": 13.08,
+     "ebitda": 18.48,
+     "net_worth": 38.79,
+     "total_debt": 15.66,
+     "total_assets": 67.64
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 16.69,
+     "pat": 2.46,
+     "ebitda": 2.76,
+     "net_worth": 40.98,
+     "total_debt": 16.02,
+     "total_assets": 68.5
+    }
+   ]
+  },
+  "market_cap_cr": 144.3,
+  "strengths": [
+   "In-house tooling and fixtures for custom parts",
+   "ISO 9001 quality certification",
+   "Repeat business from demanding customers",
+   "Products serve several sectors: telecom, weighing, gensets, automation, solar"
+  ],
+  "risks": [
+   "Top five customers gave 93.19% of FY26 revenue; largest gave 58.29%",
+   "Exports were 58.91% of FY26 revenue, almost all to the USA",
+   "Revenue fell about 14% in FY26; capacity use was only 25.66%",
+   "EBITDA margin fell from 28.52% (FY26) to 16.52% (June 2026 quarter)",
+   "Related-party purchase of land and factory from the CMD for ₹19.02 crore"
+  ],
+  "sources": [
+   {
+    "title": "Shreyas Fabtech IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/"
+   },
+   {
+    "title": "Shreyas Fabtech IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-shreyas-fabtech-ipo-rhp-cmx4e8ewl000fwrmtdtj4d2a1"
+   },
+   {
+    "title": "Shreyas Fabtech IPO - Chanakya Ni Pothi",
+    "url": "https://chanakyanipothi.com/sme-ipo-watch/shreyas-fabtech-ipo/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue is revenue from operations (Multibagg RHP analysis); EBITDA, PAT, net worth, debt match across Chittorgarh and Chanakya Ni Pothi. PAT FY26 shown as ₹13.08 crore by Chittorgarh/Chanakya and ₹13.09 crore by Multibagg (rounding). Basis not clearly stated; RHP notes the US subsidiary is not consolidated, so standalone assumed. Incorporated 2022; the business goes back to Shreyas Engineers (1993), taken over in May 2023. Promoter holding per Chittorgarh (promoter and promoter group); an RHP summary gives 99.93% pre for the five promoters.",
+  "checks": []
+ }
+}

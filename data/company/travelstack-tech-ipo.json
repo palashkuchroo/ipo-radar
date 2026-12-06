@@ -1,0 +1,126 @@
+{
+ "slug": "travelstack-tech-ipo",
+ "fetched_at": "2026-12-06T22:07:26Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Travelstack Tech runs TravelPlus, a corporate travel platform focused on hotels. Companies use it to book hotels, flights, ground transport and events, manage approvals and handle expenses. It also has its own budget hotel brands, FabHotels and Via.",
+  "business": [
+   "TravelPlus corporate travel booking and expense platform",
+   "Hotel bookings for business travellers (about 93% of FY26 GTV)",
+   "Flights, ground transport and MICE (meetings and events)",
+   "FabHotels and Via private-label hotel brands (1,442 properties)"
+  ],
+  "founded": "2014",
+  "location": "Gurugram, Haryana (corporate office); registered office in New Delhi",
+  "promoters": "Vaibhav Aggarwal and Adarssh Mnpuria",
+  "promoter_holding_pre": 25.48,
+  "promoter_holding_post": 18.1,
+  "issue": {
+   "fresh_cr": 200,
+   "ofs_cr": 462.65
+  },
+  "objects": [
+   {
+    "purpose": "Long-term working capital",
+    "amount_cr": 108
+   },
+   {
+    "purpose": "Repay or prepay some borrowings",
+    "amount_cr": 36
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Grow enterprise client base and wallet share from existing clients",
+   "Expand into adjacent corporate travel and expense management offerings",
+   "Expand the FabHotels and Via private-label footprint",
+   "Possible acquisitions in a fragmented market"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 547.77,
+     "pat": -114.07,
+     "ebitda": -109.87,
+     "net_worth": -572.81,
+     "total_debt": 81.09,
+     "total_assets": 199.09
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 716.35,
+     "pat": -6.27,
+     "ebitda": 3.35,
+     "net_worth": 130.74,
+     "total_debt": 78.14,
+     "total_assets": 220.79
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 968.12,
+     "pat": 43.16,
+     "ebitda": 17.64,
+     "net_worth": 193.45,
+     "total_debt": 116.06,
+     "total_assets": 322.23
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 233.35,
+     "pat": 2.97,
+     "ebitda": 6.31,
+     "net_worth": 198.23,
+     "total_debt": 129.72,
+     "total_assets": 345.71
+    }
+   ]
+  },
+  "market_cap_cr": 2755.34,
+  "strengths": [
+   "Largest hotels-focused corporate travel platform in India by FY26 revenue (1Lattice report cited in RHP)",
+   "528 active enterprise clients across 42+ sectors in Q1 FY27",
+   "31,575 active hotels in 1,465 Indian cities on its marketplace",
+   "Revenue grew from ₹547.77 crore in FY24 to ₹968.12 crore in FY26",
+   "Founder-led, with an experienced management team"
+  ],
+  "risks": [
+   "Net losses in FY24 and FY25; FY26 profit was helped by a ₹37.54 crore deferred tax credit (profit before tax ₹5.61 crore)",
+   "Negative operating cash flow in FY24, FY25, FY26 and Q1 FY27",
+   "Depends on keeping and growing enterprise clients",
+   "Platform downtime or third-party service failures could hurt the business",
+   "Corporate travel downturn and strong competition"
+  ],
+  "sources": [
+   {
+    "title": "Travelstack Tech Limited - Abridged Prospectus (RHP dated Nov 27, 2026), SEBI",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Travelstack%20Tech%20Limited-p_p.pdf"
+   },
+   {
+    "title": "Travelstack Tech IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/"
+   },
+   {
+    "title": "Travelstack Tech IPO - Bajaj Broking",
+    "url": "https://www.bajajbroking.in/blog/travelstack-tech-ipo"
+   },
+   {
+    "title": "Travelstack Tech IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-travelstack-tech-ipo-rhp-cmx4f9tvy00006lom3xpsletd"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue, PAT, EBITDA, net worth and borrowings are from the abridged prospectus (₹ million converted to crore). The prospectus says only 'Restated Financial Information' and does not say consolidated or standalone. Total borrowings in the prospectus (current plus non-current) differ from Chittorgarh's figures (98.56 / 80.03 / 41.46 / 715.50); the prospectus figures are used. Total assets are from Chittorgarh and Bajaj Broking. Promoter holding includes promoter group; post-issue figure is from Chittorgarh (promoters alone held 25.00% pre-issue).",
+  "checks": []
+ }
+}

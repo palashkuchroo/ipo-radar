@@ -1,0 +1,133 @@
+{
+ "slug": "aditya-creative-ornaments-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:46Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Aditya Creative Ornaments is a Rajkot-based maker of lightweight and ultra-lightweight gold jewellery. It designs and makes jewellery in 14, 18, 20 and 22 carat and sells mainly to wholesalers, retailers and showrooms (B2B).",
+  "business": [
+   "Lightweight gold jewellery (14K to 22K)",
+   "Rings, earrings, pendants, necklaces and bracelets",
+   "In-house design studio with over 31,000 designs",
+   "B2B ordering app for bulk orders"
+  ],
+  "founded": "2013",
+  "location": "Rajkot, Gujarat",
+  "promoters": "Jugalkumar Mukeshbhai Patadiya, Jaswantiben Mukeshbhai Patadia and Deepa Jugalbhai Patadiya",
+  "promoter_holding_pre": 97.41,
+  "promoter_holding_post": 69.26,
+  "issue": {
+   "fresh_cr": 55.08,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Working capital",
+    "amount_cr": 31.15
+   },
+   {
+    "purpose": "Buy machinery and equipment",
+    "amount_cr": 4.78
+   },
+   {
+    "purpose": "New branches and upgrade of branches and design studio",
+    "amount_cr": 2.1
+   },
+   {
+    "purpose": "Jewellery design software",
+    "amount_cr": 0.62
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Annual capacity of 265 kg of gold jewellery from April 2026",
+   "New machinery and equipment from IPO money",
+   "New branches and upgraded design studio",
+   "New jewellery design software"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 58.0,
+     "pat": 2.53,
+     "ebitda": 4.68,
+     "net_worth": 5.41,
+     "total_debt": 3.27,
+     "total_assets": 12.15
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 70.57,
+     "pat": 8.0,
+     "ebitda": 11.47,
+     "net_worth": 17.57,
+     "total_debt": 13.07,
+     "total_assets": 32.71
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 156.61,
+     "pat": 12.66,
+     "ebitda": 18.26,
+     "net_worth": 30.23,
+     "total_debt": 32.3,
+     "total_assets": 67.87
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 101.8,
+     "pat": 8.61,
+     "ebitda": 13.2,
+     "net_worth": 38.84,
+     "total_debt": 37.37,
+     "total_assets": 83.26
+    }
+   ]
+  },
+  "market_cap_cr": 190.55,
+  "strengths": [
+   "Design and manufacturing done in-house",
+   "Established B2B customers with repeat business",
+   "Large design catalogue of over 31,000 designs",
+   "Own B2B ordering app",
+   "Wide product range across jewellery types and gold purities"
+  ],
+  "risks": [
+   "Higher gold prices raise the cash needed for inventory",
+   "PAT margin fell from 11.34% in FY25 to 8.09% in FY26",
+   "Borrowings rose from ₹13.07 crore (FY25) to ₹37.37 crore (Sep 2026)",
+   "Large part of IPO money goes to working capital"
+  ],
+  "sources": [
+   {
+    "title": "Aditya Creative Ornaments IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/"
+   },
+   {
+    "title": "Aditya Creative Ornaments IPO - Chanakya Ni Pothi",
+    "url": "https://chanakyanipothi.com/sme-ipo-watch/aditya-creative-ornaments-ipo/"
+   },
+   {
+    "title": "Aditya Creative Ornaments IPO - IPO Ji",
+    "url": "https://www.ipoji.com/ipo/aditya-creative-ornaments-ipo"
+   },
+   {
+    "title": "Aditya Creative Ornaments Ltd IPO - m.Stock",
+    "url": "https://www.mstock.com/ipo/aditya-creative-ornaments-ltd/ipo1612"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue here is total income (revenue from operations not stated directly). Figures match across Chittorgarh, Chanakya Ni Pothi and IPO Ji. Business started as partnership firm M/s Aditya Ornaments (deed dated April 1, 2013) and was converted into a company incorporated October 11, 2024; 'founded' uses 2013. Fresh issue ₹55.08 crore includes ₹3 crore market-maker portion. Some sites show a lot of 1,200 shares with a 2-lot (2,400 shares) minimum.",
+  "checks": []
+ }
+}

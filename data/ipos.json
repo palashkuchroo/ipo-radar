@@ -43,7 +43,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/veritas-finance-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "incred-holdings-ipo",
@@ -85,7 +85,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/incred-holdings-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "sobo-films-holdings-sme-ipo",
@@ -127,7 +127,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/sobo-films-holdings-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "aditya-creative-ornaments-sme-ipo",
@@ -169,7 +169,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/aditya-creative-ornaments-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "mehta-hitech-industries-ipo",
@@ -211,7 +211,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/mehta-hitech-industries-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "milestone-gears-ipo",
@@ -253,7 +253,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/milestone-gears-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "mother-agri-food-sme-ipo",
@@ -295,7 +295,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "gujarat-victory-forgings-ipo",
@@ -379,7 +379,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/yogiraj-powertech-sme-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "shreyas-fabtech-sme-ipo",
@@ -421,7 +421,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "cloud-interiors-sme-ipo",
@@ -463,7 +463,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/cloud-interiors-sme-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "tmc-transformers-india-ipo",
@@ -547,7 +547,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/travelstack-tech-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "integris-medtech-ipo",
@@ -589,7 +589,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/integris-medtech-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "shree-balajee-tapes-packaging-sme-ipo",
@@ -631,7 +631,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/shree-balajee-tapes-packaging-sme-ipo",
    "has_details": true,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "encube-ethicals-ipo",
@@ -673,7 +673,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/encube-ethicals-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "vishwas-refoils-consumer-sme-ipo",
@@ -715,7 +715,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/vishwas-refoils-consumer-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "swara-baby-products-ipo",
@@ -757,7 +757,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/swara-baby-products-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "monomark-engineering-india-ipo",
@@ -799,7 +799,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/monomark-engineering-india-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "matangi-rubber-ipo",
@@ -841,7 +841,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/matangi-rubber-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "a-j-packaging-sme-ipo",
@@ -883,7 +883,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/a-j-packaging-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "airpro-technology-india-sme-ipo",

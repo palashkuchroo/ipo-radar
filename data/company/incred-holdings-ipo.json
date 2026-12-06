@@ -1,0 +1,126 @@
+{
+ "slug": "incred-holdings-ipo",
+ "fetched_at": "2026-12-06T22:07:46Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "InCred Holdings is the parent of InCred Financial Services (InCred Finance), an RBI-registered retail-focused NBFC. It gives personal, student, secured business and MSME loans and lends to other financial institutions. The parent is also a SEBI-registered merchant banker and manages an AIF.",
+  "business": [
+   "Personal loans (largest share of AUM)",
+   "Student loans",
+   "Secured business and MSME loans",
+   "Loans to financial institutions",
+   "Merchant banking, debt syndication and advisory"
+  ],
+  "founded": "2011",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Bhupinder Singh and B Singh Holdings Ltd",
+  "promoter_holding_pre": 20.88,
+  "promoter_holding_post": 19.38,
+  "issue": {
+   "fresh_cr": 750.0,
+   "ofs_cr": 744.05
+  },
+  "objects": [
+   {
+    "purpose": "Invest in subsidiary InCred Financial Services to raise its Tier-I capital for onward lending",
+    "amount_cr": null
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Raise Tier-I capital of InCred Finance to support loan growth",
+   "178 branches in 169 cities across 22 states and UTs (Sep 30, 2026)",
+   "AUM of ₹15,880.99 crore as of Mar 31, 2026"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 1272.7,
+     "pat": 309.04,
+     "ebitda": null,
+     "net_worth": 3386.77,
+     "total_debt": 5017.15,
+     "total_assets": 8767.62
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1873.62,
+     "pat": 373.15,
+     "ebitda": null,
+     "net_worth": 3803.27,
+     "total_debt": 8358.51,
+     "total_assets": 12500.53
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 2549.93,
+     "pat": 415.73,
+     "ebitda": null,
+     "net_worth": 4348.98,
+     "total_debt": 10768.13,
+     "total_assets": 15720.14
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 1607.4,
+     "pat": 320.5,
+     "ebitda": null,
+     "net_worth": 4705.97,
+     "total_debt": 14114.93,
+     "total_assets": 19272.55
+    }
+   ]
+  },
+  "market_cap_cr": 9473.79,
+  "strengths": [
+   "Diversified loan book across personal, student, business and MSME loans",
+   "Risk-based lending approach",
+   "In-house, AI-enabled technology platform",
+   "Wide reach through digital channels, branches and partners",
+   "Experienced management and strong investor base"
+  ],
+  "risks": [
+   "About 99.85% of revenue comes from one subsidiary, InCred Financial Services",
+   "Personal loans, mostly unsecured, are over half of AUM",
+   "Negative operating cash flows, which may continue",
+   "Rising borrowing costs can squeeze margins",
+   "Changes in RBI and SEBI rules can affect the business"
+  ],
+  "sources": [
+   {
+    "title": "InCred Holdings IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/"
+   },
+   {
+    "title": "InCred Holdings sets IPO price band at Rs 123-130 - YourStory",
+    "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation"
+   },
+   {
+    "title": "InCred fixes IPO price band at Rs 123-130 - Entrackr",
+    "url": "https://entrackr.com/news/incred-fixes-ipo-price-band-at-rs-123-130-for-its-rs-1494-cr-ipo-12864887"
+   },
+   {
+    "title": "InCred Holdings IPO price band announced - Business Today",
+    "url": "https://www.businesstoday.in/markets/ipo-corner/story/incred-holdings-ipo-price-band-announced-check-issue-opening-date-571262-2026-12-04"
+   },
+   {
+    "title": "InCred Holdings IPO 2026: ₹750 crore fresh issue - Precize",
+    "url": "https://www.precize.in/blogs/incred-holdings-ipo-2026-750-crore-fresh-issue-financials-growth-outlook"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "FY26 and 6M FY27 revenue from operations and PAT match across sources (RHP-era news). FY24 and FY25 revenue from operations are from the May 2026 UDRHP as reported by research sites (one table shows slightly different 1,269.19 / 1,871.97); the RHP figures may differ a little. PAT, net worth, borrowings and total assets from Chittorgarh (restated consolidated). EBITDA left null as not useful for a lender. 'Founded' is the incorporation year (Jan 2011) per Chittorgarh; news reports say the InCred business was started by Bhupinder Singh around 2017. Object amount not stated in sources. Earlier UDRHP plan (₹1,250 crore fresh + 9.9 crore OFS shares) was cut in the RHP.",
+  "checks": []
+ }
+}

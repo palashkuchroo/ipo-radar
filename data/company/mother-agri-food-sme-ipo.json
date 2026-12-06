@@ -1,0 +1,121 @@
+{
+ "slug": "mother-agri-food-sme-ipo",
+ "fetched_at": "2026-12-06T22:07:11Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Mother Agri Food buys, cleans, grades, de-husks, packs and stores farm produce at its unit in Dhoraji, Gujarat. It sells mainly to other businesses such as oil mills, flour mills, wholesalers and traders. Its products include wheat, groundnut, oilseeds, pulses and spices.",
+  "business": [
+   "Wheat and other grains",
+   "Groundnut, groundnut seeds and husk",
+   "Oilseeds such as sesame, soyabean and castor seeds",
+   "Spices such as cumin, coriander and kalonji",
+   "Pulses such as chickpeas"
+  ],
+  "founded": "2023",
+  "location": "Dhoraji, Rajkot, Gujarat",
+  "promoters": "Atulbhai Nathabhai Thesiya, Rameshbhai Nathabhai Thesiya, Rajesh Vallabhbhai Thesiya, Bhavnaben Sanjaybhai Thesiya, Bharat Nathalal Thesiya, Chetnaben Atulbhai Thesiya, Sanjay Vallabhbhai Thesia",
+  "promoter_holding_pre": 100.0,
+  "promoter_holding_post": 69.95,
+  "issue": {
+   "fresh_cr": 26.57,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Capital expenditure (groundnut oil mill set-up)",
+    "amount_cr": 12.4
+   },
+   {
+    "purpose": "Working capital",
+    "amount_cr": 8.83
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Proposed groundnut oil mill of 25,200 tonnes per year at Dhoraji",
+   "Planned packaged products line under the 'Farmoly' brand"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 87.81,
+     "pat": 4.51,
+     "ebitda": 7.22,
+     "net_worth": 10.42,
+     "total_debt": 10.01,
+     "total_assets": 24.32
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 127.68,
+     "pat": 5.87,
+     "ebitda": 9.23,
+     "net_worth": 16.43,
+     "total_debt": 11.89,
+     "total_assets": 30.37
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 154.23,
+     "pat": 7.11,
+     "ebitda": 11.12,
+     "net_worth": 23.55,
+     "total_debt": 16.01,
+     "total_assets": 42.14
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 47.61,
+     "pat": 2.23,
+     "ebitda": 3.36,
+     "net_worth": 25.78,
+     "total_debt": 16.69,
+     "total_assets": 61.25
+    }
+   ]
+  },
+  "market_cap_cr": 88.43,
+  "strengths": [
+   "Wide product range across grains, oilseeds, spices and pulses",
+   "In-house cleaning, de-husking, sorting and grading at Dhoraji",
+   "ISO 22000:2018 food-safety certification",
+   "Mix of Kharif and Rabi crops helps year-round supply",
+   "Experienced promoters with set supplier and buyer links"
+  ],
+  "risks": [
+   "Thin margins: FY26 EBITDA margin about 7.2%, PAT margin about 4.6%",
+   "Crop prices and supply can change fast; no long-term supply contracts",
+   "Operations and sales mainly in Gujarat",
+   "Borrowings rose from ₹10.01 crore (FY24) to ₹16.69 crore (June 2026)",
+   "New oil mill could face delays or cost overruns"
+  ],
+  "sources": [
+   {
+    "title": "Mother Agri Food IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/"
+   },
+   {
+    "title": "Mother Agri Food IPO - Chanakya Ni Pothi",
+    "url": "https://chanakyanipothi.com/sme-ipo-watch/mother-agri-food-ipo/"
+   },
+   {
+    "title": "Mother Agri Food Ltd. IPO: ₹26.57 Crore SME Issue Opens December 8 - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/mother-agri-food-ipo-cmx7ap97600026gp6jte3a3xb"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue is total income (sources do not give revenue from operations separately). Sources say only 'restated'; standalone is assumed as no subsidiary is mentioned. Capex is ₹12.40 crore per Chittorgarh and Chanakya Ni Pothi; one Multibagg article says ₹10.36 crore. Company incorporated as a public company in 2023; the business began in 2013 as a partnership firm and the Dhoraji unit started in 2015. Fresh issue includes the market maker portion.",
+  "checks": []
+ }
+}

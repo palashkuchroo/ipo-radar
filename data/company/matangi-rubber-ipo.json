@@ -1,0 +1,123 @@
+{
+ "slug": "matangi-rubber-ipo",
+ "fetched_at": "2026-12-06T22:06:07Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Matangi Rubber makes tyre flaps, tyre tubes, tyres and rubber compounds. Its tyres mainly serve two- and three-wheelers, and its flaps and tubes go into trucks and buses. Most revenue comes from contract manufacturing and job work for tyre makers such as JK Tyre.",
+  "business": [
+   "Tyre flaps (mostly contract manufacturing with client logos)",
+   "Tyre tubes (own brand, through subsidiary M G Industries)",
+   "Two- and three-wheeler tyres",
+   "Rubber compounds",
+   "Job work on customer-supplied raw materials"
+  ],
+  "founded": "2004",
+  "location": "New Delhi, Delhi",
+  "promoters": "Mohit Gupta, Manju Gupta, Radhika Gupta and Vandana Rubber & Chemicals Pvt. Ltd.",
+  "promoter_holding_pre": 81.11,
+  "promoter_holding_post": 60.01,
+  "issue": {
+   "fresh_cr": 99.1,
+   "ofs_cr": 26.06
+  },
+  "objects": [
+   {
+    "purpose": "Repayment or prepayment of certain loans",
+    "amount_cr": 45.0
+   },
+   {
+    "purpose": "Capex for a new rubber recycling products facility at Bhind, MP",
+    "amount_cr": 19.06
+   },
+   {
+    "purpose": "Capex for a new solid tyres facility at Bhind, MP",
+    "amount_cr": 8.44
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "New rubber recycling products plant at Bhind, Madhya Pradesh",
+   "New solid tyres plant at Bhind, Madhya Pradesh",
+   "Two- and three-wheeler tyre facility started production on 27 Dec 2025 (39.42% utilisation in June 2026 quarter)",
+   "Five plants across Selaqui (Uttarakhand), Bhind (MP) and Gummidipoondi (Tamil Nadu)"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 90.11,
+     "pat": 4.81,
+     "ebitda": 10.38,
+     "net_worth": 40.2,
+     "total_debt": 61.86,
+     "total_assets": 120.12
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 101.32,
+     "pat": 20.03,
+     "ebitda": 30.89,
+     "net_worth": 85.16,
+     "total_debt": 93.68,
+     "total_assets": 206.11
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 129.76,
+     "pat": 22.33,
+     "ebitda": 35.06,
+     "net_worth": 127.75,
+     "total_debt": 108.91,
+     "total_assets": 276.89
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 47.74,
+     "pat": 6.42,
+     "ebitda": 10.71,
+     "net_worth": 134.12,
+     "total_debt": 106.98,
+     "total_assets": 289.23
+    }
+   ]
+  },
+  "market_cap_cr": 492.22,
+  "strengths": [
+   "Five manufacturing plants across three locations",
+   "Established manufacturing relationship with JK Tyre",
+   "In-house production and testing",
+   "Diversified product range: flaps, tubes, tyres and compounds",
+   "Mix of business models: own sales, contract manufacturing and job work"
+  ],
+  "risks": [
+   "JK Tyre gave 59.56% of FY26 revenue (88.67% in June 2026 quarter); top two customers gave 84.71% of FY26 revenue",
+   "FY26 operating cash flow (₹3.30 crore) was far below PAT (₹22.33 crore)",
+   "EBITDA margin fell from about 30% in FY25 to about 22% in the June 2026 quarter",
+   "Prices of natural rubber, synthetic rubber and crude-linked inputs can swing",
+   "New plants may face approval delays or execution problems"
+  ],
+  "sources": [
+   {
+    "title": "Matangi Rubber IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/"
+   },
+   {
+    "title": "Matangi Rubber IPO Review - DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/matangi-rubber-ipo-review-should-you-apply-or-avoid-60721"
+   }
+  ],
+  "confidence": "high",
+  "notes": "FY24 figures are restated standalone; FY25 onward are restated consolidated. Revenue is revenue from operations (DSIJ); Chittorgarh total income is 91.26 / 106.30 / 132.22 / 47.93. PAT, EBITDA and debt match across both sources. FY24 net worth: Chittorgarh's consolidated table shows 40.20 (consistent with DSIJ debt-to-equity of 1.54x) but its standalone table shows 77.83; 40.20 used. Location is the registered office in Saket, New Delhi; plants are in Uttarakhand, MP and Tamil Nadu.",
+  "checks": []
+ }
+}

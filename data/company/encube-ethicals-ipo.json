@@ -1,0 +1,114 @@
+{
+ "slug": "encube-ethicals-ipo",
+ "fetched_at": "2026-12-06T22:07:26Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Encube Ethicals is a pharmaceutical company that makes topical and transdermal medicines such as creams, ointments, gels and patches. It sells generic products in regulated markets, mainly the US, makes products for other pharma companies (CDMO), and sells branded medicines in India such as Soframycin.",
+  "business": [
+   "Global Generics (topical medicines, mainly for the US)",
+   "Global CDMO (contract development and manufacturing)",
+   "India Branded Formulations (including Soframycin)",
+   "R&D at Encube Advanced Research Centre, Palava, Mumbai"
+  ],
+  "founded": "1995",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Mehul Madhusudan Shah",
+  "promoter_holding_pre": 80.63,
+  "promoter_holding_post": 71.49,
+  "issue": {
+   "fresh_cr": 0,
+   "ofs_cr": 2830.79
+  },
+  "objects": [
+   {
+    "purpose": "Offer for sale only: all money goes to the selling shareholders (Mehul Madhusudan Shah and Frontier Investment Holdings); the company gets nothing",
+    "amount_cr": 2830.79
+   }
+  ],
+  "projects": [
+   "Two manufacturing plants, in Goa and Indore",
+   "Plan to extend Global Generics presence to the UK and Germany",
+   "Plan to expand into new dosage forms and new molecules",
+   "Plan to grow India branded business, including through acquisitions and in-licensing"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 1085.9,
+     "pat": 156.1,
+     "ebitda": 297.6,
+     "net_worth": 1258.4,
+     "total_debt": 228.1,
+     "total_assets": 1871.8
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1344.8,
+     "pat": 249.6,
+     "ebitda": 452.1,
+     "net_worth": 1512.8,
+     "total_debt": 230.5,
+     "total_assets": 2300.1
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1848.7,
+     "pat": 436.7,
+     "ebitda": 663.3,
+     "net_worth": 1953.6,
+     "total_debt": 221.7,
+     "total_assets": 2792.1
+    },
+    {
+     "label": "6M FY27",
+     "period_end": "2026-09-30",
+     "revenue": 1064.5,
+     "pat": 280.3,
+     "ebitda": 410.5,
+     "net_worth": 2226.5,
+     "total_debt": 213.2,
+     "total_assets": 3107.9
+    }
+   ]
+  },
+  "market_cap_cr": 20033.65,
+  "strengths": [
+   "Large manufacturing operations approved for regulated markets, with a good compliance record",
+   "Described in the RHP as the fastest growing US topical generics player",
+   "Long relationships with large customers",
+   "R&D focus with a pipeline of products",
+   "Revenue grew from ₹1,085.9 crore in FY24 to ₹1,848.7 crore in FY26"
+  ],
+  "risks": [
+   "Pure offer for sale: the company raises no new money",
+   "About 65% of FY26 revenue came from products for the US; US tariffs could hurt",
+   "Top 10 customers gave about 60% of FY26 revenue",
+   "The Goa plant gave about 85% of FY26 revenue; any disruption there is a big risk",
+   "Strict quality rules and regulator inspections; quality failures could lead to action"
+  ],
+  "sources": [
+   {
+    "title": "Encube Ethicals Limited - Abridged Prospectus, SEBI",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Encube%20Ethicals%20Limited-Abridged%20Prospec_p.pdf"
+   },
+   {
+    "title": "Encube Ethicals IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/"
+   },
+   {
+    "title": "IPO alert: Encube Ethicals to open on December 3, 2026 - Angel One",
+    "url": "https://www.angelone.in/news/ipos/ipo-alert-encube-ethicals-to-open-for-subscription-on-december-3-2026-know-the-price-band-and-details"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue, EBITDA, PAT, net worth and borrowings are from the abridged prospectus (₹ million converted to crore). Total assets, post-issue promoter holding and market cap are from Chittorgarh. Promoter holding includes promoter group (promoter alone held 61.15% pre-issue). The prospectus states the OFS as up to ₹2,830 crore (₹1,830 crore by the promoter, ₹1,000 crore by Frontier Investment Holdings); Chittorgarh gives ₹2,830.79 crore at the upper band.",
+  "checks": []
+ }
+}

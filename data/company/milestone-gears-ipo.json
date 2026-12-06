@@ -1,0 +1,122 @@
+{
+ "slug": "milestone-gears-ipo",
+ "fetched_at": "2026-12-06T22:07:11Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "Milestone Gears makes high-precision transmission parts such as gears, shafts and axles. Its main buyers are tractor makers, and it also supplies parts for construction equipment, electric vehicles, locomotives and windmills. It runs nine plants in Punjab, Haryana and Himachal Pradesh.",
+  "business": [
+   "Bull gears and transmission gears",
+   "Shafts, rear axles and spindles",
+   "Internal ring gears and bevel gears",
+   "Parts for tractors (about 74% of FY26 product sales)",
+   "Parts for EVs, construction equipment and windmills"
+  ],
+  "founded": "1984",
+  "location": "Parwanoo, Himachal Pradesh",
+  "promoters": "Ashok Kumar Tandon, Aman Tandon, Amit Tandon, Aradhna Tandon",
+  "promoter_holding_pre": null,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 800.0,
+   "ofs_cr": 175.0
+  },
+  "objects": [
+   {
+    "purpose": "Repay or prepay some borrowings and interest",
+    "amount_cr": 375.0
+   },
+   {
+    "purpose": "Capex for a new plant at Mohal Bated, Baddi, Himachal Pradesh",
+    "amount_cr": 317.91
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "New greenfield plant at Mohal Bated, Baddi (Solan, HP); total cost about ₹326.42 crore",
+   "Partial production at the new plant planned from September 2027, full start from June 2028 (approvals pending)",
+   "Growing sales of newly developed products: ₹170.34 crore in FY26 vs ₹49.87 crore in FY25"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 533.32,
+     "pat": 6.72,
+     "ebitda": 70.56,
+     "net_worth": 104.1,
+     "total_debt": 315.25,
+     "total_assets": 521.61
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 530.17,
+     "pat": 22.06,
+     "ebitda": 96.31,
+     "net_worth": 126.26,
+     "total_debt": 372.76,
+     "total_assets": 617.67
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 728.1,
+     "pat": 33.51,
+     "ebitda": 138.96,
+     "net_worth": 160.21,
+     "total_debt": 441.8,
+     "total_assets": 787.87
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 229.12,
+     "pat": 16.6,
+     "ebitda": 50.23,
+     "net_worth": 176.84,
+     "total_debt": 473.68,
+     "total_assets": 821.78
+    }
+   ]
+  },
+  "market_cap_cr": 2798.0,
+  "strengths": [
+   "Large share in some tractor parts: about 37% in bull gears and 43% in internal ring gears (FY26, by volume, per 1Lattice)",
+   "Supplies all top nine tractor makers in India",
+   "Top 10 customers have worked with it for over 17 years on average",
+   "About four decades of experience and nine plants",
+   "Rising share of sales from new products"
+  ],
+  "risks": [
+   "Top 10 customers gave 92.43% of FY26 product sales",
+   "High debt: borrowings ₹473.68 crore vs net worth ₹176.84 crore at June 2026 (debt/equity about 3.07)",
+   "Depends on the tractor cycle; tractors were 74.20% of product sales",
+   "Top three suppliers were 78.07% of purchases; alloy steel bought without long-term contracts",
+   "New Baddi plant depends on pending approvals and on-time start"
+  ],
+  "sources": [
+   {
+    "title": "Milestone Gears IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/"
+   },
+   {
+    "title": "Milestone Gears IPO RHP Analysis - Multibagg",
+    "url": "https://www.multibagg.ai/market-pulse/articles/ipo/analyse-milestone-gears-ipo-rhp-cmx7azona00036gp6h1m37yl0"
+   },
+   {
+    "title": "Milestone Gears IPO - Chanakya Ni Pothi",
+    "url": "https://chanakyanipothi.com/milestone-gears-ipo/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Revenue is revenue from operations (Multibagg RHP analysis); EBITDA, PAT, net worth, debt and assets match across Chittorgarh and Chanakya Ni Pothi (restated consolidated). Promoter holding left null: Chittorgarh shows 100% pre / 59.94% post, while an RHP summary gives 74.99% pre for Ashok and Aman Tandon only, and the figures do not reconcile. Gagandeep Kaur Chawla is also a selling shareholder. Market cap from Chittorgarh at ₹222.",
+  "checks": []
+ }
+}

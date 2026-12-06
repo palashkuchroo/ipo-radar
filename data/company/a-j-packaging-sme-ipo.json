@@ -1,0 +1,125 @@
+{
+ "slug": "a-j-packaging-sme-ipo",
+ "fetched_at": "2026-12-06T22:06:07Z",
+ "provider": "Web research",
+ "model": "",
+ "data": {
+  "about": "A J Packaging makes printed metal tin cans in round, oval, rectangular and custom shapes. It sells B2B to food, coffee, confectionery, edible oil, paint and personal care companies such as CCL Products, Mrs. Bectors, Haldiram's and Asian Paints. It is based in Hyderabad, Telangana.",
+  "business": [
+   "Three-piece printed metal tin containers (50 g to 500 g, 50 ml to 5,000 ml)",
+   "Printed, lacquered, embossed and custom-shaped cans",
+   "Packaging for food, coffee and confectionery",
+   "Packaging for paints, edible oils and personal care",
+   "Domestic and export supply (has an export oriented unit)"
+  ],
+  "founded": "1995",
+  "location": "Hyderabad, Telangana",
+  "promoters": "Ajay Agarwal, Nitin Agarwal, Ranjani Agarwal and A J Cans Pvt. Ltd.",
+  "promoter_holding_pre": 92.72,
+  "promoter_holding_post": 66.07,
+  "issue": {
+   "fresh_cr": 49.5,
+   "ofs_cr": 4.5
+  },
+  "objects": [
+   {
+    "purpose": "Working capital needs",
+    "amount_cr": 29.3
+   },
+   {
+    "purpose": "Repayment or prepayment of certain loans",
+    "amount_cr": 7.0
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Plants in Hyderabad (Telangana) and Ghaziabad (Uttar Pradesh); warehouse also at Khandala (Maharashtra)",
+   "Plans to widen product range and grow customer base; no specific new plant named"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 210.4,
+     "pat": 3.78,
+     "ebitda": 18.69,
+     "net_worth": 26.7,
+     "total_debt": 70.13,
+     "total_assets": 138.04
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 193.94,
+     "pat": 5.12,
+     "ebitda": 21.47,
+     "net_worth": 37.33,
+     "total_debt": 69.79,
+     "total_assets": 155.03
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 223.03,
+     "pat": 7.91,
+     "ebitda": 26.63,
+     "net_worth": 44.46,
+     "total_debt": 75.0,
+     "total_assets": 182.14
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 78.86,
+     "pat": 3.49,
+     "ebitda": 8.66,
+     "net_worth": 47.95,
+     "total_debt": 70.69,
+     "total_assets": 175.11
+    }
+   ]
+  },
+  "market_cap_cr": 189.09,
+  "strengths": [
+   "Wide product range and in-house production",
+   "Long relationships with customers and suppliers, operating since 1995",
+   "Focus on quality standards and custom packaging",
+   "Plants placed in key regions",
+   "Experienced management"
+  ],
+  "risks": [
+   "About 70% of revenue from top ten customers, with no long-term contracts",
+   "High debt: borrowings ₹75 crore in FY26, about 1.69 times net worth",
+   "Thin net margins (about 3.5%); exposed to raw material prices",
+   "Promoter company A J Cans Pvt. Ltd. is in a similar business (conflict of interest)",
+   "Past delays in paying statutory dues; some unsecured loans repayable on demand"
+  ],
+  "sources": [
+   {
+    "title": "A J Packaging IPO Details - Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/"
+   },
+   {
+    "title": "A J Packaging IPO Review - Chanakya Ni Pothi",
+    "url": "https://chanakyanipothi.com/sme-ipo-watch/aj-packaging-ipo-review/"
+   },
+   {
+    "title": "A J Packaging IPO Opens December 1 - DSIJ",
+    "url": "https://insights.dsij.in/dsijarticledetail/a-j-packaging-ipo-opens-december-1-company-seeks-to-raise-rs-54-crore-at-rs-175-180-per-share-60680"
+   },
+   {
+    "title": "A J Packaging Ltd IPO Review - Alice Blue",
+    "url": "https://aliceblueonline.com/news/a-j-packaging-ltd-ipo-review-price-band,-dates,-lot-size,-financials-and-risks"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "FY26 and Q1 FY27 revenue are revenue from operations (DSIJ, ₹22,303.06 lakh and ₹7,886.25 lakh); FY24 and FY25 revenue are total income (Chittorgarh), as revenue from operations was not found for those years. FY26/Q1 total income is 223.69 / 79.24. PAT and net worth match across Chittorgarh and Chanakya Ni Pothi; EBITDA and PAT for FY26/Q1 match DSIJ. Chittorgarh's detailed table shows fresh issue of ₹46.79 crore excluding the ₹3 crore market maker portion; ₹49.50 crore is the full fresh issue. Alice Blue shows different, older standalone figures, not used. NSE SME issue.",
+  "checks": []
+ }
+}
