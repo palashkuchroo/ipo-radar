@@ -1,12 +1,14 @@
 # IPO Radar
 
-A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE), hosted free on GitHub Pages.
+A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE).
+
+**Live:** https://ipo-radar-india.vercel.app
 
 - **Home:** every open, upcoming, closed and recently listed IPO. GMP, **profit per lot**, price band, lot size, minimum investment, subscription. Charts for grey-market premium and listing gains.
 - **Profit per lot:** GMP × lot size for live issues; real profit at listing and today for listed ones. A calculator on the home page (pick company + lots) and on each IPO page shows money needed and profit for any number of lots.
 - **Live:** open pages re-check the data every 5 minutes and update by themselves.
 - **IPO page** (`ipo.html?s=<slug>`): timeline, all issue numbers, profit calculator, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
-- **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. Pages redeploys by itself.
+- **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. The hosted site reads `data/` straight from this repo, so new data shows without a redeploy.
 
 Data comes from the [IPO Guru API](https://www.ipoguru.in/ipo-gmp-details-developer-api). The site credits it on every page, as their terms ask.
 
@@ -18,7 +20,7 @@ Plain HTML, CSS and JavaScript. Chart.js from a CDN. Node 20 script for the upda
 
 1. Get a free API key: email info@ipoguru.in (subject "API Plan Request") or sign up at ipoguru.in/developer/login.
 2. In the repo: **Settings → Secrets and variables → Actions → New repository secret**, name `IPOGURU_API_KEY`.
-3. **Settings → Pages →** Source: *Deploy from a branch*, branch `main`, folder `/ (root)`.
+3. Host the folder on any static host (it is on Vercel: `vercel deploy --prod`). The page reads data from this repo on GitHub.
 4. **Actions → Update IPO data → Run workflow** once. After that it runs on its own.
 
 The first real run replaces the demo data. The yellow "Demo data" banner goes away by itself.
