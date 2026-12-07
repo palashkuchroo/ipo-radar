@@ -1,0 +1,131 @@
+{
+ "slug": "crystal-crop-protection-ipo",
+ "fetched_at": "2026-12-07T17:58:18.253Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Crystal Crop Protection Ltd. is an Ahmedabad‑based crop solutions company that manufactures and markets agro‑chemical products and seeds for Indian farmers.",
+  "business": [
+   "Herbicides, insecticides, fungicides and bio‑stimulants",
+   "Hybrid seeds for field, vegetable and flower crops",
+   "Research & development collaborations with multinational firms",
+   "Vertically integrated manufacturing and supply chain",
+   "Distribution through a network of over 14,700 distributors"
+  ],
+  "founded": "1994",
+  "location": "Ahmedabad, Gujarat",
+  "promoters": "Ankur Aggarwal",
+  "promoter_holding_pre": 84,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 355,
+   "ofs_cr": 100.71
+  },
+  "objects": [
+   {
+    "purpose": "Repayment / pre‑payment of certain borrowings",
+    "amount_cr": null
+   },
+   {
+    "purpose": "Investment in material subsidiary Saffire Crop Science Private Ltd for repayment of its borrowings",
+    "amount_cr": null
+   },
+   {
+    "purpose": "Funding inorganic growth through acquisitions and strategic initiatives",
+    "amount_cr": null
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Collaboration with Cibus US LLC for gene‑edited mustard products",
+   "Collaboration with Corteva for new crop‑protection formulations",
+   "Scheme of amalgamation with I&B Seeds (vegetable & flower seeds business)",
+   "Merger of subsidiaries Saffire Crop Science and Nexus Crop Science",
+   "Acquisition of FMC India agro‑chemical brands (Furadan, etc.)",
+   "Acquisition of Sunrice brand and Ethoxysulfuron patent from Bayer"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 2532.89,
+     "pat": 76.6,
+     "ebitda": null,
+     "net_worth": 1408.1,
+     "total_debt": null,
+     "total_assets": 2472.07
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 2271.71,
+     "pat": -87.24,
+     "ebitda": null,
+     "net_worth": 1488.39,
+     "total_debt": null,
+     "total_assets": 2541.92
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 2731.94,
+     "pat": 118.39,
+     "ebitda": null,
+     "net_worth": 1600.1,
+     "total_debt": null,
+     "total_assets": 3542.9
+    }
+   ]
+  },
+  "market_cap_cr": 4083.17,
+  "strengths": [
+   "Strong R&D capabilities with advanced technology and collaborations",
+   "Deep farmer relationships and strong brand equity",
+   "Vertically integrated manufacturing and robust supply chain",
+   "Strategic acquisitions and successful integration",
+   "Diversified product portfolio across agro‑chemicals and seeds"
+  ],
+  "risks": [
+   "Concentration of raw‑material sourcing from China and few suppliers",
+   "Weather and seasonality exposure affecting demand and inventory",
+   "Execution risk of large FMC India acquisition (₹1,846 Cr consideration)",
+   "Integration and synergy risk of pending acquisitions",
+   "Regulatory and patent‑related uncertainties"
+  ],
+  "sources": [
+   {
+    "title": "Crystal Crop Protection Ltd. IPO — Details, Price Band, GMP, Subscription & Allotment | Mint",
+    "url": "https://www.livemint.com/market/ipo/crystal-crop-protection-ltd-ipo-ipo1420"
+   },
+   {
+    "title": "Crystal Crop Protection Ltd IPO details | Sahi",
+    "url": "https://www.sahi.com/products/ipo/crystal-crop-protection-ltd"
+   },
+   {
+    "title": "Crystal Crop Protection IPO: price band, GMP, dates and allotment | IPO Desk",
+    "url": "https://www.ipodesk.co.in/ipo/crystal-crop-protection"
+   },
+   {
+    "title": "www.business-standard.com",
+    "url": "https://www.business-standard.com/markets/ipo/crystal-crop-protection-ltd-ipo-64850"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/ipo/crystal-crop-protection-ltd-ipo-ccp02-ipodetail"
+   },
+   {
+    "title": "www.crystalcropprotection.com",
+    "url": "http://www.crystalcropprotection.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
