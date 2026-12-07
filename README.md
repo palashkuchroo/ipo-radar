@@ -10,7 +10,7 @@ A live tracker for Indian IPOs (Mainboard + SME, NSE and BSE).
 - **Profit per lot:** GMP × lot size for live issues; real profit at listing and today for listed ones. A calculator on the home page (pick company + lots) and on each IPO page shows money needed and profit for any number of lots.
 - **Live:** open pages re-check the data every 5 minutes and update by themselves.
 - **IPO page** (`ipo.html?s=<slug>`): allotment chance per category, timeline, all issue numbers, profit calculator, GMP trend chart, subscription by category chart, 3-year financials chart + table, key ratios, strengths and risks, lot calculator.
-- **Auto update:** a GitHub Action runs at 11:30 AM and 6:30 PM IST, pulls fresh data, and commits it to `data/`. The hosted site reads `data/` straight from this repo, so new data shows without a redeploy.
+- **Auto update:** a GitHub Action runs five times a day (about 9:47 AM to 6:47 PM IST), pulls fresh data, and commits it to `data/`. The hosted site reads `data/` straight from this repo, so new data shows without a redeploy.
 
 Data comes from the [IPO Guru API](https://www.ipoguru.in/ipo-gmp-details-developer-api). The site credits it on every page, as their terms ask.
 
@@ -35,7 +35,7 @@ The first real run replaces the demo data. The yellow "Demo data" banner goes aw
 | Basic | ₹99/month | + company financials, ratios, strengths/risks, lot calculator |
 | Standard | ₹299/month | + more calls a day (set repo variable `MAX_CALLS`, e.g. 20) |
 
-On the free plan each run uses 2 calls (1 list + 1 IPO detail, oldest detail first), so 5 runs a day (9:30, 11:30, 13:30, 15:30, 18:30 IST) fit the quota. The GMP trend chart is built by this site from its own runs, so it works on the free plan too.
+On the free plan each run uses 2 calls (1 list + 1 IPO detail, oldest detail first), so 5 runs a day (9:47, 11:47, 13:47, 15:47, 18:47 IST) fit the quota. The GMP trend chart is built by this site from its own runs, so it works on the free plan too.
 
 ## Run locally
 

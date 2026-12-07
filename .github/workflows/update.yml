@@ -2,13 +2,14 @@ name: Update IPO data
 
 on:
   schedule:
-    # 9:30 AM, 11:30 AM, 1:30 PM, 3:30 PM and 6:30 PM IST, every day.
+    # 9:47 AM, 11:47 AM, 1:47 PM, 3:47 PM and 6:47 PM IST, every day.
+    # Off the top of the hour: GitHub often drops scheduled runs set for :00.
     # Each run uses 2 of the free plan's 10 API calls a day.
-    - cron: "0 4 * * *"
-    - cron: "0 6 * * *"
-    - cron: "0 8 * * *"
-    - cron: "0 10 * * *"
-    - cron: "0 13 * * *"
+    - cron: "17 4 * * *"
+    - cron: "17 6 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 10 * * *"
+    - cron: "17 13 * * *"
   workflow_dispatch:
 
 permissions:
