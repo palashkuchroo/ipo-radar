@@ -1,0 +1,119 @@
+{
+ "slug": "vedant-poly-fabs-sme-ipo",
+ "fetched_at": "2026-12-07T09:53:58.694Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Vedant Poly Fabs Ltd. is a Barasat‑based manufacturer of flexible packaging films and laminates that supplies food, beverage, dairy and other consumer‑goods companies on a business‑to‑business basis.",
+  "business": [
+   "Multilayer films (3‑layer, 5‑layer)",
+   "Shrink films",
+   "Barrier films",
+   "Printed laminates",
+   "Milk and oil pouches"
+  ],
+  "founded": "2018",
+  "location": "Barasat, West Bengal",
+  "promoters": "Pankaj Kumar Maheshwari, Sujata Maheshwari, Sethsawaria Poly Fab LLP",
+  "promoter_holding_pre": 98,
+  "promoter_holding_post": 70.08,
+  "issue": {
+   "fresh_cr": 51.01,
+   "ofs_cr": 5.67
+  },
+  "objects": [
+   {
+    "purpose": "Incremental working capital",
+    "amount_cr": 24.61
+   },
+   {
+    "purpose": "Pre‑payment / repayment of borrowings",
+    "amount_cr": 8
+   },
+   {
+    "purpose": "Plant and machinery at existing facility",
+    "amount_cr": 6.51
+   },
+   {
+    "purpose": "General corporate purposes and offer expenses",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Installation of new machinery to raise capacity to 1.32 cr kg/yr",
+   "Working‑capital expansion for FY27",
+   "Debt repayment / pre‑payment of borrowings",
+   "Capacity utilisation improvement (71.6% in FY26)",
+   "Potential new plant or expansion (mentioned in RHP)",
+   "Supply to larger food & beverage customers"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 49.5346,
+     "pat": 0.6359,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 81.0212,
+     "pat": 4.5606,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 115.1391,
+     "pat": 10.9662,
+     "ebitda": null,
+     "net_worth": 42.26,
+     "total_debt": null,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Strong revenue growth (42% YoY in FY26)",
+   "Improving profit margins (PAT margin 9.5% in FY26)",
+   "Capacity expansion plans increasing annual capacity",
+   "Diversified product portfolio for flexible packaging",
+   "Established B2B relationships with food & beverage firms"
+  ],
+  "risks": [
+   "High customer concentration – top 10 customers ~70% of sales",
+   "Significant related‑party transactions (~41% of FY26 revenue)",
+   "Reliance on verbal orders without formal contracts",
+   "Geographic concentration in West Bengal",
+   "Liquidity risk on SME platform (thin trading)"
+  ],
+  "sources": [
+   {
+    "title": "Vedant Poly Fabs IPO: Price band Rs 88–94, Rs 56.68 crore SME issue & key things to know – Financial Post",
+    "url": "https://financialpost.co.in/vedant-poly-fabs-ipo-price-band-rs-88-94-rs-56-68-crore-sme-issue-key-things-to-know/"
+   },
+   {
+    "title": "Vedant Poly Fabs IPO Details – Moneycontrol",
+    "url": "https://www.moneycontrol.com/ipo/vedant-poly-fabs-ltd-vpf02-ipodetail"
+   },
+   {
+    "title": "https",
+    "url": "http://https://www.vedantpolyfabs.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

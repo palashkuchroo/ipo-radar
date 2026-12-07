@@ -1,0 +1,122 @@
+{
+ "slug": "watrana-rentals-sme-ipo",
+ "fetched_at": "2026-12-07T09:30:42.645Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Watrana Rentals provides material handling equipment and aerial work platforms on a rental basis, also trading new and used equipment and batteries. It serves manufacturers, automotive, tyre, beverage, glass, paper, food, logistics and warehousing customers across India.",
+  "business": [
+   "Equipment rentals (MHE & AWP)",
+   "New equipment trading",
+   "Used equipment trading",
+   "Battery trading",
+   "Operator & maintenance services"
+  ],
+  "founded": "2019",
+  "location": "Delhi, India",
+  "promoters": "Sanjeev Kumar Watrana, Rajeev Kumar Watrana, Neha Watrana",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 70,
+  "issue": {
+   "fresh_cr": 120.1,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Purchase of material handling equipment, aerial work platforms and batteries",
+    "amount_cr": 98.13
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 7.75
+   }
+  ],
+  "projects": [
+   "Purchase of new MHE, AWP and batteries",
+   "Expansion of fleet to 2,679 units",
+   "Operating across 515 rental sites in 24 states",
+   "Serving diversified industrial customers",
+   "Enhancing operator and maintenance support"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 130.23,
+     "pat": 18.05,
+     "ebitda": 37.98,
+     "net_worth": 31.96,
+     "total_debt": 93.12,
+     "total_assets": 147.69
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 179.66,
+     "pat": 24.43,
+     "ebitda": 51.77,
+     "net_worth": 56.39,
+     "total_debt": 110.54,
+     "total_assets": 201.82
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 211.69,
+     "pat": 29.16,
+     "ebitda": 65.01,
+     "net_worth": 85.55,
+     "total_debt": 164.08,
+     "total_assets": 287.07
+    }
+   ]
+  },
+  "market_cap_cr": 400.34,
+  "strengths": [
+   "Diversified fleet of 2,679 MHE and AWP units",
+   "Presence in 515 sites across 24 states",
+   "One‑stop solution for rentals, equipment and battery trading",
+   "Promoters have >15 years industry experience",
+   "Serves a wide range of industries"
+  ],
+  "risks": [
+   "Revenue heavily reliant on equipment rentals (≈87% FY26)",
+   "Orders for equipment and batteries funded by IPO proceeds not yet placed",
+   "Dependence on third‑party suppliers for MHE, AWP and batteries",
+   "Top 10 customers account for ~34% of revenue",
+   "Promoters have interests in overlapping group entities"
+  ],
+  "sources": [
+   {
+    "title": "Watrana Rentals IPO – Zerodha",
+    "url": "https://zerodha.com/ipo/463042/watrana-rentals/"
+   },
+   {
+    "title": "Watrana Rentals SME IPO Review – Financials & Valuation (ipostation)",
+    "url": "https://ipostation.in/sme-ipo/watrana-rentals-ipo-2026/review"
+   },
+   {
+    "title": "Watrana Rentals – Screener Company Profile",
+    "url": "https://www.screener.in/company/WATRANA/"
+   },
+   {
+    "title": "exchangecirculars.com",
+    "url": "https://exchangecirculars.com/circulars/nse/2026/nse-2026-11-26-72bcecba775f766f-listing-of-equity-shares-of-watrana-rentals-limited-sme-ipo/"
+   },
+   {
+    "title": "ipowala.in",
+    "url": "https://ipowala.in/sme-ipo/watrana-rentals/financials"
+   },
+   {
+    "title": "www.watrana.com",
+    "url": "https://www.watrana.com/contact"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "slug": "antala-industries-sme-ipo",
+ "fetched_at": "2026-12-07T10:05:33.831Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Antala Industries Limited manufactures and supplies industrial and commercial packaging products such as BOPP bags, printing rolls, lamination rolls and PP woven bags. It serves customers across food processing, fertilizers, chemicals, cement, seeds and other sectors.",
+  "business": [
+   "BOPP bags",
+   "BOPP printing rolls",
+   "BOPP lamination rolls",
+   "PP woven bags",
+   "PP woven lamination rolls"
+  ],
+  "founded": "2024",
+  "location": "Rajkot, Gujarat",
+  "promoters": "Rajeshkumar Chandulal Antala, Lataben Rajeshbhai Antala, Pankajkumar Chandulal Antala, Hetalben Pankajkumar Antala, Nevil Pankajbhai Antala, Aaryan Rajesh Antala, Shaily Rajeshkumar Antala",
+  "promoter_holding_pre": 72.93,
+  "promoter_holding_post": 52.04,
+  "issue": {
+   "fresh_cr": 22,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Working Capital Requirements",
+    "amount_cr": 10.68
+   },
+   {
+    "purpose": "Capital Expenditure towards Purchase of Machinery",
+    "amount_cr": 7.32
+   }
+  ],
+  "projects": [
+   "Increase working capital to support order fulfilment",
+   "Purchase of new machinery for packaging production",
+   "Expansion of integrated manufacturing facility in Rajkot"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 12.59,
+     "pat": 0.89,
+     "ebitda": 1.36,
+     "net_worth": 3.54,
+     "total_debt": 0.36,
+     "total_assets": 5.97
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 31.98,
+     "pat": 1.82,
+     "ebitda": 2.82,
+     "net_worth": 12.19,
+     "total_debt": 3.85,
+     "total_assets": 25.47
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 47.53,
+     "pat": 4.24,
+     "ebitda": 6.15,
+     "net_worth": 17.03,
+     "total_debt": 4.19,
+     "total_assets": 28.41
+    }
+   ]
+  },
+  "market_cap_cr": 81.3,
+  "strengths": [
+   "Strong management team with over 29 years of industry experience",
+   "Diversified range of packaging products catering to varied specifications",
+   "Established presence across multiple industries (cement, chemicals, fertilizers, FMCG, textiles)",
+   "Long‑term relationships with customers and suppliers ensuring material continuity",
+   "Integrated manufacturing unit with extrusion, coating, lamination and printing capabilities"
+  ],
+  "risks": [
+   "High revenue concentration: ~47% from top 10 customers",
+   "Dependence on availability and price volatility of raw materials (PP, LDPE, etc.)",
+   "Geographic concentration: ~70% of revenue from Gujarat",
+   "Reliance on uninterrupted electricity and fuel supply",
+   "Intense competition in a commoditized packaging market"
+  ],
+  "sources": [
+   {
+    "title": "Antala Industries IPO Details – ipowatch.in",
+    "url": "https://ipowatch.in/antala-industries-ipo-details/"
+   },
+   {
+    "title": "Antala Industries Shareholding Pattern – Angel One",
+    "url": "https://www.angelone.in/stocks/antala-industries-ltd"
+   },
+   {
+    "title": "www.bseindia.com",
+    "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261111-18/20261111-18.pdf"
+   },
+   {
+    "title": "ipowala.in",
+    "url": "https://ipowala.in/sme-ipo/antala-industries/prospectus"
+   },
+   {
+    "title": "docstox.com",
+    "url": "https://docstox.com/ipos/drhp/20805"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
