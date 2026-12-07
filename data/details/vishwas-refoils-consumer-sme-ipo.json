@@ -3,13 +3,13 @@
  "plan": "web",
  "data": {
   "subscription_summary": {
-   "total": "5.11",
-   "retail": "4.57",
-   "nii": "11.30",
-   "qib": "1.06",
+   "total": "6.99",
+   "retail": "6.46",
+   "nii": "14.67",
+   "qib": "1.72",
    "employee": null,
-   "updated_at": "2026-12-07T06:10:00Z",
-   "updated_at_label": "07 Dec 2026, 11:40 AM IST",
+   "updated_at": "2026-12-07T09:11:00Z",
+   "updated_at_label": "07 Dec 2026, 02:41 PM IST",
    "shareholder": null,
    "anchor": null,
    "applications": null
