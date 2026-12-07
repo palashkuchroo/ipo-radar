@@ -35,6 +35,19 @@ jobs:
           MAX_CALLS: ${{ vars.MAX_CALLS || '2' }}
         run: node scripts/update.mjs
 
+      - name: Commit IPO data
+        run: |
+          git config user.name "Palash Kuchroo"
+          git config user.email "41935904+palashkuchroo@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "data: refresh ipo data"
+            # Code may have been pushed while this run was going: rebase, then push.
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi
+
       - name: Research companies with AI
         continue-on-error: true
         env:
@@ -44,15 +57,15 @@ jobs:
           MAX_AI: ${{ vars.MAX_AI || '4' }}
         run: node scripts/company-ai.mjs
 
-      - name: Commit if changed
+      - name: Commit company research
         run: |
           git config user.name "Palash Kuchroo"
           git config user.email "41935904+palashkuchroo@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then
-            echo "No data change."
+            echo "No change."
           else
-            git commit -m "data: refresh ipo data"
+            git commit -m "data: company research"
             # Code may have been pushed while this run was going: rebase, then push.
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
