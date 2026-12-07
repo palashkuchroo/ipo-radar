@@ -38,7 +38,9 @@ async function api(p) {
   if (left !== null) remaining = Number(left);
   plan = res.headers.get("x-plan") || plan;
   if (res.status === 429) {
-    console.log("Rate limited, stopping.");
+    // Log when the quota comes back, so a stale day is easy to explain.
+    const h = (k) => res.headers.get(k);
+    console.log(`Rate limited, stopping. limit=${h("x-ratelimit-limit")} remaining=${h("x-ratelimit-remaining")} reset=${h("x-ratelimit-reset")} retry-after=${h("retry-after")}`);
     remaining = 0;
     return null;
   }
