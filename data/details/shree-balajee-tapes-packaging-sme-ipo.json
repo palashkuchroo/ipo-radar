@@ -50,16 +50,16 @@
    "updated_at_label": "07 Dec 2026, 01:48 AM IST"
   },
   "subscription_summary": {
-   "total": "0.25",
-   "qib": "0",
-   "nii": "0.12",
-   "retail": "0.39",
+   "total": "0.24",
+   "qib": null,
+   "nii": "0.03",
+   "retail": "0.45",
    "employee": "0",
    "shareholder": null,
    "anchor": null,
    "applications": "115",
-   "updated_at": "2026-12-06T12:30:47.000000Z",
-   "updated_at_label": "06 Dec 2026, 06:00 PM IST"
+   "updated_at": "2026-12-07T06:11:00Z",
+   "updated_at_label": "07 Dec 2026, 11:41 AM IST"
   },
   "listing": {
    "listing_price": null,

@@ -1,0 +1,18 @@
+{
+ "fetched_at": "2026-12-03T12:26:00Z",
+ "plan": "web",
+ "data": {
+  "subscription_summary": {
+   "total": "218.26",
+   "retail": "115.63",
+   "nii": "527.15",
+   "qib": "166.19",
+   "employee": null,
+   "updated_at": "2026-12-03T12:26:00Z",
+   "updated_at_label": "03 Dec 2026, 05:56 PM IST",
+   "shareholder": null,
+   "anchor": null,
+   "applications": null
+  }
+ }
+}
