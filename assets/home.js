@@ -1,4 +1,4 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062209";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, valueLabels, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612070615";
 
 const state = { data: null, tab: null, board: "all", q: "", det: {} };
 const $ = (id) => document.getElementById(id);

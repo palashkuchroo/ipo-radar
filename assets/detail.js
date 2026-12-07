@@ -1,6 +1,6 @@
-import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612062209";
+import { num, fmt, rupee, crore, times, pct, tone, date, when, todayIST, bucket, BUCKET_LABEL, esc, getJSON, logo, C, chartDefaults, demoBanner, money, issuePx, gmpLotProfit, listLotProfit, nowLotProfit, autoRefresh, fade, areaFill, valueLabels, glow, allotment, chanceText, oneIn, chanceTone, chanceNote } from "./common.js?v=202612070615";
 
-import { snapshot, details as companyDetails, drawChart as drawCompanyChart } from "./company.js?v=202612062209";
+import { snapshot, details as companyDetails, drawChart as drawCompanyChart } from "./company.js?v=202612070615";
 
 const $ = (id) => document.getElementById(id);
 const slug = new URLSearchParams(location.search).get("s");

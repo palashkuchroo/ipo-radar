@@ -35,7 +35,7 @@ The first real run replaces the demo data. The yellow "Demo data" banner goes aw
 | Basic | ₹99/month | + company financials, ratios, strengths/risks, lot calculator |
 | Standard | ₹299/month | + more calls a day (set repo variable `MAX_CALLS`, e.g. 20) |
 
-On the free plan each run uses 5 calls (1 list + 4 IPO details), so 2 runs a day fit the quota. The GMP trend chart is built by this site from its own runs, so it works on the free plan too.
+On the free plan each run uses 2 calls (1 list + 1 IPO detail, oldest detail first), so 5 runs a day (9:30, 11:30, 13:30, 15:30, 18:30 IST) fit the quota. The GMP trend chart is built by this site from its own runs, so it works on the free plan too.
 
 ## Run locally
 

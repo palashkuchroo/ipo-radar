@@ -4,7 +4,7 @@
 //   IPOGURU_API_KEY=xxx node scripts/update.mjs
 //
 // Free plan = 10 calls a day, 1 per minute. MAX_CALLS caps calls per run
-// (default 5, so two runs a day fit the free quota).
+// (default 2: 1 list + 1 detail, so five runs a day fit the free quota).
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -14,7 +14,7 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..")
 const DATA = path.join(ROOT, "data");
 const BASE = "https://www.ipoguru.in/api/v2";
 const KEY = process.env.IPOGURU_API_KEY;
-const MAX_CALLS = Number(process.env.MAX_CALLS || 5);
+const MAX_CALLS = Number(process.env.MAX_CALLS || 2);
 const HISTORY_POINTS = 80;
 
 if (!KEY) {
@@ -114,7 +114,11 @@ async function main() {
     else if (!have) score = 10;
     return { ipo, file, have, score };
   };
-  const queue = ipos.map(rank).sort((a, b) => b.score - a.score);
+  const ranked = ipos.map(rank);
+  // Same score: the detail file fetched longest ago goes first, so every
+  // live IPO gets its turn even when a run has only one or two calls.
+  for (const r of ranked) r.age = r.have ? Date.parse((await readJSON(r.file, {})).fetched_at || 0) || 0 : 0;
+  const queue = ranked.sort((a, b) => b.score - a.score || a.age - b.age);
   const gap = plan === "free" ? 61_000 : 7_000;
 
   for (const item of queue) {

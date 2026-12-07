@@ -1,6 +1,6 @@
 // Company facts gathered by AI (data/company/<slug>.json) and a plain health check.
 // The health check shows facts with a colour each. It never says buy, apply, sell or hold.
-import { num, fmt, esc, dateLong, C, valueLabels } from "./common.js?v=202612062209";
+import { num, fmt, esc, dateLong, C, valueLabels } from "./common.js?v=202612070615";
 
 const cr = (v) => (num(v) === null ? "—" : `${num(v) < 0 ? "−" : ""}₹${fmt(Math.abs(Math.round(num(v) * 100) / 100))} Cr`);
 const pc = (v, d = 1) => (v === null || !Number.isFinite(v) ? "—" : `${v > 0 ? "+" : ""}${v.toFixed(d)}%`);

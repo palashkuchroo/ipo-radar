@@ -97,7 +97,7 @@ export const BUCKET_LABEL = { open: "Open now", upcoming: "Upcoming", closed: "C
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-// Data lives in the GitHub repo and the Action refreshes it twice a day.
+// Data lives in the GitHub repo and the Action refreshes it five times a day.
 // On the hosted site read it straight from the repo, so new data shows
 // without a redeploy. Local preview reads the files next to the page.
 const LOCAL = ["localhost", "127.0.0.1", ""].includes(location.hostname);
