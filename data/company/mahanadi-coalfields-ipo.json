@@ -1,0 +1,103 @@
+{
+ "slug": "mahanadi-coalfields-ipo",
+ "fetched_at": "2026-12-07T06:51:17.047Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Mahanadi Coalfields Limited (MCL) mines non‑coking coal in Odisha’s Talcher and Ib Valley coalfields and sells it mainly to power utilities and industrial customers across India. It is a wholly‑owned subsidiary of Coal India Limited.",
+  "business": [
+   "Non‑coking coal production",
+   "Washed/beneficiated coal",
+   "Coal mining operations (opencast & underground)",
+   "Coal evacuation and rail‑loading infrastructure",
+   "Coal beneficiation and related services"
+  ],
+  "founded": "1992",
+  "location": "Burla, Sambalpur, Odisha",
+  "promoters": "President of India (acting through Ministry of Coal, Government of India) and Coal India Limited",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 8997.52,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Listing of equity shares and creation of a public market (no proceeds to the company)",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Expansion of existing mines",
+   "Development of new mining projects",
+   "Coal beneficiation and product diversification",
+   "Rail connectivity, silo/rapid loading and dedicated coal corridors",
+   "Coal gasification and renewable energy ventures",
+   "Exploration of other minerals and rare‑earth projects"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 31634.35,
+     "pat": 11841.55,
+     "ebitda": 16636.91,
+     "net_worth": 16119.91,
+     "total_debt": 3.95,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 31353.02,
+     "pat": 10825.12,
+     "ebitda": 15331.11,
+     "net_worth": 18343.49,
+     "total_debt": 3.4,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 30549.59,
+     "pat": 10698.12,
+     "ebitda": 16084.93,
+     "net_worth": 21371.23,
+     "total_debt": 2.76,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Largest single coal producer in India (≈21% of domestic output in FY26)",
+   "Backed by Coal India Limited, the world’s largest coal producer",
+   "Low‑cost, mechanised mining with extensive rail‑led evacuation network",
+   "Extensive coal reserves (~9,840 Mt) supporting ~45 years of production",
+   "Strong financial performance with highest EBITDA and PAT margins among peers"
+  ],
+  "risks": [
+   "Revenue heavily dependent on raw non‑coking coal; demand slowdown would hurt earnings",
+   "Majority of sales to thermal power sector; regulatory or demand changes affect revenue",
+   "High concentration of revenue with top 10 customers (≈55% FY26)",
+   "Reliance on third‑party contractors for mining operations",
+   "Being a wholly‑owned subsidiary, executive staffing and strategic direction depend on Coal India"
+  ],
+  "sources": [
+   {
+    "title": "SEBI – Mahanadi Coalfields Limited Abridged Prospectus (Nov 2026)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/nov-2026/Mahanadi%20Coalfields%20Limited_DAP_p.pdf"
+   },
+   {
+    "title": "IPO Guru – Mahanadi Coalfields IPO",
+    "url": "https://www.ipoguru.in/ipo/mahanadi-coalfields-ipo"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Founding year inferred from corporate ID (U10102OR1992). Promoter post‑issue holding not disclosed in the abridged prospectus. Market cap from the AI looked wrong and was left out.",
+  "checks": []
+ }
+}

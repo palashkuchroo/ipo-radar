@@ -1,0 +1,131 @@
+{
+ "slug": "foodlink-fb-holdings-india-ipo",
+ "fetched_at": "2026-12-07T06:31:04.135Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Foodlink F&B Holdings (India) Ltd is a luxury food‑services company that provides curated culinary experiences for private, corporate and large‑scale events. It operates casual‑dining restaurants, cloud kitchens, banquets and integrated food‑and‑beverage services across India and the UAE.",
+  "business": [
+   "Events catering",
+   "Casual‑dining restaurants",
+   "Cloud kitchens",
+   "Banquets",
+   "Integrated F&B services"
+  ],
+  "founded": "2003",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Sanjay Manohar Vazirani",
+  "promoter_holding_pre": 63.4,
+  "promoter_holding_post": 49.51,
+  "issue": {
+   "fresh_cr": 192,
+   "ofs_cr": 168.76
+  },
+  "objects": [
+   {
+    "purpose": "Capex for two proposed centralised kitchens",
+    "amount_cr": 21.4
+   },
+   {
+    "purpose": "Investment in subsidiary for capex on four new casual‑dining restaurants",
+    "amount_cr": 50.81
+   },
+   {
+    "purpose": "Repayment / pre‑payment of certain borrowings",
+    "amount_cr": 21
+   },
+   {
+    "purpose": "Capex for two proposed banquets",
+    "amount_cr": 41.5
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Two new centralised kitchens",
+   "Four new casual‑dining restaurants",
+   "Two new banquets",
+   "Debt clearance / repayment",
+   "Expansion of cloud‑kitchen network",
+   "Geographic expansion in UAE and other overseas markets"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 377.19,
+     "pat": -15.35,
+     "ebitda": null,
+     "net_worth": 79.59,
+     "total_debt": 35.3,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 450.86,
+     "pat": 14.26,
+     "ebitda": null,
+     "net_worth": 106.22,
+     "total_debt": 35.88,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 567.5,
+     "pat": 29.11,
+     "ebitda": null,
+     "net_worth": 229.35,
+     "total_debt": 24.29,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 1190,
+  "strengths": [
+   "Leadership in India’s organised ultra‑luxury and luxury catering segment",
+   "Diversified customer base across corporate, private and event segments",
+   "Strategically located centralised kitchens and established supply chain",
+   "Integrated model combining catering, restaurants, cloud kitchens and banquets",
+   "Growth opportunities through expansion of Jade Banquets, casual‑dining and international markets"
+  ],
+  "risks": [
+   "Seasonality of revenue in the events‑catering business",
+   "Execution risk associated with rapid expansion of restaurants, cloud kitchens and banquets",
+   "Performance risk of the restaurant and cloud‑kitchen portfolio",
+   "Debt levels and need for repayment of borrowings",
+   "Intense competition in the luxury food‑services space"
+  ],
+  "sources": [
+   {
+    "title": "Foodlink F&B Holdings IPO Tracker – finaccle.in",
+    "url": "https://www.finaccle.in/ipo-tracker/foodlink-fb-holdings-ipo"
+   },
+   {
+    "title": "Foodlink F&B IPO review: Why brokerages are divided on ₹361‑crore issue – Business Standard",
+    "url": "https://www.business-standard.com/markets/news/foodlink-f-b-ipo-review-why-brokerages-are-divided-on-361-crore-issue-126112600087_1.html"
+   },
+   {
+    "title": "upstox.com",
+    "url": "https://upstox.com/news/market-news/ipo/foodlink-f-and-b-holdings-ipo-price-band-set-at-181-191-per-share-check-lot-size-and-key-dates/article-203832/"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/ipo/foodlink-f-b-holdings-fixes-price-band-at-rs-181-191-per-share-for-rs-361-crore-ipo-issue-opens-november-26-14087065.html"
+   },
+   {
+    "title": "www.valueresearchonline.com",
+    "url": "https://www.valueresearchonline.com/ipo/392691/foodlink-fb-holdings-india-ltd/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

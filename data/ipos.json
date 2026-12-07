@@ -925,7 +925,7 @@
    "current_gain_percent": 1.21,
    "web_url": "https://www.ipoguru.in/ipo/airpro-technology-india-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "foodlink-fb-holdings-india-ipo",
@@ -967,7 +967,7 @@
    "current_gain_percent": 0.45,
    "web_url": "https://www.ipoguru.in/ipo/foodlink-fb-holdings-india-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "shree-siddhivinayak-greentech-industries-sme-ipo",
@@ -1009,7 +1009,7 @@
    "current_gain_percent": -14.82,
    "web_url": "https://www.ipoguru.in/ipo/shree-siddhivinayak-greentech-industries-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "mahanadi-coalfields-ipo",
@@ -1051,7 +1051,7 @@
    "current_gain_percent": -0.66,
    "web_url": "https://www.ipoguru.in/ipo/mahanadi-coalfields-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "watrana-rentals-sme-ipo",

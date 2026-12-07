@@ -1,0 +1,127 @@
+{
+ "slug": "shree-siddhivinayak-greentech-industries-sme-ipo",
+ "fetched_at": "2026-12-07T06:41:43.707Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Shree Siddhivinayak Greentech Industries Ltd. manufactures jaggery powder and khandsari (unrefined) sugar from sugarcane and sells them to wholesale, industrial and retail customers. It also offers jaggery‑based premix products, a sugarcane seed nursery and by‑products such as bagasse and molasses.",
+  "business": [
+   "Jaggery powder",
+   "Khandsari sugar",
+   "Jaggery‑based premix products (Feel Guddy brand)",
+   "Sugarcane seed nursery",
+   "By‑products (bagasse, molasses, press mud, ash)"
+  ],
+  "founded": "2022",
+  "location": "Osmanabad, Maharashtra",
+  "promoters": "Dipali Dattatraya Kulkarni; Dattatray Kashinath Kulkarni",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 65,
+  "issue": {
+   "fresh_cr": 93.66,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Capital expenditure (plant expansion)",
+    "amount_cr": 23.54
+   },
+   {
+    "purpose": "Pre‑payment / repayment of borrowings",
+    "amount_cr": 48.5
+   },
+   {
+    "purpose": "General corporate purposes and issue expenses",
+    "amount_cr": 21.62
+   }
+  ],
+  "projects": [
+   "Expand sugarcane crushing capacity from 1,250 TCD to 2,000 TCD",
+   "Installation of 2.5 MW captive power plant using bagasse",
+   "Development of on‑site sugarcane seed nursery",
+   "Launch of consumer pack ‘Simply Sakhar’ (FY26‑27)",
+   "Utilisation of ₹43.50 cr Maharashtra government subsidies",
+   "Increase of retail brand presence under ‘Feel Guddy’"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 36.9,
+     "pat": 3.08,
+     "ebitda": 8.61,
+     "net_worth": 12.98,
+     "total_debt": 76.45,
+     "total_assets": 114.78
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 61.13,
+     "pat": 5.5,
+     "ebitda": 14.54,
+     "net_worth": 18.48,
+     "total_debt": 72.76,
+     "total_assets": 115.22
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 78.32,
+     "pat": 11.59,
+     "ebitda": 20.46,
+     "net_worth": 25.07,
+     "total_debt": 89.95,
+     "total_assets": 145.86
+    }
+   ]
+  },
+  "market_cap_cr": 267.6,
+  "strengths": [
+   "Integrated 1,250 TCD plant operating at >93% utilisation",
+   "2.5 MW captive power from bagasse (zero‑waste model)",
+   "On‑site sugarcane seed nursery ensuring farmer sourcing",
+   "Both B2B wholesale and B2C branded retail channels",
+   "Eligibility for ₹43.50 cr state subsidies"
+  ],
+  "risks": [
+   "Jaggery powder accounts for >94% of revenue",
+   "Top 5 customers contribute >97% of revenue",
+   "Operations are seasonal, limited to sugarcane crushing window",
+   "Revenue concentrated in Maharashtra and Madhya Pradesh",
+   "High debt‑to‑equity ratio (~2.6×) as of FY26"
+  ],
+  "sources": [
+   {
+    "title": "Shree Siddhivinayak Greentech Industries IPO – Zerodha",
+    "url": "https://www.zerodha.com/ipo/463510/shree-siddhivinayak-greentech-industries/"
+   },
+   {
+    "title": "Shree Siddhivinayak Greentech Industries IPO – IPOVEST",
+    "url": "https://www.ipovest.com/ipo/shree-siddhivinayak-greentech-industries-ipo"
+   },
+   {
+    "title": "exchangecirculars.com",
+    "url": "https://exchangecirculars.com/circulars/nse/2026/nse-2026-12-01-046d1e4bacddd2e3-listing-of-equity-shares-of-shree-siddhivinayak-greentech-industries-limited-sme/"
+   },
+   {
+    "title": "www.cnbctv18.com",
+    "url": "https://www.cnbctv18.com/market/ipo/shree-siddhivinayak-greentech-industries-ltd-ipo/Z6UUB0/"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/ipo/shree-siddhivinayak-greentech-industries-ltd-ipo-ssg02-ipodetail"
+   },
+   {
+    "title": "https",
+    "url": "http://https://www.shreesiddhivinayakgreentech.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

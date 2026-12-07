@@ -1,0 +1,103 @@
+{
+ "slug": "airpro-technology-india-sme-ipo",
+ "fetched_at": "2026-12-07T06:19:50.384Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Airpro Technology India designs, assembles and sells wired and wireless networking gear and related cloud‑based management software for enterprises, institutions and other B2B customers.",
+  "business": [
+   "Wi‑Fi access points",
+   "Ethernet switches",
+   "Network gateways and routers (4G/5G CPE)",
+   "Cloud‑enabled network management platform (AirproCloud)",
+   "In‑house firmware customization"
+  ],
+  "founded": "2014",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Deepak Jain, Rajesh Hasmukh Vakharia, Pankaj Bhansali, Roopali Bhansali",
+  "promoter_holding_pre": 95,
+  "promoter_holding_post": 68.12,
+  "issue": {
+   "fresh_cr": 28.91,
+   "ofs_cr": 6.73
+  },
+  "objects": [
+   {
+    "purpose": "Purchase of machinery for manufacturing facility",
+    "amount_cr": 2
+   },
+   {
+    "purpose": "Balance payment for factory land in Jaipur",
+    "amount_cr": 0.6
+   },
+   {
+    "purpose": "Construction of factory building in Jaipur",
+    "amount_cr": 4.97
+   },
+   {
+    "purpose": "Working capital requirements",
+    "amount_cr": 13
+   },
+   {
+    "purpose": "General corporate purposes and issue expenses",
+    "amount_cr": 8.34
+   }
+  ],
+  "projects": [
+   "Set up new manufacturing facility at Jaipur",
+   "Purchase of new production machinery",
+   "Acquisition of land for Jaipur factory",
+   "Construction of factory building",
+   "Expansion of working capital for operations",
+   "General corporate initiatives"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 21.13,
+     "pat": 0.74,
+     "ebitda": null,
+     "net_worth": 4.29,
+     "total_debt": 10.51,
+     "total_assets": 19.82
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Diversified networking portfolio (Wi‑Fi, switches, gateways, CPE)",
+   "In‑house firmware customization for verticals",
+   "Integrated channel ecosystem with 47 dealers/distributors",
+   "Make‑in‑India local assembly with telecom certifications",
+   "Strong repeat business (66% of revenue from existing customers)"
+  ],
+  "risks": [
+   "Heavy reliance on a single national distributor for ~37% of revenue",
+   "100% dependence on China for semiconductor chipsets and components",
+   "High customer concentration – top 10 clients generate >98% of revenue",
+   "No long‑term supply contracts with key component suppliers",
+   "Execution and cost‑overrun risks in establishing Jaipur manufacturing facility"
+  ],
+  "sources": [
+   {
+    "title": "Airpro Technology India IPO – Zerodha",
+    "url": "https://www.zerodha.com/ipo/463693/airpro-technology-india/"
+   },
+   {
+    "title": "Air Pro Technology India Limited files DRHP for IPO on NSE EMERGE – IPOPlatform",
+    "url": "https://www.ipoplatform.com/Funding-news/air-pro-technology-india-limited"
+   },
+   {
+    "title": "www.business-standard.com",
+    "url": "https://www.business-standard.com/markets/ipo/airpro-technology-india-ltd-ipo-97129"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Market cap from the AI looked wrong and was left out.",
+  "checks": []
+ }
+}
