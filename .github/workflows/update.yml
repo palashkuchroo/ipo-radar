@@ -2,41 +2,63 @@ name: Update IPO data
 
 on:
   schedule:
-    # 9:47 AM, 11:47 AM, 1:47 PM, 3:47 PM and 6:47 PM IST, every day.
-    # Off the top of the hour: GitHub often drops scheduled runs set for :00.
-    # Each run uses 2 of the free plan's 10 API calls a day.
+    # Backup only. GitHub's schedule did not fire for this repo, so each run
+    # starts the next one itself (see the "next-run" job). When a run is
+    # already waiting, a scheduled run does nothing.
     - cron: "17 4 * * *"
-    - cron: "17 6 * * *"
     - cron: "17 8 * * *"
-    - cron: "17 10 * * *"
     - cron: "17 13 * * *"
   workflow_dispatch:
+    inputs:
+      fetch:
+        description: "Fetch data now (false = only wait for the next time)"
+        default: "true"
 
 permissions:
   contents: write
-
-concurrency:
-  group: update-data
-  cancel-in-progress: false
+  actions: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    concurrency:
+      group: update-data
+      cancel-in-progress: false
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
     steps:
+      - name: Check if another run is already waiting
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            n=$(gh run list -R "${{ github.repository }}" -w update.yml -s in_progress --json databaseId -q "[.[] | select(.databaseId != ${{ github.run_id }})] | length")
+            if [ "$n" -gt 0 ]; then skip=true; fi
+          fi
+          if [ "${{ inputs.fetch }}" = "false" ]; then skip=true; fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "skip=$skip"
+
       - uses: actions/checkout@v4
+        if: steps.check.outputs.skip != 'true'
 
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != 'true'
         with:
           node-version: 20
 
       - name: Fetch IPO data
+        if: steps.check.outputs.skip != 'true'
         env:
           IPOGURU_API_KEY: ${{ secrets.IPOGURU_API_KEY }}
           MAX_CALLS: ${{ vars.MAX_CALLS || '2' }}
         run: node scripts/update.mjs
 
       - name: Commit IPO data
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "Palash Kuchroo"
           git config user.email "41935904+palashkuchroo@users.noreply.github.com"
@@ -50,6 +72,7 @@ jobs:
           fi
 
       - name: Research companies with AI
+        if: steps.check.outputs.skip != 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -59,6 +82,7 @@ jobs:
         run: node scripts/company-ai.mjs
 
       - name: Commit company research
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "Palash Kuchroo"
           git config user.email "41935904+palashkuchroo@users.noreply.github.com"
@@ -70,3 +94,26 @@ jobs:
             # Code may have been pushed while this run was going: rebase, then push.
             for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
           fi
+
+  next-run:
+    # Waits for the next update time (9:47, 11:47, 1:47, 3:47, 6:47 IST) and
+    # starts the next run. Only one waits at a time: a newer one replaces it.
+    needs: update
+    if: always() && (needs.update.outputs.skip != 'true' || inputs.fetch == 'false')
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    concurrency:
+      group: next-run
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Wait, then start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: node scripts/next-run.mjs
