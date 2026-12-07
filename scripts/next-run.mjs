@@ -9,7 +9,7 @@ import { execFileSync } from "node:child_process";
 
 const SLOTS = ["09:47", "11:47", "13:47", "15:47", "18:47"]; // IST
 const IST = 330 * 60_000; // IST is UTC + 5:30
-const MAX_WAIT = 5 * 60 * 60_000;
+const MAX_WAIT = (Number(process.env.MAX_WAIT_MIN) || 300) * 60_000; // 300 min; lower only to test
 const REPO = process.env.REPO;
 
 function nextSlot(now) {
@@ -33,5 +33,14 @@ console.log(`Next update ${label} IST. Waiting ${Math.round(sleep / 60_000)} min
 
 if (process.env.DRY) process.exit(0); // print the plan only
 await new Promise((r) => setTimeout(r, sleep));
-execFileSync("gh", ["workflow", "run", "update.yml", "-R", REPO, "--ref", "main", "-f", `fetch=${fetch}`], { stdio: "inherit" });
-console.log("Started the next run.");
+for (let i = 1; ; i++) {
+  try {
+    execFileSync("gh", ["workflow", "run", "update.yml", "-R", REPO, "--ref", "main", "-f", `fetch=${fetch}`], { stdio: "inherit" });
+    console.log("Started the next run.");
+    break;
+  } catch (e) {
+    if (i === 5) throw e;
+    console.log(`Could not start the next run (try ${i}), retrying in a minute.`);
+    await new Promise((r) => setTimeout(r, 60_000));
+  }
+}

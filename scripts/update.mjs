@@ -9,6 +9,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
+import { webFallback } from "./web-fallback.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DATA = path.join(ROOT, "data");
@@ -17,10 +18,6 @@ const KEY = process.env.IPOGURU_API_KEY;
 const MAX_CALLS = Number(process.env.MAX_CALLS || 2);
 const HISTORY_POINTS = 80;
 
-if (!KEY) {
-  console.log("IPOGURU_API_KEY not set. Keeping current data.");
-  process.exit(0);
-}
 
 let calls = 0;
 let remaining = Infinity;
@@ -68,11 +65,17 @@ const toNum = (v) => {
 
 async function main() {
   await mkdir(path.join(DATA, "details"), { recursive: true });
+  if (!KEY) {
+    console.log("IPOGURU_API_KEY not set. Using the backup source.");
+    await webFallback(DATA);
+    return;
+  }
 
   // 1. The calendar: every Mainboard + SME issue from the last 3 months.
   const list = await api("/ipos?months=3");
   if (!list || !list.success) {
-    console.log("Could not read /ipos. Nothing changed.");
+    console.log("Could not read /ipos. Using the backup source.");
+    await webFallback(DATA);
     return;
   }
   const ipos = list.data;

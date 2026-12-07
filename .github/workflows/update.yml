@@ -13,6 +13,9 @@ on:
       fetch:
         description: "Fetch data now (false = only wait for the next time)"
         default: "true"
+      max_wait:
+        description: "Longest wait in minutes before the next run starts (test only)"
+        default: "300"
 
 permissions:
   contents: write
@@ -116,4 +119,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          MAX_WAIT_MIN: ${{ inputs.max_wait || '300' }}
         run: node scripts/next-run.mjs
