@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-08T04:18:17.618Z",
+ "plan": "free",
+ "data": {
+  "slug": "mehta-hitech-industries-ipo",
+  "name": "Mehta Hitech Industries",
+  "display_name": "Mehta Hitech Industries",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Capital Goods",
+  "industry": "Industrial Products",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5188-21f5d902868e.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-08",
+   "close_date": "2026-12-10",
+   "allotment_date": "2026-12-11",
+   "refund_date": "2026-12-14",
+   "credit_to_demat_date": "2026-12-14",
+   "listing_date": "2026-12-15"
+  },
+  "issue": {
+   "issue_size": "153.5",
+   "issue_price": "240",
+   "price_band": "225-240",
+   "price_min": 225,
+   "price_max": 240,
+   "face_value": "10",
+   "lot_size": 60,
+   "min_investment": 14400,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": "8124",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "28.5",
+   "percentage": "11.88",
+   "kostak": null,
+   "subject_to_sauda": "1300,,18200",
+   "estimated_listing_price": 268.5,
+   "updated_at": "2026-12-08T04:06:08.000000Z",
+   "updated_at_label": "08 Dec 2026, 09:36 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.00",
+   "qib": "0.00",
+   "nii": "0.00",
+   "retail": "0.00",
+   "employee": "0.00",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-08T02:45:37.000000Z",
+   "updated_at_label": "08 Dec 2026, 08:15 AM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/mehta-hitech-industries-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
