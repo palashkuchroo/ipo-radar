@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-08T08:18:17.742Z",
+ "plan": "free",
+ "data": {
+  "slug": "mother-agri-food-sme-ipo",
+  "name": "Mother Agri Food",
+  "display_name": "Mother Agri Food",
+  "type": "SME",
+  "sub_type": "BSE SME",
+  "sector": "Fast Moving Consumer Goods",
+  "industry": "Other Agricultural Products",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/mother-agri-food-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-08",
+   "close_date": "2026-12-10",
+   "allotment_date": "2026-12-11",
+   "refund_date": "2026-12-14",
+   "credit_to_demat_date": "2026-12-14",
+   "listing_date": "2026-12-15"
+  },
+  "issue": {
+   "issue_size": "26.57",
+   "issue_price": "42",
+   "price_band": "40-42",
+   "price_min": 40,
+   "price_max": 42,
+   "face_value": "10",
+   "lot_size": 3000,
+   "min_investment": 126000,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": "8128",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": "0",
+   "estimated_listing_price": 42,
+   "updated_at": "2026-12-08T08:18:06.000000Z",
+   "updated_at_label": "08 Dec 2026, 01:48 PM IST"
+  },
+  "subscription_summary": {
+   "total": "0.06",
+   "qib": "0.00",
+   "nii": "0.09",
+   "retail": "0.08",
+   "employee": "0",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": "31",
+   "updated_at": "2026-12-08T08:16:34.000000Z",
+   "updated_at_label": "08 Dec 2026, 01:46 PM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/mother-agri-food-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
