@@ -1,0 +1,123 @@
+{
+ "slug": "lalbaba-engineering-ipo",
+ "fetched_at": "2026-12-08T10:18:48.060Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Lalbaba Engineering is an engineering solutions provider that designs, develops and manufactures high‑performance seamless tubes, precision forgings and integrated rail systems for railway, automotive, energy and industrial customers.",
+  "business": [
+   "High‑performance seamless tubes",
+   "Precision forgings",
+   "Integrated rail systems",
+   "Railway products & services",
+   "Rail‑Solutions‑as‑a‑Service (RSaaS)"
+  ],
+  "founded": "2006",
+  "location": "Kolkata, West Bengal",
+  "promoters": "LBIC Engineering Private Limited, Kishan Dhanuka, Amit Dhanuka, Nikunj Dhanuka, Nishit Dhanuka",
+  "promoter_holding_pre": null,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 680,
+   "ofs_cr": 287
+  },
+  "objects": [
+   {
+    "purpose": "Expand the Haldia manufacturing facility",
+    "amount_cr": 271.2
+   },
+   {
+    "purpose": "Repay or pre‑pay borrowings",
+    "amount_cr": 209
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Expansion of the Haldia plant",
+   "Capacity increase to 85,000 MTPA for seamless tubes",
+   "Joint venture – Indodeutsche Precision Tubes Private Limited (2024)",
+   "Roll‑out of Rail‑Solutions‑as‑a‑Service model",
+   "Growth of rail‑systems vertical (63% of FY25 revenue)",
+   "Export expansion to USA, UK, Germany, France, UAE"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 343.3,
+     "pat": 1.43,
+     "ebitda": 33.673,
+     "net_worth": 78.373,
+     "total_debt": 121.663,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 599.5,
+     "pat": 26.608,
+     "ebitda": 71.841,
+     "net_worth": 140.854,
+     "total_debt": 197.02,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 771.6,
+     "pat": 42.442,
+     "ebitda": 97.479,
+     "net_worth": 181.63,
+     "total_debt": 264.724,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 5000,
+  "strengths": [
+   "Weighted average return on net worth of 26.52% over the last three years",
+   "India’s largest cold‑finished seamless tube maker by installed capacity",
+   "Strong gross margin (41.8%) and EBITDA margin (12.6% FY25)",
+   "Rapid revenue growth (49.9% CAGR FY23‑FY25)",
+   "Diversified customer base across railways, automotive, energy and industrial sectors"
+  ],
+  "risks": [
+   "Revenue concentration in two verticals (tubes and rail systems) – 87% of revenue",
+   "Heavy reliance on railway sector – 63% of FY25 revenue",
+   "Large share of revenue from top ten customers – ~42%",
+   "Potential impact of government budget cuts on railway contracts",
+   "Quality‑related penalties and recalls risk"
+  ],
+  "sources": [
+   {
+    "title": "Lalbaba Engineering’s Rs 967 crore IPO price band announced. Know dates, other important details",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineerings-rs-967-crore-ipo-price-band-announced-know-dates-other-important-details/articleshow/136514028.cms"
+   },
+   {
+    "title": "Lalbaba Engineering IPO: DRHP study, financials and risks",
+    "url": "https://newboard.in/ipo/lalbaba-engineering"
+   },
+   {
+    "title": "About Us – Lalbaba Engineering Limited",
+    "url": "https://lalbabagroup.com/company/"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/others/2025/20251104102558.pdf"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/sep-2026/lalbaba-engineering-limited-addendum-to-drhp_105062.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
