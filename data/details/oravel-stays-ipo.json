@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-08T10:18:17.431Z",
+ "plan": "free",
+ "data": {
+  "slug": "oravel-stays-ipo",
+  "name": "Oravel Stays",
+  "display_name": "OYO",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Consumer Services",
+  "industry": "Hotels & Resorts",
+  "status": "Upcoming",
+  "stage": "pre_rhp",
+  "dates_tba": true,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5226-56e7b974d5a2.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": null,
+   "close_date": null,
+   "allotment_date": null,
+   "refund_date": null,
+   "credit_to_demat_date": null,
+   "listing_date": null
+  },
+  "issue": {
+   "issue_size": "6650.00",
+   "issue_price": null,
+   "price_band": null,
+   "price_min": null,
+   "price_max": null,
+   "face_value": "1",
+   "lot_size": null,
+   "min_investment": null,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "1.25",
+   "percentage": "9.62",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": null,
+   "updated_at": "2026-12-07T04:06:17.000000Z",
+   "updated_at_label": "07 Dec 2026, 09:36 AM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/oravel-stays-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
