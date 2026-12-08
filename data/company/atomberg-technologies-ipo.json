@@ -1,0 +1,123 @@
+{
+ "slug": "atomberg-technologies-ipo",
+ "fetched_at": "2026-12-08T06:18:42.440Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Atomberg Technologies Limited designs and manufactures energy‑efficient home appliances such as BLDC ceiling fans, mixer‑grinders, smart locks and water purifiers for Indian households. It also makes motors and electronic components for OEMs through its subsidiary AIPL.",
+  "business": [
+   "BLDC ceiling fans (Gorilla, Renesa)",
+   "Kitchen appliances – mixer grinders, water purifiers, juicers",
+   "Smart locks and IoT‑enabled devices",
+   "Proprietary motors, controllers and components for OEMs",
+   "Research‑driven product development"
+  ],
+  "founded": "2012",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Manoj Kumar Meena, Sibabrata Das",
+  "promoter_holding_pre": 27.55,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 425,
+   "ofs_cr": 904.57
+  },
+  "objects": [
+   {
+    "purpose": "Repay or pre‑pay part of the borrowings",
+    "amount_cr": 90
+   },
+   {
+    "purpose": "Brand awareness and performance marketing",
+    "amount_cr": 150
+   },
+   {
+    "purpose": "Investment in research and development",
+    "amount_cr": 100
+   }
+  ],
+  "projects": [
+   "Building a 2 lakh sq ft B2B manufacturing facility in Pune (₹150‑200 Cr investment)",
+   "Operating an 85,000 sq ft consumer‑electronics plant in Pune",
+   "Expanding component manufacturing for air‑conditioners, refrigerators and washing‑machines",
+   "Signing a deal to supply motor technology for drones",
+   "Exploring new B2B markets – automotive, industrial, medical, defence and space",
+   "Increasing offline retail footprint across 45,000+ stores"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 796.98,
+     "pat": -199.08,
+     "ebitda": -132.33,
+     "net_worth": 201.44,
+     "total_debt": 159.6,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 959.51,
+     "pat": -117.41,
+     "ebitda": -20.79,
+     "net_worth": 107.91,
+     "total_debt": 176.31,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1293.77,
+     "pat": -148.88,
+     "ebitda": -33,
+     "net_worth": 222.04,
+     "total_debt": 257.53,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 6968.8,
+  "strengths": [
+   "Revenue grew 34.84% YoY to ₹1,293.77 Cr in FY2026",
+   "Product margin remained stable at 42.97‑44.22% (FY2024‑FY2026)",
+   "Adjusted EBITDA loss narrowed to ₹‑33 Cr in FY2026 from ₹‑152 Cr in FY2024",
+   "Kitchen‑appliance segment expanded from ₹5.39 Cr (FY2024) to ₹124.04 Cr (FY2026)",
+   "Extensive sales network: 626 distributors/direct dealers and 46,932 retail touchpoints"
+  ],
+  "risks": [
+   "Loss after tax of ₹‑148.88 Cr in FY2026 (and losses in prior years)",
+   "Operating cash flow negative in FY2026 (₹‑218.98 Cr)",
+   "Revenue heavily dependent on fans (≈89% of FY2026 revenue)",
+   "Concentration of e‑commerce customers (≈26% of FY2026 revenue from two customers)",
+   "Total borrowings rose to ₹257.53 Cr in FY2026, with past covenant breaches"
+  ],
+  "sources": [
+   {
+    "title": "Atomberg Technologies IPO – details, price band, issue size",
+    "url": "https://www.ipoguru.in/ipo/atomberg-technologies-ipo"
+   },
+   {
+    "title": "IPO‑Bound Atomberg Forays Into B2B Manufacturing To Diversify Revenue Stream",
+    "url": "https://inc42.com/buzz/ipo-bound-atomberg-forays-into-b2b-manufacturing-to-diversify-revenue-stream/"
+   },
+   {
+    "title": "Atomberg Sets ₹120‑₹127 IPO Price Band, Targets ₹6,969 Cr Valuation",
+    "url": "https://inc42.com/buzz/atomberg-sets-%E2%82%B9120-%E2%82%B9127-ipo-price-band-eyes-752-mn-valuation/"
+   },
+   {
+    "title": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Atomberg"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/ipo/temasek-backed-consumer-appliances-maker-atomberg-to-launch-ipo-on-december-11-with-fresh-issue-of-rs-425-crore-14097592.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

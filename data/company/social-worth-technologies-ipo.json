@@ -1,0 +1,123 @@
+{
+ "slug": "social-worth-technologies-ipo",
+ "fetched_at": "2026-12-08T06:30:16.311Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Social Worth Technologies Ltd, operating under the brand name Fibe, is a digital consumer‑financing platform that offers personal loans and purpose‑driven financing solutions to aspirational middle‑income customers in India. It serves individuals seeking credit for consumption, education, insurance, healthcare and other point‑of‑sale purchases.",
+  "business": [
+   "Personal loans",
+   "Purpose‑driven financing (education, insurance, healthcare, rooftop solar, travel, e‑commerce)",
+   "Loans against mutual funds",
+   "Co‑branded credit cards",
+   "Ancillary services such as credit‑information reports"
+  ],
+  "founded": "2015",
+  "location": "Pune, Maharashtra",
+  "promoters": null,
+  "promoter_holding_pre": null,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 750,
+   "ofs_cr": 668.39
+  },
+  "objects": [
+   {
+    "purpose": "Investment in material subsidiary EarlySalary Services Private Limited (ESPL) to augment its capital base and meet onward lending requirements",
+    "amount_cr": 562.6
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Capital infusion into ESPL to strengthen its lending capacity",
+   "Scaling the digital distribution network and merchant ecosystem",
+   "Further development of AI/ML‑driven underwriting and risk‑management platforms",
+   "Expansion of product portfolio across new purpose‑driven financing segments",
+   "Increasing Assets Under Management (AUM) through customer acquisition",
+   "Enhancing technology infrastructure for operational scalability"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 771.86,
+     "pat": 101.25,
+     "ebitda": 265.89,
+     "net_worth": 1038.36,
+     "total_debt": 1434.45,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1208.94,
+     "pat": 113.73,
+     "ebitda": 357.09,
+     "net_worth": 1705.96,
+     "total_debt": 1872.76,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1584.55,
+     "pat": 290.83,
+     "ebitda": 647.78,
+     "net_worth": 2185.81,
+     "total_debt": 3553.37,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 6801,
+  "strengths": [
+   "Diversified loan portfolio with differentiated distribution model",
+   "High customer retention and monetisation of existing borrowers",
+   "Technology‑led operating model leveraging AI/ML for scalability",
+   "Robust underwriting, risk‑management and collections framework",
+   "Access to diversified, cost‑effective funding sources"
+  ],
+  "risks": [
+   "Deterioration in asset quality of unsecured loan portfolio",
+   "Dependence on material subsidiary’s funding and NBFC registration",
+   "Reliance on third‑party digital channels and merchant partnerships for customer acquisition",
+   "Challenges in integrating and scaling multiple unsecured lending products",
+   "Regulatory risk associated with RBI inspections of the NBFC subsidiary"
+  ],
+  "sources": [
+   {
+    "title": "Fibe parent to launch ₹1,418‑cr IPO on Dec 10; price band fixed at ₹170‑179",
+    "url": "https://www.thehindubusinessline.com/markets/fibe-parent-to-launch-1418-cr-ipo-on-10-price-band-fixed-at-170-179/article71785758.ece"
+   },
+   {
+    "title": "Social Worth Technologies (Fibe) IPO – Issue details and financials (Moneycontrol)",
+    "url": "https://www.moneycontrol.com/news/business/ipo/digital-lender-fibe-parent-social-worth-technologies-to-open-ipo-on-december-10-sets-price-band-at-rs-170-179-14097292.html"
+   },
+   {
+    "title": "Social Worth Technologies Limited – Abridged Red Herring Prospectus (SEBI)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/SOCIAL%20WORTH%20TECHNOLOGIES%20LIMITED-p_p.pdf"
+   },
+   {
+    "title": "www.thehindubusinessline.com",
+    "url": "https://www.thehindubusinessline.com/markets/fibe-parent-to-launch-1418-cr-ipo-on-dec-10-price-band-fixed-at-170-179/article71785758.ece"
+   },
+   {
+    "title": "www.fibe.in",
+    "url": "https://www.fibe.in/investor-relations/"
+   },
+   {
+    "title": "investmentbank.kotak.com",
+    "url": "https://investmentbank.kotak.com/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
