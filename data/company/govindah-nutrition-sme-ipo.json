@@ -1,0 +1,129 @@
+{
+ "slug": "govindah-nutrition-sme-ipo",
+ "fetched_at": "2026-12-08T08:18:29.946Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Govindah Nutrition Limited collects, processes and distributes packaged milk and milk‑based products under the “Govin” brand. It supplies retail consumers, institutional buyers and commercial customers across Madhya Pradesh.",
+  "business": [
+   "Packaged milk (full‑cream, cow, enriched standard, toned, double‑toned)",
+   "Curd (dahi)",
+   "Chaach",
+   "Paneer",
+   "Ghee"
+  ],
+  "founded": "2017",
+  "location": "Indore, Madhya Pradesh",
+  "promoters": "Vishal Jaiswal",
+  "promoter_holding_pre": 88.21,
+  "promoter_holding_post": 64.85,
+  "issue": {
+   "fresh_cr": 72.08,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Capital Expenditure",
+    "amount_cr": 4.62
+   },
+   {
+    "purpose": "Working Capital",
+    "amount_cr": 33.3
+   },
+   {
+    "purpose": "Repayment of Borrowings",
+    "amount_cr": 14.6
+   },
+   {
+    "purpose": "General Corporate Purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Expand processing capacity to 2 lakh L/day within existing plant",
+   "Add 20 additional 2,000 L bulk milk coolers at village collection points",
+   "Set up chilling centres at Shujalpur and Khujner",
+   "Direct‑to‑consumer subscription model covering >3,000 households",
+   "Maintain a distribution network of 90+ distributors across MP",
+   "Identify 5 new locations for bulk milk coolers"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 139.57,
+     "pat": 3.27,
+     "ebitda": 9.64,
+     "net_worth": 8.91,
+     "total_debt": 43.7,
+     "total_assets": 64.63
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 177.2,
+     "pat": 8.01,
+     "ebitda": 16.07,
+     "net_worth": 26.61,
+     "total_debt": 47.01,
+     "total_assets": 88.29
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 225.37,
+     "pat": 12.21,
+     "ebitda": 20.87,
+     "net_worth": 38.44,
+     "total_debt": 52.68,
+     "total_assets": 109.51
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-06-30",
+     "revenue": 64.54,
+     "pat": 4.26,
+     "ebitda": 6.96,
+     "net_worth": 42.65,
+     "total_debt": 49.96,
+     "total_assets": 114.28
+    }
+   ]
+  },
+  "market_cap_cr": 272.17,
+  "strengths": [
+   "Integrated farm‑to‑plant milk procurement and supply chain",
+   "Automated milk collection, testing and chilling infrastructure",
+   "SCADA‑controlled dairy processing facility",
+   "Scalable capacity with scope to double processing volume",
+   "Diversified dairy product portfolio and multi‑channel distribution"
+  ],
+  "risks": [
+   "Top 5 customers account for 67.98% of revenue",
+   "All revenue and milk procurement are confined to Madhya Pradesh",
+   "90.96% of raw milk sourced from third‑party operators without long‑term contracts",
+   "High borrowings with low debt‑service coverage (0.23× in Sep 2025)",
+   "Trade receivables rose sharply, indicating collection risk"
+  ],
+  "sources": [
+   {
+    "title": "Govindah Nutrition IPO Details",
+    "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/"
+   },
+   {
+    "title": "Govindah Nutrition SME IPO",
+    "url": "https://www.ipoguru.in/ipo/govindah-nutrition-sme-ipo"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
