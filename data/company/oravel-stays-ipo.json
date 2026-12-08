@@ -1,0 +1,115 @@
+{
+ "slug": "oravel-stays-ipo",
+ "fetched_at": "2026-12-08T04:18:44.536Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Oravel Stays Limited (now PRISM) runs a technology‑driven hospitality platform that links property owners (Patrons) with travellers (Customers) for short‑stay accommodation. It serves both B2C and B2B customers across hotels, vacation homes and other hospitality services.",
+  "business": [
+   "Hotels (brand portfolio including OYO, Sunday, Townhouse, Motel 6, etc.)",
+   "Homes / vacation rentals (e.g., Belvilla, DanCenter)",
+   "Listings (subscription‑based storefronts)",
+   "Wedding venues and co‑working spaces",
+   "Tours, packages and events"
+  ],
+  "founded": "2012",
+  "location": "Gurugram, Haryana",
+  "promoters": "Ritesh Agarwal, RA Hospitality Holdings (Cayman) and SVF India Holdings (Cayman) Limited",
+  "promoter_holding_pre": 66.61,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 6650,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Investment in wholly‑owned subsidiary Oravel Stays Singapore Private Limited for repayment/pre‑payment of borrowings",
+    "amount_cr": null
+   },
+   {
+    "purpose": "General corporate purposes (including acquisitions, capex, working capital, marketing, debt servicing)",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Acquisition and integration of G6 Hospitality assets",
+   "Expansion of European resort portfolio under Sunday and Belvilla brands",
+   "Growth of global storefront footprint (hotels, homes, listings)",
+   "Technology development and platform enhancements",
+   "Launch of new price‑point brands and formats",
+   "Strengthening direct demand and corporate travel solutions"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 5388.789,
+     "pat": 0.068,
+     "ebitda": 2885.07,
+     "net_worth": 6547.13,
+     "total_debt": 7809.556,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 2078.463,
+     "pat": 0.021,
+     "ebitda": 610.939,
+     "net_worth": 5441.918,
+     "total_debt": 7139.096,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 2813.888,
+     "pat": 0.024,
+     "ebitda": 760.454,
+     "net_worth": 6913.849,
+     "total_debt": 7800.726,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Scaled, full‑stack technology platform for hospitality",
+   "Asset‑light, low‑cost operating model built in India for the world",
+   "Broad global footprint across more than 35 countries",
+   "Multi‑brand portfolio with strong direct demand generation",
+   "Experienced leadership team"
+  ],
+  "risks": [
+   "Geographic concentration – majority of revenue comes from markets outside India",
+   "Revenue concentration – heavy reliance on accommodation services and commission/royalty income",
+   "Risks associated with integration of acquisitions (e.g., G6 Hospitality)",
+   "Reputational risk from negative public perception or regulatory scrutiny",
+   "Potential loss of promoter shareholding due to pledged shares"
+  ],
+  "sources": [
+   {
+    "title": "Oravel Stays Limited – Abridged Prospectus (SEBI)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oravel%20Stays%20Limited%20-%20Abridged%20Prospectus_p.pdf"
+   },
+   {
+    "title": "OYO Parent PRISM Files Updated DRHP for ₹6,650 Cr IPO With SEBI (Groww)",
+    "url": "https://groww.in/blog/oyo-parent-prism-files-updated-drhp-for-6650-crore-ipo-with-sebi"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
+   },
+   {
+    "title": "www.zaubacorp.com",
+    "url": "https://www.zaubacorp.com/ORAVEL-STAYS-LIMITED-U63090GJ2012PLC107088"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

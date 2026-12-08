@@ -1,0 +1,121 @@
+{
+ "slug": "oravel-stays-ltd-oravel-stays-oyo-ipo",
+ "fetched_at": "2026-12-08T04:20:17.004Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-20b",
+ "data": {
+  "about": "Oravel Stays Limited, operating under the OYO brand, runs a technology‑driven hospitality platform that connects property owners and operators with travelers seeking short‑stay accommodation. It provides dynamic pricing, revenue management, and customer support services to a global network of hotels, homes and listings.",
+  "business": [
+   "Hotels",
+   "Homes",
+   "Listings",
+   "Wedding venues",
+   "Co‑working spaces"
+  ],
+  "founded": "2012",
+  "location": "Ahmedabad, Gujarat",
+  "promoters": "Ritesh Agarwal, RA Hospitality Holdings (Cayman), SVF India Holdings (Cayman) Limited",
+  "promoter_holding_pre": 70.56,
+  "promoter_holding_post": 27.37,
+  "issue": {
+   "fresh_cr": 3350,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Investment in subsidiary Oravel Stays Singapore to repay borrowings",
+    "amount_cr": 4987.5
+   }
+  ],
+  "projects": [
+   "Acquisition of G6 Hospitality (Motel 6, Studio 6)",
+   "Acquisition of CheckMyGuest",
+   "Acquisition of MadeComfy",
+   "Expansion into the United States and Canada",
+   "Growth of gross booking value in the US and Canada",
+   "Integration of G6 Hospitality into the platform"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 5463.95,
+     "pat": 1587.91,
+     "ebitda": -324.41,
+     "net_worth": 1587.91,
+     "total_debt": 5071.49,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 5388.79,
+     "pat": 1856.55,
+     "ebitda": 1279.98,
+     "net_worth": 1856.55,
+     "total_debt": 3602.97,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 6252.83,
+     "pat": 244.82,
+     "ebitda": 953.43,
+     "net_worth": 4763.9,
+     "total_debt": 7144.05,
+     "total_assets": null
+    },
+    {
+     "label": "9M FY26",
+     "period_end": "2025-12-31",
+     "revenue": 6940.97,
+     "pat": 748.34,
+     "ebitda": 2127.22,
+     "net_worth": 6146.62,
+     "total_debt": 7484.88,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Large global footprint with 293,554 storefronts in 35+ countries",
+   "Strong revenue growth – 6,940.97 crore in 9M FY26",
+   "Improving EBITDA – 2,127.22 crore in 9M FY26",
+   "Healthy cash generation – 1,593.77 crore in 9M FY26",
+   "Improved net leverage ratio – 2.60× at 31 Dec 2025"
+  ],
+  "risks": [
+   "Revenue concentration outside India (83.77% of revenue in 9M FY26)",
+   "High borrowings exceeding net worth (7,484.88 crore debt vs 6,146.62 crore net worth)",
+   "Heavy litigation – 22 civil, 91 tax, 9 regulatory cases",
+   "Integration risk of recent acquisitions (G6 Hospitality, CheckMyGuest, MadeComfy)",
+   "Potential adverse outcome of Zostel proceedings affecting shareholding"
+  ],
+  "sources": [
+   {
+    "title": "OYO IPO Date, Price Band, Lot Size & Details",
+    "url": "https://www.ipoguru.in/ipo/oravel-stays-ipo"
+   },
+   {
+    "title": "OYO parent PRISM sets Rs 12-13 price band for Rs 3,350-crore IPO",
+    "url": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html"
+   },
+   {
+    "title": "www.bajajbroking.in",
+    "url": "https://www.bajajbroking.in/blog/oravel-stays-limited-ipo"
+   },
+   {
+    "title": "www.genvest.ai",
+    "url": "https://www.genvest.ai/ipo/oyo-oravel-stays"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
