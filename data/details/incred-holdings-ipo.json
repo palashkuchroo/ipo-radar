@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-09T06:18:17.850Z",
+ "plan": "free",
+ "data": {
+  "slug": "incred-holdings-ipo",
+  "name": "Incred Holdings",
+  "display_name": "InCred Holdings",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Financial Services",
+  "industry": "Non Banking Financial Company (NBFC)",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5219-7d55c691f1da.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-09",
+   "close_date": "2026-12-11",
+   "allotment_date": "2026-12-14",
+   "refund_date": "2026-12-15",
+   "credit_to_demat_date": "2026-12-15",
+   "listing_date": "2026-12-16"
+  },
+  "issue": {
+   "issue_size": "1494.05",
+   "issue_price": "130",
+   "price_band": "123-130",
+   "price_min": 123,
+   "price_max": 130,
+   "face_value": "10",
+   "lot_size": 115,
+   "min_investment": 14950,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": "8131",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "2",
+   "percentage": "1.54",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 132,
+   "updated_at": "2026-12-09T05:54:10.000000Z",
+   "updated_at_label": "09 Dec 2026, 11:24 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.02",
+   "qib": "0.00",
+   "nii": "0.02",
+   "retail": "0.02",
+   "employee": "0.06",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-09T06:15:24.000000Z",
+   "updated_at_label": "09 Dec 2026, 11:45 AM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/incred-holdings-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
