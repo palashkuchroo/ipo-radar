@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-09T13:18:27.245Z",
+ "plan": "free",
+ "data": {
+  "slug": "atomberg-technologies-ipo",
+  "name": "Atomberg Technologies",
+  "display_name": "Atomberg Technologies",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Consumer Durables",
+  "industry": "Household Appliances",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5115-b9e0517dcbce.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "allotment_date": "2026-12-16",
+   "refund_date": "2026-12-17",
+   "credit_to_demat_date": "2026-12-17",
+   "listing_date": "2026-12-18"
+  },
+  "issue": {
+   "issue_size": "1329.57",
+   "issue_price": "127",
+   "price_band": "120-127",
+   "price_min": 120,
+   "price_max": 127,
+   "face_value": "10",
+   "lot_size": 118,
+   "min_investment": 14986,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "25",
+   "percentage": "19.69",
+   "kostak": null,
+   "subject_to_sauda": "2300,,32200",
+   "estimated_listing_price": 152,
+   "updated_at": "2026-12-09T13:06:06.000000Z",
+   "updated_at_label": "09 Dec 2026, 06:36 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/atomberg-technologies-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
