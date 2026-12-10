@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-10T10:18:18.035Z",
+ "plan": "free",
+ "data": {
+  "slug": "alps-digital-devices-sme-ipo",
+  "name": "Alps Digital Devices",
+  "display_name": "Alps Digital Devices",
+  "type": "SME",
+  "sub_type": "NSE SME",
+  "sector": "Services",
+  "industry": "Trading & Distributors",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/alps-digital-devices-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-15",
+   "close_date": "2026-12-17",
+   "allotment_date": "2026-12-18",
+   "refund_date": "2026-12-21",
+   "credit_to_demat_date": "2026-12-21",
+   "listing_date": "2026-12-22"
+  },
+  "issue": {
+   "issue_size": "56.75",
+   "issue_price": "118",
+   "price_band": "112-118",
+   "price_min": 112,
+   "price_max": 118,
+   "face_value": "10",
+   "lot_size": null,
+   "min_investment": null,
+   "sale_type": "Fresh capital only",
+   "listing_on": "NSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 118,
+   "updated_at": "2026-12-10T10:06:17.000000Z",
+   "updated_at_label": "10 Dec 2026, 03:36 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/alps-digital-devices-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
