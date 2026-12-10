@@ -1,0 +1,120 @@
+{
+ "slug": "dasra-healthcare-sme-ipo",
+ "fetched_at": "2026-12-10T08:18:39.664Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Dasra Healthcare Limited operates Krishna Hospital, a 150‑bed multispecialty hospital offering comprehensive medical, surgical, diagnostic and emergency services. It serves patients from Bhilwara, South‑East Rajasthan and adjoining regions.",
+  "business": [
+   "Multispecialty hospital services",
+   "In‑patient care across cardiology, urology, nephrology, neurology, oncology, orthopaedics, gynaecology & obstetrics, paediatrics, general medicine & surgery",
+   "Diagnostic services (CT Scan, Cath Lab, Echo, ECG, etc.)",
+   "Critical care units (ICU, CCU, NICU, PICU)",
+   "Ancillary services (pharmacy, ambulance, oxygen plant, solar power)"
+  ],
+  "founded": "2024",
+  "location": "Bhilwara, Rajasthan",
+  "promoters": "Kailash Chandra Kabra, Sangeeta Kabra and Prateek Kabra",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 67.19,
+  "issue": {
+   "fresh_cr": 72.75,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Purchase of capital equipment for the existing hospital",
+    "amount_cr": 10.9
+   },
+   {
+    "purpose": "Renovation and interior of existing hospital",
+    "amount_cr": 7.15
+   },
+   {
+    "purpose": "Working capital requirement",
+    "amount_cr": 6
+   },
+   {
+    "purpose": "Pre‑payment / repayment of bank loans",
+    "amount_cr": 21
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Acquisition of new medical equipment",
+   "Renovation and interior upgrade of Krishna Hospital",
+   "Working capital expansion",
+   "Pre‑payment / repayment of existing bank loans",
+   "General corporate initiatives"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 18.58,
+     "pat": 2.06,
+     "ebitda": 5.57,
+     "net_worth": 1.8,
+     "total_debt": 15.91,
+     "total_assets": 19.26
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 46.12,
+     "pat": 10.62,
+     "ebitda": 18.59,
+     "net_worth": 2.93,
+     "total_debt": 18.88,
+     "total_assets": 27.94
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 51.09,
+     "pat": 11.29,
+     "ebitda": 19.01,
+     "net_worth": 20.36,
+     "total_debt": 24,
+     "total_assets": 52.76
+    }
+   ]
+  },
+  "market_cap_cr": 221.72,
+  "strengths": [
+   "Clinical excellence and affordable healthcare services",
+   "Ability to attract and retain qualified doctors",
+   "150‑bed multispecialty hospital with comprehensive facilities",
+   "Advanced diagnostic, surgical and critical care infrastructure",
+   "Established presence in Bhilwara and adjoining regions"
+  ],
+  "risks": [],
+  "sources": [
+   {
+    "title": "Dasra Healthcare IPO Details",
+    "url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/"
+   },
+   {
+    "title": "Dasra Healthcare IPO Financial Report",
+    "url": "https://www.ipoplatform.com/ipo/financial-report/dasra-healthcare-ipo/3907"
+   },
+   {
+    "title": "ipowatch.in",
+    "url": "https://ipowatch.in/dasra-healthcare-ipo-details/"
+   },
+   {
+    "title": "dasrahealthcare.com",
+    "url": "https://dasrahealthcare.com/dasradrhp/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "meta-tech-ventures-sme-ipo",
+ "fetched_at": "2026-12-10T08:21:23.569Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Meta Tech Ventures Ltd is a technology‑driven Indian company operating in the EdTech and Communication Technology (CommTech) sectors. It serves students, professionals and businesses through its Study At Home and LeminAi divisions, offering online courses, digital learning content and SaaS‑based communication platforms.",
+  "business": [
+   "Online education courses and test series (Study At Home)",
+   "Digital study materials and e‑books",
+   "SaaS communication platforms (WhatsApp Business API, RCS messaging)",
+   "AI‑powered chatbots and workflow automation",
+   "CPaaS services for B2B customers"
+  ],
+  "founded": "2018",
+  "location": "Varanasi, Uttar Pradesh",
+  "promoters": "Raj Kumar Agrawal and Megha Agrawal",
+  "promoter_holding_pre": 89.68,
+  "promoter_holding_post": 65.45,
+  "issue": {
+   "fresh_cr": 12.14,
+   "ofs_cr": 3.23
+  },
+  "objects": [
+   {
+    "purpose": "Capital Expenditure",
+    "amount_cr": 9.51
+   },
+   {
+    "purpose": "General Corporate Purpose",
+    "amount_cr": 1.84
+   }
+  ],
+  "projects": [
+   "Launch of LeminAi division (2024) for communication technology services",
+   "Expansion of Study At Home e‑learning platform with new courses",
+   "Development of AI‑driven automation solutions for B2B clients",
+   "Scaling of digital infrastructure and SaaS platforms",
+   "Introduction of new CPaaS offerings for enterprises"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 5.65,
+     "pat": 0.1,
+     "ebitda": 0.63,
+     "net_worth": 5.56,
+     "total_debt": null,
+     "total_assets": 6
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 10.35,
+     "pat": 1.24,
+     "ebitda": 2.48,
+     "net_worth": 6.78,
+     "total_debt": null,
+     "total_assets": 7.54
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 15.1,
+     "pat": 4.18,
+     "ebitda": 6.87,
+     "net_worth": 10.86,
+     "total_debt": null,
+     "total_assets": 12.76
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-06-30",
+     "revenue": 3.35,
+     "pat": 1.36,
+     "ebitda": 2.23,
+     "net_worth": 12.21,
+     "total_debt": null,
+     "total_assets": 13.27
+    }
+   ]
+  },
+  "market_cap_cr": 61.24,
+  "strengths": [
+   "Integrated presence across EdTech and CommTech segments",
+   "Scalable, technology‑driven business model",
+   "Strong customer engagement via digital and AI solutions",
+   "Experienced promoters with domain expertise",
+   "Recognition through national startup awards"
+  ],
+  "risks": [],
+  "sources": [
+   {
+    "title": "Meta Tech Ventures IPO Details – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/"
+   },
+   {
+    "title": "Meta Tech Ventures IPO Details – ipowatch.in",
+    "url": "https://ipowatch.in/meta-tech-ventures-ipo-details/"
+   },
+   {
+    "title": "www.bseindia.com",
+    "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260731-13/20260731-13.pdf"
+   },
+   {
+    "title": "www.bsesme.com",
+    "url": "https://www.bsesme.com/PublicIssues/SMEIPODRHP.aspx"
+   },
+   {
+    "title": "www.business-standard.com",
+    "url": "https://www.business-standard.com/markets/ipo/meta-tech-ventures-ltd-ipo-97452"
+   },
+   {
+    "title": "exchangecirculars.com",
+    "url": "https://exchangecirculars.com/circulars/bse/2026/bse-2026-07-31-a3238f95e3a5bbb4-sme-ipo-draft-offer-document/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Risk factors were not found in the abridged prospectus or summary pages accessed.",
+  "checks": []
+ }
+}

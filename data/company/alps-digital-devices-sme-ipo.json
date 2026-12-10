@@ -1,0 +1,119 @@
+{
+ "slug": "alps-digital-devices-sme-ipo",
+ "fetched_at": "2026-12-10T08:19:59.497Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Alps Digital Devices Ltd. is a regional distributor of digital devices – mainly smartphones, laptops and accessories – buying finished products from a single global manufacturer’s authorised national distributors and reselling them to over 1,100 independent retailers in Kerala, Tamil Nadu and Puducherry.",
+  "business": [
+   "Smartphone distribution",
+   "Laptops & computers distribution",
+   "Tablets, wearables and accessories",
+   "Extended warranty services",
+   "Credit‑based supply to retailers"
+  ],
+  "founded": "2014",
+  "location": "Kochi, Kerala",
+  "promoters": "George Thomas, Geela George",
+  "promoter_holding_pre": 99.8,
+  "promoter_holding_post": 72.8,
+  "issue": {
+   "fresh_cr": 53.86,
+   "ofs_cr": 2.89
+  },
+  "objects": [
+   {
+    "purpose": "Working capital",
+    "amount_cr": 40
+   },
+   {
+    "purpose": "General corporate purposes (up to 15% of gross proceeds or ₹10 cr, whichever is lower)",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Entry into Tamil Nadu (2023) and Puducherry (2024)",
+   "Expansion of branch network to 7 locations across Kerala and Tamil Nadu",
+   "FY27 working‑capital gap of ₹155.1 cr to be funded partly by the IPO proceeds",
+   "Increase inventory and receivables to support higher sales volumes",
+   "Maintain and grow distribution rights with the Principal",
+   "Implementation of a buyer‑financing platform for retailers"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 587,
+     "pat": 6.6,
+     "ebitda": 10.2,
+     "net_worth": 10.9,
+     "total_debt": 15.9,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 684.8,
+     "pat": 7.8,
+     "ebitda": 12.9,
+     "net_worth": 19.6,
+     "total_debt": 27.8,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 1159.4,
+     "pat": 16.5,
+     "ebitda": 23.1,
+     "net_worth": 36.2,
+     "total_debt": 42.1,
+     "total_assets": 107.6
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Revenue grew ~69 % YoY in FY26, PAT grew ~113 % YoY",
+   "Established multi‑tier distribution network serving >1,100 retailers",
+   "Fresh‑only issue – all proceeds go to the company",
+   "Strong promoter ownership and lock‑in commitments",
+   "Focused product mix with smartphones accounting for >93 % of revenue"
+  ],
+  "risks": [
+   "Revenue depends on a single Principal and two national distributors",
+   "Business concentrated in one product (smartphones) and limited geography",
+   "Thin margins – EBITDA ~2 % and PAT margin ~1.4 % in FY26",
+   "High working‑capital intensity and negative operating cash flow in FY26",
+   "Potential supplier or brand‑tie‑up withdrawal could materially affect revenue"
+  ],
+  "sources": [
+   {
+    "title": "Alps Digital Devices Ltd. – IPO Details, Size, PE Ratio, GMP",
+    "url": "https://www.indiaipo.in/all-ipos/989"
+   },
+   {
+    "title": "Alps Digital Devices SME IPO: DRHP study, financials and risks",
+    "url": "https://newboard.in/sme-ipo/alps-digital-devices"
+   },
+   {
+    "title": "univest.in",
+    "url": "https://univest.in/blogs/alps-digital-devices-initial-public-offering-review"
+   },
+   {
+    "title": "www.ipocheckr.in",
+    "url": "https://www.ipocheckr.in/upcoming-ipos"
+   },
+   {
+    "title": "www.bsesme.com",
+    "url": "https://www.bsesme.com/PublicIssues/SMEIPODRHP.aspx"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Market cap from the AI looked wrong and was left out.",
+  "checks": []
+ }
+}
