@@ -1,0 +1,143 @@
+{
+ "slug": "sillverton-industries-ipo",
+ "fetched_at": "2026-12-11T08:21:22.838Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-20b",
+ "data": {
+  "about": "Sillverton Industries is a specialty paper manufacturer based in Muzaffarnagar, Uttar Pradesh, producing eco‑friendly paper for a range of industries.",
+  "business": [
+   "Writing & printing paper",
+   "Kraft paper",
+   "Cupstock paper",
+   "Other specialised grades",
+   "Packaged drinking water and bottle closures"
+  ],
+  "founded": "1995",
+  "location": "Muzaffarnagar, Uttar Pradesh",
+  "promoters": "Akshay Jain, Rajeev Jain, Rajesh Jain, Monica Jain, Sanjeev Jain",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 255.8,
+   "ofs_cr": 169.2
+  },
+  "objects": [
+   {
+    "purpose": "Installation of 14MW waste‑to‑energy captive power plant and compressed biogas plant",
+    "amount_cr": 132.9
+   },
+   {
+    "purpose": "Enhancement of rewinder and sheeter capacity",
+    "amount_cr": 0
+   },
+   {
+    "purpose": "Construction of in‑house warehouses",
+    "amount_cr": 0
+   },
+   {
+    "purpose": "Debt repayment",
+    "amount_cr": 60
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 0
+   }
+  ],
+  "projects": [
+   "14MW waste‑to‑energy captive power plant",
+   "Compressed biogas plant",
+   "Rewinder capacity enhancement",
+   "Sheeter capacity enhancement",
+   "In‑house warehouses construction",
+   "New manufacturing facility to increase production capacity"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 872.92,
+     "pat": 68.2,
+     "ebitda": 121.62,
+     "net_worth": 242.65,
+     "total_debt": 96.37,
+     "total_assets": 469.4
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 890.09,
+     "pat": 88.62,
+     "ebitda": 120.05,
+     "net_worth": 331.37,
+     "total_debt": 186.21,
+     "total_assets": 642.42
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 890.09,
+     "pat": 88.62,
+     "ebitda": 120.05,
+     "net_worth": 331.37,
+     "total_debt": 186.21,
+     "total_assets": 642.42
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-09-30",
+     "revenue": 639.5,
+     "pat": 75.5,
+     "ebitda": null,
+     "net_worth": 413.87,
+     "total_debt": 193.86,
+     "total_assets": 749.27
+    }
+   ]
+  },
+  "market_cap_cr": 425,
+  "strengths": [
+   "Diverse product portfolio",
+   "Strong client relationships",
+   "Technological expertise",
+   "Experienced management",
+   "Growth through capacity expansion"
+  ],
+  "risks": [],
+  "sources": [
+   {
+    "title": "Specialty paper maker Sillverton Industries sets price band at Rs 68-72 for Rs 425-crore IPO",
+    "url": "https://www.moneycontrol.com/news/business/ipo/specialty-paper-maker-sillverton-industries-sets-price-band-at-rs-68-72-for-rs-425-crore-ipo-public-issue-to-open-on-december-16-14101530.html"
+   },
+   {
+    "title": "Sillverton Industries IPO – Date, Price Band, Lot Size & Details",
+    "url": "https://www.iporise.com/ipo/sillverton-industries-ipo"
+   },
+   {
+    "title": "www.businesstoday.in",
+    "url": "https://www.businesstoday.in/markets/ipo-corner/story/sillverton-industries-ipo-opens-on-december-16-check-price-band-issue-size-more-572580-2026-12-11"
+   },
+   {
+    "title": "sillvertonindustries.com",
+    "url": "https://sillvertonindustries.com/investors-annual-reports"
+   },
+   {
+    "title": "ipomarkets.com",
+    "url": "https://ipomarkets.com/ipo/sillverton-industries-ipo-b6010nz"
+   },
+   {
+    "title": "www.bajajfinservmarkets.in",
+    "url": "https://www.bajajfinservmarkets.in/ipo/sillverton-industries-ltd-ipo-details"
+   },
+   {
+    "title": "univest.in",
+    "url": "https://univest.in/ipo/sillverton-industries-ipo"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Promoter holding post‑issue percentage not disclosed; strengths and risks extracted from the IPO research page.",
+  "checks": []
+ }
+}

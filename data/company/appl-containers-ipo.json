@@ -1,0 +1,126 @@
+{
+ "slug": "appl-containers-ipo",
+ "fetched_at": "2026-12-11T08:18:47.114Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "APPL Containers Limited is a Gujarat‑based manufacturer of ISO shipping containers and related industrial products. It also offers container leasing services and manufactures plastic extrusion plants and rope‑making machinery for logistics, defence and infrastructure customers.",
+  "business": [
+   "Shipping containers manufacturing",
+   "Container leasing services",
+   "Plastic extrusion plant manufacturing",
+   "Rope‑making machinery",
+   "Industrial product engineering"
+  ],
+  "founded": "2021",
+  "location": "Bhavnagar, Gujarat",
+  "promoters": "Hasmukhbhai Meghjibhai Viradiya, Vallabhbhai Meghjibhai Viradiya, Vaibhav Vallabhbhai Viradiya, Manishaben Viradiya, Saritaben Viradiya, Ektaben Vaibhavbhai Viradiya, Tejasbhai Vallabhbhai Viradiya, Tirthraj Hasmukhbhai Viradiya",
+  "promoter_holding_pre": 96.12,
+  "promoter_holding_post": 71.4,
+  "issue": {
+   "fresh_cr": 100.73,
+   "ofs_cr": 205.97
+  },
+  "objects": [
+   {
+    "purpose": "Funding of incremental working capital requirements",
+    "amount_cr": 55
+   },
+   {
+    "purpose": "Pre‑payment or repayment of outstanding borrowings",
+    "amount_cr": 16
+   }
+  ],
+  "projects": [
+   "Expansion of container production capacity (15,000+ units per year)",
+   "Launch of container leasing business in FY25",
+   "Manufacturing of plastic extrusion plants for third‑party clients",
+   "Introduction of rope‑making machinery product line",
+   "Potential new plant at Bhavnagar to meet growing order book"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 4.53,
+     "pat": 2.08,
+     "ebitda": null,
+     "net_worth": 4.58,
+     "total_debt": 5.29,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 40.39,
+     "pat": 17.39,
+     "ebitda": null,
+     "net_worth": 21.99,
+     "total_debt": 20.35,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 69.03,
+     "pat": 32.83,
+     "ebitda": null,
+     "net_worth": 54.84,
+     "total_debt": 19.78,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 1225.1,
+  "strengths": [
+   "Established manufacturing facility in Bhavnagar with ISO container expertise",
+   "Diversified product and service portfolio (containers, leasing, extrusion plants, rope‑making)",
+   "Strong promoter group holding (>70% post‑issue) providing stability",
+   "Consistent revenue and profit growth over the last three years",
+   "Presence in high‑demand sectors such as logistics, defence and infrastructure"
+  ],
+  "risks": [
+   "Revenue depends on a subsidiary and a few customers",
+   "Reliance on a small set of raw‑material suppliers",
+   "Manufacturing capacity may be under‑used",
+   "Business requires significant working capital",
+   "Company receives no proceeds from the offer‑for‑sale"
+  ],
+  "sources": [
+   {
+    "title": "APPL Containers' Rs 307‑crore IPO to open on Dec 17, sets price band at Rs 774‑819 per share",
+    "url": "https://www.moneycontrol.com/news/business/ipo/appl-containers-to-open-rs-307-crore-ipo-on-december-17-sets-price-band-at-rs-774-819-per-share-14101517.html"
+   },
+   {
+    "title": "APPL Containers Limited IPO – InsightPier",
+    "url": "https://insightpier.com/ipo/appl-containers-ipo"
+   },
+   {
+    "title": "Appl Containers IPO Details – IPOWatch",
+    "url": "https://ipowatch.in/appl-containers-ipo-details/"
+   },
+   {
+    "title": "APPL Containers – Company Profile",
+    "url": "https://www.applcontainers.com/company-profile"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/appl-containers-limited-drhp_97137.html"
+   },
+   {
+    "title": "www.applcontainers.com",
+    "url": "https://www.applcontainers.com/investors-downloads"
+   },
+   {
+    "title": "www.thehindubusinessline.com",
+    "url": "https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
