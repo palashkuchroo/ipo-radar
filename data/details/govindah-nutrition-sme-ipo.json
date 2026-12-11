@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-11T04:18:17.715Z",
+ "plan": "free",
+ "data": {
+  "slug": "govindah-nutrition-sme-ipo",
+  "name": "Govindah Nutrition",
+  "display_name": "Govindah Nutrition",
+  "type": "SME",
+  "sub_type": "BSE SME",
+  "sector": "Fast Moving Consumer Goods",
+  "industry": "Dairy Products",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5551-0d438175ad87.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "allotment_date": "2026-12-16",
+   "refund_date": "2026-12-17",
+   "credit_to_demat_date": "2026-12-17",
+   "listing_date": "2026-12-18"
+  },
+  "issue": {
+   "issue_size": "72.08",
+   "issue_price": "178",
+   "price_band": "169-178",
+   "price_min": 169,
+   "price_max": 178,
+   "face_value": "10",
+   "lot_size": 800,
+   "min_investment": 142400,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": "8137",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "10",
+   "percentage": "5.62",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 188,
+   "updated_at": "2026-12-11T04:06:12.000000Z",
+   "updated_at_label": "11 Dec 2026, 09:36 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.00",
+   "qib": "0.00",
+   "nii": "0.00",
+   "retail": "0.00",
+   "employee": "0",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-11T02:45:30.000000Z",
+   "updated_at_label": "11 Dec 2026, 08:15 AM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/govindah-nutrition-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
