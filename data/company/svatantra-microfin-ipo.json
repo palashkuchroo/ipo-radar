@@ -1,0 +1,111 @@
+{
+ "slug": "svatantra-microfin-ipo",
+ "fetched_at": "2026-12-11T10:18:42.514Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Svatantra Microfin Ltd is a non‑banking financial company that operates as a microfinance institution, providing small loans primarily to women in rural and semi‑urban India. It also offers housing finance through its subsidiary.",
+  "business": [
+   "Microfinance loans to low‑income women",
+   "Housing finance and loans against property",
+   "Branch network expansion across India",
+   "Digital lending platforms",
+   "Financial inclusion services"
+  ],
+  "founded": "2012",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Ananya Birla and Antimatter Media Private Limited",
+  "promoter_holding_pre": 60.23,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 1365,
+   "ofs_cr": 750
+  },
+  "objects": [
+   {
+    "purpose": "Boost Tier I capital base",
+    "amount_cr": 1500
+   }
+  ],
+  "projects": [
+   "Increase Tier I capital to support loan growth",
+   "Expand branch network to new districts",
+   "Strengthen housing finance subsidiary",
+   "Enhance digital lending capabilities",
+   "Grow microfinance AUM",
+   "Improve capital adequacy (CRAR) ratios"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 2429.23,
+     "pat": 345.14,
+     "ebitda": 1436.31,
+     "net_worth": 2369.81,
+     "total_debt": 12917.28,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 3441.02,
+     "pat": 445.38,
+     "ebitda": 1852.65,
+     "net_worth": 3569.72,
+     "total_debt": 11988.37,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 4120.91,
+     "pat": 649.4,
+     "ebitda": 2132.63,
+     "net_worth": 4738.01,
+     "total_debt": 18613.26,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Second‑largest NBFC‑MFI in India by microfinance AUM",
+   "AUM grew 38.68% in FY26 with strong loan disbursement growth",
+   "Improved asset quality (Stage 3 ratio fell to 1.37%)",
+   "Cost of borrowings fell to 8.14% in FY26",
+   "High capital cushion with Tier I CRAR above 22%"
+  ],
+  "risks": [
+   "Operating cash flow negative due to rapid loan growth",
+   "Total borrowings rose to Rs 18,613.26 cr, debt‑to‑equity 3.93×",
+   "High sensitivity to interest rate changes and funding costs",
+   "Unsecured microfinance borrowers may lead to higher write‑offs",
+   "Half of the issue is an offer‑for‑sale, proceeds do not go to the company"
+  ],
+  "sources": [
+   {
+    "title": "Ananya Birla's Svatantra Microfin sets Rs 104-110 price band for Rs 2,115 crore IPO",
+    "url": "https://www.moneycontrol.com/news/business/ipo/ananya-birla-s-svatantra-microfin-sets-rs-104-110-price-band-for-rs-2-115-crore-ipo-eyes-rs-10-200-crore-valuation-14101338.html"
+   },
+   {
+    "title": "Svatantra Microfin IPO – details, financials, strengths & risks",
+    "url": "https://www.ipoguru.in/ipo/svatantra-microfin-ipo"
+   },
+   {
+    "title": "www.svatantramicrofin.com",
+    "url": "https://www.svatantramicrofin.com/investor-relations/initial-public-offerings"
+   },
+   {
+    "title": "www.business-standard.com",
+    "url": "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

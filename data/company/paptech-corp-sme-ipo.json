@@ -1,0 +1,116 @@
+{
+ "slug": "paptech-corp-sme-ipo",
+ "fetched_at": "2026-12-11T10:20:33.564Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-20b",
+ "data": {
+  "about": "Paptech Corp Limited processes paper reels into precision‑cut sheets and supplies paper reels and sheets wholesale. It serves mainly small and medium packaging manufacturers that need custom sizes and quantities.",
+  "business": [
+   "Processing of paper reels into precision‑cut sheets",
+   "Wholesale trading of paper reels and sheets",
+   "Customised paper and paperboard solutions",
+   "Digital ordering and fulfilment platform",
+   "Supply chain intermediary services"
+  ],
+  "founded": "2024",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Hardik Savla, Pritesh Shah, Rushabh Savla, Kirtikumar Gala, Pritesh Shah HUF",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 71.65,
+  "issue": {
+   "fresh_cr": 39.96,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Repayment and/or pre‑payment of borrowings",
+    "amount_cr": 16
+   },
+   {
+    "purpose": "Funding working capital requirements",
+    "amount_cr": 15.5
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 72.28,
+     "pat": 0.82,
+     "ebitda": 1.61,
+     "net_worth": -0.06,
+     "total_debt": 8.59,
+     "total_assets": 21.32
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 147.07,
+     "pat": 3.48,
+     "ebitda": 5.56,
+     "net_worth": 8.42,
+     "total_debt": 31.32,
+     "total_assets": 61.95
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 208.53,
+     "pat": 7.11,
+     "ebitda": 12,
+     "net_worth": 15.54,
+     "total_debt": 40.74,
+     "total_assets": 100.07
+    }
+   ]
+  },
+  "market_cap_cr": 140.96,
+  "strengths": [
+   "Revenue grew from ₹72.28 cr in FY24 to ₹208.53 cr in FY26",
+   "PAT rose from ₹0.82 cr to ₹7.11 cr over the same period",
+   "EBITDA margin improved from 2.23% to 5.76%",
+   "Customer concentration spread – top 10 customers contributed 33.18% of FY26 revenue",
+   "Two processing units with a combined capacity of 4,000 MT/month located near packaging clusters"
+  ],
+  "risks": [
+   "Operating cash flow negative in FY25 and FY26",
+   "Total borrowings ₹40.74 cr against net worth ₹15.54 cr",
+   "Trade receivables 59.22% of total assets in FY26",
+   "Supplier concentration – top 5 suppliers account for 79.30% of purchases",
+   "Thin profit margin (3.41% in FY26) makes earnings sensitive to cost changes"
+  ],
+  "sources": [
+   {
+    "title": "Paptech Corp IPO Details – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/"
+   },
+   {
+    "title": "Paptech Corp IPO – IPO Guru",
+    "url": "https://www.ipoguru.in/ipo/paptech-corp-sme-ipo"
+   },
+   {
+    "title": "www.business-standard.com",
+    "url": "https://www.business-standard.com/markets/ipo/paptech-corp-ltd-ipo-97576"
+   },
+   {
+    "title": "in.mpms.mufg.com",
+    "url": "https://in.mpms.mufg.com"
+   },
+   {
+    "title": "www.ipoplatform.com",
+    "url": "https://www.ipoplatform.com/Funding-news/paptech-corp-limited"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

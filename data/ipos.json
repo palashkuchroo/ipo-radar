@@ -127,7 +127,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/svatantra-microfin-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "dasra-healthcare-sme-ipo",
@@ -253,7 +253,7 @@
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/paptech-corp-sme-ipo",
    "has_details": false,
-   "has_company": false
+   "has_company": true
   },
   {
    "slug": "meta-tech-ventures-sme-ipo",
