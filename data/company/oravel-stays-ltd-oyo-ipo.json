@@ -1,0 +1,111 @@
+{
+ "slug": "oravel-stays-ltd-oyo-ipo",
+ "fetched_at": "2026-12-11T06:18:41.022Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Oravel Stays Ltd (OYO) runs a technology‑driven hospitality platform that links property owners (Patrons) with travellers (Customers) for short‑stay accommodation. It serves both B2C and B2B customers across hotels, homes and listings worldwide.",
+  "business": [
+   "Full‑stack technology, brand and operator solutions for hospitality",
+   "Hotel franchising and management under multiple brands (OYO, Sunday, Townhouse, etc.)",
+   "Vacation‑home and short‑term rental platform (Belvilla, DanCenter, CheckMyGuest)",
+   "Subscription‑based listing service for property owners",
+   "Ancillary services such as wedding venues, co‑working spaces, tours and food & beverage"
+  ],
+  "founded": "2012",
+  "location": "Ahmedabad, Gujarat, India",
+  "promoters": "Ritesh Agarwal, RA Hospitality Holdings (Cayman), SVF India Holdings (Cayman)",
+  "promoter_holding_pre": 66.61,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 3350,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Investment in subsidiary Oravel Stays (India) Ltd",
+    "amount_cr": 2512.5
+   },
+   {
+    "purpose": "Repayment/pre‑payment of borrowings of Oravel Stays Singapore Pte. Ltd and general corporate purposes (including acquisitions, capex, marketing, working capital)",
+    "amount_cr": 837.5
+   }
+  ],
+  "projects": [
+   "Investment in Oravel Stays (India) subsidiary",
+   "Repayment of borrowings of Oravel Stays Singapore",
+   "Acquisitions and strategic initiatives",
+   "Strengthening marketing capabilities and brand building",
+   "Technology development and platform enhancements",
+   "Working capital and debt servicing"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 5388.789,
+     "pat": 0.024,
+     "ebitda": 760.454,
+     "net_worth": 6913.849,
+     "total_debt": 7800.726,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 6252.831,
+     "pat": 0.021,
+     "ebitda": 610.939,
+     "net_worth": 5441.918,
+     "total_debt": 7139.096,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 9357.984,
+     "pat": 0.068,
+     "ebitda": 2885.07,
+     "net_worth": 6547.13,
+     "total_debt": 7809.556,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Scaled platform with full‑stack integrated technology",
+   "Asset‑light, low‑cost business model built in India for the world",
+   "Large global footprint across more than 35 countries",
+   "Multi‑brand portfolio with strong direct demand generation",
+   "Flywheel effect driven by network effects and experienced leadership"
+  ],
+  "risks": [
+   "Geographic concentration – majority of revenue comes from markets outside India",
+   "Revenue concentration – heavy reliance on accommodation sales and booking commissions",
+   "Integration risk of recent acquisitions (e.g., G6 Hospitality, CheckMyGuest)",
+   "Reputational risk from negative media or regulatory scrutiny",
+   "Potential pledge of promoter shareholding (RA Co) affecting ownership stability"
+  ],
+  "sources": [
+   {
+    "title": "Oravel Stays Limited – Abridged Prospectus (SEBI)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Oravel%20Stays%20Limited%20-%20Abridged%20Prospectus_p.pdf"
+   },
+   {
+    "title": "Oravel Stays Limited – Company Profile (Moneycontrol)",
+    "url": "https://www.moneycontrol.com/markets/corp-lens/oravel-stays-ltd-oyo-ccps-company-U63090GJ2012PLC107088/"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Post‑issue promoter holding and market‑capitalisation figures are not disclosed in the abridged prospectus; therefore they are left null.",
+  "checks": []
+ }
+}
