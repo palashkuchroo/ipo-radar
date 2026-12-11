@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-11T06:18:15.819Z",
+ "plan": "free",
+ "data": {
+  "slug": "oravel-stays-ltd-oyo-ipo",
+  "name": "Oravel Stays Ltd (OYO)",
+  "display_name": "Oravel Stays Ltd (OYO)",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Consumer Services",
+  "industry": "Hotels & Resorts",
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/oravel-stays-ltd-oravel-stays-oyo-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "allotment_date": "2026-12-16",
+   "refund_date": "2026-12-17",
+   "credit_to_demat_date": "2026-12-17",
+   "listing_date": "2026-12-18"
+  },
+  "issue": {
+   "issue_size": "3350",
+   "issue_price": "13",
+   "price_band": "12-13",
+   "price_min": 12,
+   "price_max": 13,
+   "face_value": "1",
+   "lot_size": 1153,
+   "min_investment": 14989,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE, NSE",
+   "employee_discount": "Rs 1.00 per share",
+   "bse_scrip_code": "8136",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0.4",
+   "percentage": "3.08",
+   "kostak": null,
+   "subject_to_sauda": "400,,5600",
+   "estimated_listing_price": 13.4,
+   "updated_at": "2026-12-11T05:54:07.000000Z",
+   "updated_at_label": "11 Dec 2026, 11:24 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.14",
+   "qib": "0.17",
+   "nii": "0.02",
+   "retail": "0.22",
+   "employee": "1.46",
+   "shareholder": "0",
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-11T06:15:15.000000Z",
+   "updated_at_label": "11 Dec 2026, 11:45 AM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/oravel-stays-ltd-oyo-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
