@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-11T08:18:16.914Z",
+ "plan": "free",
+ "data": {
+  "slug": "appl-containers-ipo",
+  "name": "APPL Containers",
+  "display_name": "APPL Containers",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Capital Goods",
+  "industry": "Industrial Products",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5149-8fb88d0da1d1.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "allotment_date": "2026-12-22",
+   "refund_date": "2026-12-23",
+   "credit_to_demat_date": "2026-12-23",
+   "listing_date": "2026-12-24"
+  },
+  "issue": {
+   "issue_size": "306.72",
+   "issue_price": "819",
+   "price_band": "774-819",
+   "price_min": 774,
+   "price_max": 819,
+   "face_value": "10",
+   "lot_size": null,
+   "min_investment": null,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 819,
+   "updated_at": "2026-12-11T08:18:10.000000Z",
+   "updated_at_label": "11 Dec 2026, 01:48 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/appl-containers-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
