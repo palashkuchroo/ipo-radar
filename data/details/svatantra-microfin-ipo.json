@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-11T13:18:17.922Z",
+ "plan": "free",
+ "data": {
+  "slug": "svatantra-microfin-ipo",
+  "name": "Svatantra Microfin",
+  "display_name": "Svatantra Microfin",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": "Financial Services",
+  "industry": "Microfinance Institutions",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/company_logos/5107-d8da04c7748b.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-16",
+   "close_date": "2026-12-18",
+   "allotment_date": "2026-12-21",
+   "refund_date": "2026-12-22",
+   "credit_to_demat_date": "2026-12-22",
+   "listing_date": "2026-12-23"
+  },
+  "issue": {
+   "issue_size": "2116.21",
+   "issue_price": "110",
+   "price_band": "104-110",
+   "price_min": 104,
+   "price_max": 110,
+   "face_value": "10",
+   "lot_size": 136,
+   "min_investment": 14960,
+   "sale_type": "Fresh capital and offer for sale",
+   "listing_on": "BSE, NSE",
+   "employee_discount": "Rs 10.00 per share",
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 110,
+   "updated_at": "2026-12-11T13:06:07.000000Z",
+   "updated_at_label": "11 Dec 2026, 06:36 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/svatantra-microfin-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
