@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T04:18:17.715Z",
+ "fetched_at": "2026-12-12T13:18:16.662Z",
  "plan": "free",
  "data": {
   "slug": "govindah-nutrition-sme-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "10",
-   "percentage": "5.62",
+   "price": "20",
+   "percentage": "11.24",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 188,
-   "updated_at": "2026-12-11T04:06:12.000000Z",
-   "updated_at_label": "11 Dec 2026, 09:36 AM IST"
+   "estimated_listing_price": 198,
+   "updated_at": "2026-12-12T13:06:11.000000Z",
+   "updated_at_label": "12 Dec 2026, 06:36 PM IST"
   },
   "subscription_summary": {
-   "total": "0.00",
-   "qib": "0.00",
-   "nii": "0.00",
-   "retail": "0.00",
+   "total": "0.30",
+   "qib": "2.88",
+   "nii": "1.02",
+   "retail": "0.02",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
-   "applications": null,
-   "updated_at": "2026-12-11T02:45:30.000000Z",
-   "updated_at_label": "11 Dec 2026, 08:15 AM IST"
+   "applications": "89",
+   "updated_at": "2026-12-12T12:30:37.000000Z",
+   "updated_at_label": "12 Dec 2026, 06:00 PM IST"
   },
   "listing": {
    "listing_price": null,
