@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-12T04:18:16.358Z",
+ "plan": "free",
+ "data": {
+  "slug": "paptech-corp-sme-ipo",
+  "name": "Paptech Corp",
+  "display_name": "Paptech Corp",
+  "type": "SME",
+  "sub_type": "BSE SME",
+  "sector": "Forest Materials",
+  "industry": "Paper & Paper Products",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/paptech-corp-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-15",
+   "close_date": "2026-12-17",
+   "allotment_date": "2026-12-18",
+   "refund_date": "2026-12-21",
+   "credit_to_demat_date": "2026-12-21",
+   "listing_date": "2026-12-22"
+  },
+  "issue": {
+   "issue_size": "39.96",
+   "issue_price": "100",
+   "price_band": "95-100",
+   "price_min": 95,
+   "price_max": 100,
+   "face_value": "10",
+   "lot_size": 1200,
+   "min_investment": 120000,
+   "sale_type": "Fresh capital only",
+   "listing_on": "BSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": "8143",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 100,
+   "updated_at": "2026-12-12T04:06:13.000000Z",
+   "updated_at_label": "12 Dec 2026, 09:36 AM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/paptech-corp-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
