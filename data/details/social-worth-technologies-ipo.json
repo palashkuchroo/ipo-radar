@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T04:18:15.634Z",
+ "fetched_at": "2026-12-12T08:18:15.055Z",
  "plan": "free",
  "data": {
   "slug": "social-worth-technologies-ipo",
@@ -26,7 +26,7 @@
    "listing_date": "2026-12-17"
   },
   "issue": {
-   "issue_size": "1418.81",
+   "issue_size": "1418.39",
    "issue_price": "179",
    "price_band": "170-179",
    "price_min": 170,
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "7",
-   "percentage": "3.91",
+   "price": "4.25",
+   "percentage": "2.37",
    "kostak": null,
-   "subject_to_sauda": "400,,5600",
-   "estimated_listing_price": 186,
-   "updated_at": "2026-12-10T04:06:08.000000Z",
-   "updated_at_label": "10 Dec 2026, 09:36 AM IST"
+   "subject_to_sauda": null,
+   "estimated_listing_price": 183.25,
+   "updated_at": "2026-12-12T08:18:07.000000Z",
+   "updated_at_label": "12 Dec 2026, 01:48 PM IST"
   },
   "subscription_summary": {
-   "total": "0.00",
-   "qib": "0.00",
-   "nii": "0.00",
-   "retail": "0.00",
-   "employee": "0.00",
+   "total": "0.38",
+   "qib": "1.20",
+   "nii": "0.05",
+   "retail": "0.06",
+   "employee": "1.07",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-10T02:45:38.000000Z",
-   "updated_at_label": "10 Dec 2026, 08:15 AM IST"
+   "updated_at": "2026-12-12T02:45:29.000000Z",
+   "updated_at_label": "12 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
