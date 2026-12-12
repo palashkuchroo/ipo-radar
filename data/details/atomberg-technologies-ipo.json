@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T13:18:27.245Z",
+ "fetched_at": "2026-12-12T06:18:17.361Z",
  "plan": "free",
  "data": {
   "slug": "atomberg-technologies-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Consumer Durables",
   "industry": "Household Appliances",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -37,29 +37,29 @@
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8138",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "25",
-   "percentage": "19.69",
+   "price": "50",
+   "percentage": "39.37",
    "kostak": null,
-   "subject_to_sauda": "2300,,32200",
-   "estimated_listing_price": 152,
-   "updated_at": "2026-12-09T13:06:06.000000Z",
-   "updated_at_label": "09 Dec 2026, 06:36 PM IST"
+   "subject_to_sauda": null,
+   "estimated_listing_price": 177,
+   "updated_at": "2026-12-12T05:54:05.000000Z",
+   "updated_at_label": "12 Dec 2026, 11:24 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "2.00",
+   "qib": "0.66",
+   "nii": "2.74",
+   "retail": "4.92",
+   "employee": "1.05",
+   "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-12T02:45:31.000000Z",
+   "updated_at_label": "12 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
