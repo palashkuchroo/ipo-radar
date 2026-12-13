@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T06:18:17.361Z",
+ "fetched_at": "2026-12-13T08:18:17.030Z",
  "plan": "free",
  "data": {
   "slug": "atomberg-technologies-ipo",
@@ -41,13 +41,13 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "50",
-   "percentage": "39.37",
+   "price": "62.5",
+   "percentage": "49.21",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 177,
-   "updated_at": "2026-12-12T05:54:05.000000Z",
-   "updated_at_label": "12 Dec 2026, 11:24 AM IST"
+   "estimated_listing_price": 189.5,
+   "updated_at": "2026-12-13T08:18:06.000000Z",
+   "updated_at_label": "13 Dec 2026, 01:48 PM IST"
   },
   "subscription_summary": {
    "total": "2.00",
@@ -58,8 +58,8 @@
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-12T02:45:31.000000Z",
-   "updated_at_label": "12 Dec 2026, 08:15 AM IST"
+   "updated_at": "2026-12-13T02:45:42.000000Z",
+   "updated_at_label": "13 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
