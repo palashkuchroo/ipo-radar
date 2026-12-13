@@ -1,0 +1,115 @@
+{
+ "slug": "carlsberg-india-ipo",
+ "fetched_at": "2026-12-13T04:18:28.354Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Carlsberg India Limited manufactures, markets and distributes beer and other alcoholic beverages in India, offering internationally recognised brands such as Carlsberg, Tuborg and 1664 Blanc to Indian consumers.",
+  "business": [
+   "Beer production (Carlsberg, Tuborg, 1664 Blanc)",
+   "Distribution through owned breweries and contract manufacturers",
+   "Brand development and marketing across premium, super‑premium and mainstream segments",
+   "Supply‑chain and logistics for licensed outlets",
+   "Royalty‑based licensing of Carlsberg Group brands"
+  ],
+  "founded": "2006",
+  "location": "New Delhi, Delhi",
+  "promoters": "Carlsberg A/S; South Asian Breweries Pte. Ltd.",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 85,
+  "issue": {
+   "fresh_cr": null,
+   "ofs_cr": 8.64
+  },
+  "objects": [
+   {
+    "purpose": "Offer for Sale of promoter‑held shares",
+    "amount_cr": 8.64
+   }
+  ],
+  "projects": [
+   "Expansion of brewing capacity (installed capacity 1,365.25 kHL, target increase)",
+   "Operating seven owned breweries and nine co‑manufacturers across India",
+   "Cluster‑based market targeting to grow share in key states",
+   "Enhancing distribution network to ~80,000 licensed outlets",
+   "Introducing new premium and super‑premium beer variants",
+   "Investing in supply‑chain efficiency and brand‑building initiatives"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 802.254,
+     "pat": 32.103,
+     "ebitda": 50.189,
+     "net_worth": 182.345,
+     "total_debt": 2.451,
+     "total_assets": 264.249
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 901.896,
+     "pat": 43.794,
+     "ebitda": 68.255,
+     "net_worth": 226.139,
+     "total_debt": 2.451,
+     "total_assets": 332.095
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 881.496,
+     "pat": 53.451,
+     "ebitda": 81.325,
+     "net_worth": 214.931,
+     "total_debt": 3.337,
+     "total_assets": 335.055
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Portfolio of leading international beer brands across price tiers",
+   "Strategic cluster‑based market targeting across India",
+   "Robust go‑to‑market approach with innovative brand‑building initiatives",
+   "Strategically located breweries supported by an efficient supply chain",
+   "Experienced management team backed by the Carlsberg Group"
+  ],
+  "risks": [
+   "Dependence on the Carlsberg Group for expansion and support",
+   "Extensive licensing and complex regulatory environment across states",
+   "Inability to adjust product prices due to state regulations",
+   "Revenue concentration on a few key brands (e.g., Tuborg Strong)",
+   "Restrictions on advertising alcoholic beverages in India"
+  ],
+  "sources": [
+   {
+    "title": "Carlsberg India Limited – Draft Abridged Prospectus (SEBI)",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/oct-2026/Carlsberg%20India%20Limited_DA_p.pdf"
+   },
+   {
+    "title": "Carlsberg India IPO Details – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/"
+   },
+   {
+    "title": "carlsbergi",
+    "url": "https://carlsbergi"
+   },
+   {
+    "title": "carlsbergindia.com",
+    "url": "https://carlsbergindia.com/"
+   },
+   {
+    "title": "investmentbank.kotak.com",
+    "url": "https://investmentbank.kotak.com/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
