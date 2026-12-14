@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T06:18:21.778Z",
+ "fetched_at": "2026-12-14T06:18:16.107Z",
  "plan": "free",
  "data": {
   "slug": "oravel-stays-ltd-oyo-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0.5",
-   "percentage": "3.85",
+   "price": "0.55",
+   "percentage": "4.23",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 13.5,
-   "updated_at": "2026-12-13T05:54:06.000000Z",
-   "updated_at_label": "13 Dec 2026, 11:24 AM IST"
+   "estimated_listing_price": 13.55,
+   "updated_at": "2026-12-14T05:54:06.000000Z",
+   "updated_at_label": "14 Dec 2026, 11:24 AM IST"
   },
   "subscription_summary": {
-   "total": "0.40",
-   "qib": "0.51",
-   "nii": "0.14",
-   "retail": "0.47",
-   "employee": "3.06",
+   "total": "0.55",
+   "qib": "0.59",
+   "nii": "0.23",
+   "retail": "0.91",
+   "employee": "5.64",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-13T02:45:49.000000Z",
-   "updated_at_label": "13 Dec 2026, 08:15 AM IST"
+   "updated_at": "2026-12-14T06:15:12.000000Z",
+   "updated_at_label": "14 Dec 2026, 11:45 AM IST"
   },
   "listing": {
    "listing_price": null,
