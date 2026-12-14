@@ -1,0 +1,115 @@
+{
+ "slug": "anjali-labtech-ipo",
+ "fetched_at": "2026-12-14T10:18:27.925Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Anjali Labtech Ltd. is a vertically integrated Indian player in the lab‑grown diamond (LGD) industry, designing and manufacturing MPCVD machines and producing rough, polished and studded LGDs for global customers.",
+  "business": [
+   "MPCVD machines for LGD growth",
+   "Captive production of rough LGDs",
+   "Processing and sale of polished LGDs",
+   "Manufacturing of LGD‑studded jewellery",
+   "Colour‑enhancement services for LGDs"
+  ],
+  "founded": "2022",
+  "location": "Surat, Gujarat",
+  "promoters": "Rajnikant M Radadiya, Sandipbhai Madhubhai Radadiya",
+  "promoter_holding_pre": 43.45,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 925,
+   "ofs_cr": 300
+  },
+  "objects": [
+   {
+    "purpose": "Funding capital expenditure for manufacturing installations of MPCVD machines for in‑house LGD growth",
+    "amount_cr": 524.56
+   },
+   {
+    "purpose": "Construction and development of Anjali Corporate House at Moje Kosmada, Surat",
+    "amount_cr": 74.27
+   },
+   {
+    "purpose": "Pre‑payment or repayment of a portion of borrowings",
+    "amount_cr": 75
+   }
+  ],
+  "projects": [
+   "Expansion of manufacturing infrastructure for MPCVD machines",
+   "Construction of new corporate house in Surat",
+   "Captive rough LGD production capacity increase",
+   "Launch of colour‑enhancement services",
+   "Export market expansion to new countries",
+   "Introduction of new product categories (LGD studded jewellery)"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 223.187,
+     "pat": 90.061,
+     "ebitda": 109.871,
+     "net_worth": 318.563,
+     "total_debt": 189.45,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 472.5,
+     "pat": 146.788,
+     "ebitda": 184.636,
+     "net_worth": 3185.63,
+     "total_debt": 1119.41,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 615.513,
+     "pat": 200.923,
+     "ebitda": 264.215,
+     "net_worth": 5189.63,
+     "total_debt": 1378.29,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "First and leading vertically integrated Indian LGD player",
+   "World’s leading and India’s largest manufacturer of MPCVD machines",
+   "Large diversified global customer base",
+   "Robust R&D capabilities across the LGD value chain",
+   "Integrated manufacturing infrastructure covering the entire value chain"
+  ],
+  "risks": [
+   "Limited operating history (incorporated in FY2022)",
+   "Dependence on demand for MPCVD machines",
+   "Revenue concentration among top 10 customers",
+   "Exposure to US tariffs on diamond products",
+   "Reliance on export markets for a significant share of revenue"
+  ],
+  "sources": [
+   {
+    "title": "Draft Abridged Prospectus – Anjali Labtech Limited",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/Anjali%20Labtech%20Limited%20-%20DAP_p.pdf"
+   },
+   {
+    "title": "IPO Alert: Anjali Labtech IPO Opens Dec 18, 2026 to Raise ₹1,225.00 Crore",
+    "url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/anjali-labtech-ipo/31517/"
+   },
+   {
+    "title": "www.anjalilabtech.com",
+    "url": "http://www.anjalilabtech.com/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
