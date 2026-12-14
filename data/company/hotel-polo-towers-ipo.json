@@ -1,0 +1,131 @@
+{
+ "slug": "hotel-polo-towers-ipo",
+ "fetched_at": "2026-12-14T13:20:44.944Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Hotel Polo Towers Limited develops, owns, operates and manages a chain of upscale and mid‑scale hotels and resorts across Northeast, East and North India, serving leisure and business travellers. It also runs on‑premise cafés, restaurants and provides banqueting and MICE services.",
+  "business": [
+   "Upscale and mid‑scale hotel operations",
+   "Resort management",
+   "Food & beverage outlets (cafés, restaurants)",
+   "Banqueting and MICE services",
+   "Boutique hotel development under “Chapter by Polo”"
+  ],
+  "founded": "1986",
+  "location": "Shillong, Meghalaya",
+  "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla, Kishan Tibrewalla HUF",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 76.79,
+  "issue": {
+   "fresh_cr": 250,
+   "ofs_cr": 168
+  },
+  "objects": [
+   {
+    "purpose": "Part‑financing establishment, expansion and upgradation of Lakeside Resort (Melaghar, Tripura) and Dimapur Project (Nagaland)",
+    "amount_cr": 62.88
+   },
+   {
+    "purpose": "Financing capital expenditure for upgradation of rooms and public areas at Hotel Polo Towers, Shillong and Polo Hotel, Aizawl",
+    "amount_cr": 28.41
+   },
+   {
+    "purpose": "Investment in subsidiaries for capital expenditure (Woodstock Resort, Manor Floatel, HPT Orchid Resort)",
+    "amount_cr": 21.7
+   },
+   {
+    "purpose": "Pre‑payment / repayment of borrowings (including repayment for HPT Orchid Resort)",
+    "amount_cr": 41.4
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 95.61
+   }
+  ],
+  "projects": [
+   "Lakeside Resort (Melaghar, Tripura)",
+   "Dimapur Project (Nagaland)",
+   "Upgradation of Hotel Polo Towers, Shillong",
+   "Upgradation of Polo Hotel, Aizawl",
+   "Woodstock Resort",
+   "Manor Floatel"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 89.93,
+     "pat": 12,
+     "ebitda": null,
+     "net_worth": 101.77,
+     "total_debt": 56.77,
+     "total_assets": 250.47
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 117.97,
+     "pat": 22.09,
+     "ebitda": null,
+     "net_worth": 112.14,
+     "total_debt": 48.33,
+     "total_assets": 269.38
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 131.26,
+     "pat": 21.67,
+     "ebitda": null,
+     "net_worth": 130.51,
+     "total_debt": 71.15,
+     "total_assets": 307.23
+    }
+   ]
+  },
+  "market_cap_cr": 1801,
+  "strengths": [
+   "Largest hotel group in the Seven Sister States with 8 hotels and 459 keys",
+   "Integrated hospitality model covering rooms, F&B, banqueting and MICE",
+   "Strong brand presence under “Polo” and “Max”",
+   "Developing boutique properties under “Chapter by Polo”",
+   "Diversified revenue mix with significant F&B contribution"
+  ],
+  "risks": [
+   "Promoters subject to investigations by SFIO, ED and CBI (Rose Valley case)",
+   "Past SEBI penalty for regulatory violations",
+   "Risk of brand obsolescence and negative publicity",
+   "Revenue concentration – ~73% from Northeast India",
+   "Heavy reliance on leased properties and potential lease renewal risks"
+  ],
+  "sources": [
+   {
+    "title": "Hotel Polo Towers Limited IPO – IPO360",
+    "url": "https://www.ipo360.in/company/hotel-polo-towers-limited-ipo"
+   },
+   {
+    "title": "Hotel Polo Towers IPO Date, Price Band & GMP – Finduniya",
+    "url": "https://www.finduniya.com/ipo/hotel-polo-towers-ipo"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/ipo/hotel-polo-towers-announces-price-band-at-rs-255-268-per-share-for-its-rs-418-crore-ipo-14103108.html"
+   },
+   {
+    "title": "www.polohotelsandresorts.com",
+    "url": "https://www.polohotelsandresorts.com"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/hotel-polo-towers-limited-drhp_97223.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

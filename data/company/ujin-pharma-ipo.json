@@ -1,0 +1,132 @@
+{
+ "slug": "ujin-pharma-ipo",
+ "fetched_at": "2026-12-14T13:18:36.434Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Ujin Pharma Limited distributes and supplies solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials and nutraceuticals. It serves customers in pharmaceutical, agro‑chemical, petro‑chemical, automotive, paints & coatings, printing inks and packaging sectors.",
+  "business": [
+   "Solvents",
+   "Specialty chemicals",
+   "Acids & monomers",
+   "Pharmaceutical raw materials",
+   "Nutraceuticals"
+  ],
+  "founded": "1986",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Jinesh Rasiklal Sheth, Umang Ketan Mehta, Neha Umang Mehta",
+  "promoter_holding_pre": 98.5,
+  "promoter_holding_post": 70.13,
+  "issue": {
+   "fresh_cr": 181.6,
+   "ofs_cr": 111.42
+  },
+  "objects": [
+   {
+    "purpose": "Investment in Altra Agro‑Chem Private Ltd (associate) to make it a subsidiary",
+    "amount_cr": 61.72
+   },
+   {
+    "purpose": "Investment in Altra Pharma‑Chem Private Ltd (associate) to make it a subsidiary",
+    "amount_cr": 21.64
+   },
+   {
+    "purpose": "Repayment / pre‑payment of borrowings from financial institutions",
+    "amount_cr": 32
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 66.23
+   }
+  ],
+  "projects": [
+   "Subscription to equity shares of Altra Agro‑Chem Private Ltd to acquire subsidiary status",
+   "Subscription to equity shares of Altra Pharma‑Chem Private Ltd to acquire subsidiary status",
+   "Setting up solvent recycling, solvent recovery and printing chemicals production at MIDC Kurkumbh, Pune (via SSOPL)",
+   "Expansion of warehousing and logistics network in Bhiwandi (Maharashtra) and Kandla (Gujarat)",
+   "Strengthening sourcing relationships with over 1,300 suppliers"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 1490.9,
+     "pat": 16.01,
+     "ebitda": 29.62,
+     "net_worth": 108.58,
+     "total_debt": 147.22,
+     "total_assets": 483.5
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1628.83,
+     "pat": 14.29,
+     "ebitda": 35.45,
+     "net_worth": 132.29,
+     "total_debt": 207.68,
+     "total_assets": 616.29
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 2194.33,
+     "pat": 45.16,
+     "ebitda": 72.92,
+     "net_worth": 177.46,
+     "total_debt": 288.78,
+     "total_assets": 853.41
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-06-30",
+     "revenue": 1181.78,
+     "pat": 27.11,
+     "ebitda": 39.18,
+     "net_worth": 204.55,
+     "total_debt": 299.36,
+     "total_assets": 1025.96
+    }
+   ]
+  },
+  "market_cap_cr": 1023.1,
+  "strengths": [
+   "Efficient sourcing network and supply‑chain capabilities",
+   "Diversified product portfolio across chemicals and value‑added processing",
+   "Established relationships with a large customer and supplier base",
+   "Strategically located warehousing and logistics infrastructure",
+   "Experienced leadership and professional management team"
+  ],
+  "risks": [
+   "Heavy reliance on distribution business (≈96% of revenue) makes it vulnerable to demand or pricing downturns",
+   "Potential supply‑chain disruptions or loss of key supplier/customer relationships",
+   "New solvent‑recycling and printing‑chemical businesses are at an early stage and may not offset distribution dependence soon",
+   "Import dependence on chemicals from multiple countries exposes it to geopolitical, freight‑cost and currency risks",
+   "Significant contingent liabilities, including disputed tax matters, could affect financial condition"
+  ],
+  "sources": [
+   {
+    "title": "Ujin Pharma IPO to Open on December 17, 2026: Check Price Band, Issue Size and Key Details",
+    "url": "https://groww.in/blog/ujin-pharma-ipo-to-open-on-december-17-2026-check-price-band-issue-size-and-key-details"
+   },
+   {
+    "title": "Ujin Pharma IPO Details – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/"
+   },
+   {
+    "title": "Ujin Pharma IPO Date, Price Band, GMP & Review – IPO360",
+    "url": "https://www.ipo360.in/company/ujin-pharma-limited-ipo"
+   },
+   {
+    "title": "www.ujinpharma.com",
+    "url": "https://www.ujinpharma.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
