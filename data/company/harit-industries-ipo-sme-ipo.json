@@ -1,0 +1,114 @@
+{
+ "slug": "harit-industries-ipo-sme-ipo",
+ "fetched_at": "2026-12-14T08:19:52.267Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Harit Industries Ltd is a fully integrated textile manufacturing company operating in the home‑textile sector. It designs, weaves, processes and finishes ready‑made curtains, curtain fabrics and upholstery fabrics, selling both its own brands and on private/white‑label basis.",
+  "business": [
+   "Ready‑made curtains",
+   "Curtain fabrics",
+   "Upholstery fabrics",
+   "Fabric processing services (dyeing, embroidery, printing)",
+   "Integrated design‑to‑finish manufacturing"
+  ],
+  "founded": "2019",
+  "location": "Bhiwandi, Thane, Maharashtra",
+  "promoters": "Pankaj Chandrakant Mishra, Devyani Pankaj Mishra and Chandrakant Ramswaroop Mishra",
+  "promoter_holding_pre": 94.57,
+  "promoter_holding_post": 67.88,
+  "issue": {
+   "fresh_cr": 70,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Repayment / pre‑payment of certain outstanding loans",
+    "amount_cr": 48.78
+   }
+  ],
+  "projects": [],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 119.09,
+     "pat": 7.35,
+     "ebitda": 15.48,
+     "net_worth": 27,
+     "total_debt": 65.66,
+     "total_assets": 98.11
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 130.08,
+     "pat": 12.17,
+     "ebitda": 22.05,
+     "net_worth": 39.18,
+     "total_debt": 57.48,
+     "total_assets": 102.63
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 140.8,
+     "pat": 14.1,
+     "ebitda": 24.57,
+     "net_worth": 63.68,
+     "total_debt": 79.71,
+     "total_assets": 157.58
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-08-31",
+     "revenue": 65.79,
+     "pat": 6.71,
+     "ebitda": 70.38,
+     "net_worth": 70.38,
+     "total_debt": 82.78,
+     "total_assets": 164.09
+    }
+   ]
+  },
+  "market_cap_cr": 248,
+  "strengths": [
+   "Wide customer base",
+   "Integrated unit covering design to finishing",
+   "Experienced and committed management team",
+   "In‑house cloud application for retail & wholesale clients",
+   "Extensive product portfolio across price points"
+  ],
+  "risks": [
+   "Revenue concentration in Maharashtra",
+   "Manufacturing and warehousing facilities concentrated in Maharashtra",
+   "Dependence on a limited number of key suppliers",
+   "Dependence on a limited number of key customers",
+   "Geopolitical or seasonal disruptions in Maharashtra could affect operations"
+  ],
+  "sources": [
+   {
+    "title": "Harit Industries Ltd IPO – Anand Rathi",
+    "url": "https://anandrathi.com/ipo/harit-industries-ltd-ipo-details"
+   },
+   {
+    "title": "Harit Industries IPO Details – IPO Watch",
+    "url": "https://ipowatch.in/harit-industries-ipo-details/"
+   },
+   {
+    "title": "Harit Industries IPO Alert – Chittorgarh",
+    "url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/harit-industries-ipo/31890/"
+   },
+   {
+    "title": "www.haritindustries.com",
+    "url": "http://www.haritindustries.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

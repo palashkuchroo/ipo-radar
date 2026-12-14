@@ -1,0 +1,119 @@
+{
+ "slug": "apar-advertisers-ipo-sme-ipo",
+ "fetched_at": "2026-12-14T08:18:41.834Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Apar Advertisers Limited is a Mumbai‑based out‑of‑home (OOH) advertising company that provides outdoor hoardings, transit media and digital advertising solutions to corporate and government clients.",
+  "business": [
+   "Outdoor hoardings",
+   "Railway and metro advertising",
+   "Bus wraps and bus‑shelter branding",
+   "Mall and kiosk branding",
+   "Digital LED advertising screens"
+  ],
+  "founded": "2020",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Vinod Basant Pandey, Amit Chandrakant Sheth, Tejen Bharat Botadra",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 73.72,
+  "issue": {
+   "fresh_cr": 18.74,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Capital expenditure to convert existing static billboards into digital LED screens",
+    "amount_cr": 10.2
+   },
+   {
+    "purpose": "Funding inorganic growth (acquisitions) and general corporate purposes",
+    "amount_cr": 3.71
+   }
+  ],
+  "projects": [
+   "Installation of digital LED displays at 10 locations in Mumbai and Thane",
+   "Conversion of existing static hoardings to digital billboards",
+   "Expansion of digital advertising network across key Indian metros",
+   "Pursuing inorganic growth through acquisitions",
+   "Strengthening railway advertising contracts",
+   "Enhancing programmatic DOOH capabilities"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated standalone",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 42.54,
+     "pat": 2.77,
+     "ebitda": 4.31,
+     "net_worth": 5.65,
+     "total_debt": 2.22,
+     "total_assets": 20.8
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 52.39,
+     "pat": 3.67,
+     "ebitda": 5.59,
+     "net_worth": 9.32,
+     "total_debt": 1.4,
+     "total_assets": 23.77
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 61.25,
+     "pat": 7.04,
+     "ebitda": 9.98,
+     "net_worth": 16.42,
+     "total_debt": 0.31,
+     "total_assets": 32.33
+    }
+   ]
+  },
+  "market_cap_cr": 71.33,
+  "strengths": [
+   "Revenue grew from ₹42.54 cr in FY24 to ₹61.25 cr in FY26",
+   "EBITDA margin improved to 16.30% in FY26",
+   "PAT increased to ₹7.04 cr in FY26",
+   "Total borrowings fell to ₹0.31 cr, debt‑to‑equity 0.02",
+   "ROE/ROCE above 55% in FY26"
+  ],
+  "risks": [
+   "Top customer contributed 31.91% of FY26 revenue; top 10 customers 64.50%",
+   "Revenue is campaign‑based with no long‑term contracts",
+   "Company leases media sites and owns no advertising infrastructure",
+   "Promoter Tejen Bharat Botadra runs a similar business through a proprietorship",
+   "Multiple tax and civil litigations pending against promoters and the company"
+  ],
+  "sources": [
+   {
+    "title": "Stock Market: Apar Advertisers IPO Opens December 18: Key Details Investors Should Know",
+    "url": "https://www.ndtv.com/business-news/stock-market-apar-advertisers-ipo-opens-december-18-key-details-investors-should-know-12460721"
+   },
+   {
+    "title": "Apar Advertisers IPO – DRHP Details (IPO Guru)",
+    "url": "https://www.ipoguru.in/ipo/apar-advertisers-sme-ipo"
+   },
+   {
+    "title": "www.bseindia.com",
+    "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260721-4/20260721-4.pdf"
+   },
+   {
+    "title": "www.bsesme.com",
+    "url": "https://www.bsesme.com/PublicIssues/SMEIPODRHP.aspx"
+   },
+   {
+    "title": "ipowatch.in",
+    "url": "https://ipowatch.in/apar-advertisers-ipo-details/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
