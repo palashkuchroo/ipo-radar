@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-14T08:18:20.188Z",
+ "plan": "free",
+ "data": {
+  "slug": "apar-advertisers-ipo-sme-ipo",
+  "name": "Apar Advertisers IPO",
+  "display_name": "Apar Advertisers IPO",
+  "type": "SME",
+  "sub_type": "BSE SME",
+  "sector": null,
+  "industry": null,
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/apar-advertisers-ipo-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "allotment_date": "2026-12-23",
+   "refund_date": "2026-12-24",
+   "credit_to_demat_date": "2026-12-24",
+   "listing_date": "2026-12-28"
+  },
+  "issue": {
+   "issue_size": "18.74",
+   "issue_price": "75",
+   "price_band": "71-75",
+   "price_min": 71,
+   "price_max": 75,
+   "face_value": null,
+   "lot_size": null,
+   "min_investment": null,
+   "sale_type": null,
+   "listing_on": "BSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 75,
+   "updated_at": "2026-12-14T08:18:11.000000Z",
+   "updated_at_label": "14 Dec 2026, 01:48 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/apar-advertisers-ipo-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
