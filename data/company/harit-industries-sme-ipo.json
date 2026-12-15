@@ -1,0 +1,107 @@
+{
+ "slug": "harit-industries-sme-ipo",
+ "fetched_at": "2026-12-15T08:19:48.602Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Harit Industries Limited is an integrated home‑textile manufacturer that designs, weaves, dyes, prints, embroideres and finishes curtain and upholstery fabrics. It sells finished fabrics, readymade curtains and also provides fabric‑processing job‑work to other textile firms.",
+  "business": [
+   "Curtain fabrics",
+   "Upholstery fabrics",
+   "Readymade curtains",
+   "Cushion covers",
+   "Fabric‑processing job‑work (dyeing, printing, embroidery)"
+  ],
+  "founded": "2019",
+  "location": "Kalher, Bhiwandi, Thane, Maharashtra",
+  "promoters": "Pankaj Chandrakant Mishra, Devyani Pankaj Mishra, Chandrakant Ramswaroop Mishra",
+  "promoter_holding_pre": 94.39,
+  "promoter_holding_post": 67.88,
+  "issue": {
+   "fresh_cr": 70,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Repayment or pre‑payment of borrowings",
+    "amount_cr": 48.78
+   },
+   {
+    "purpose": "General corporate purposes (including issue expenses)",
+    "amount_cr": 10
+   }
+  ],
+  "projects": [
+   "New dyeing unit (Unit VIII) with 27 lakh mtrs/month capacity (Consent to Operate Sep 2026)",
+   "Warehouse and printing unit (42,600 sq ft) commenced operations Oct 2026",
+   "Expansion of sales network beyond Maharashtra",
+   "Extension of fabric range into upholstery and ethnic‑wear applications",
+   "Launch of two in‑house brands – The Home and NM Homes",
+   "Capacity utilisation improvements across existing weaving, dyeing and embroidery units"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 118.26,
+     "pat": 7.35,
+     "ebitda": 15.48,
+     "net_worth": 27,
+     "total_debt": 65.66,
+     "total_assets": 98.11
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 128.84,
+     "pat": 12.17,
+     "ebitda": 22.05,
+     "net_worth": 39.18,
+     "total_debt": 57.48,
+     "total_assets": 102.63
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 140.11,
+     "pat": 14.1,
+     "ebitda": 24.57,
+     "net_worth": 63.68,
+     "total_debt": 79.71,
+     "total_assets": 157.58
+    }
+   ]
+  },
+  "market_cap_cr": 247.98,
+  "strengths": [
+   "Integrated manufacturing operations covering design to finishing",
+   "Diversified product portfolio across curtains, upholstery, ready‑made items and job‑work",
+   "Improving profitability – EBITDA margin up to 17.54% and PAT margin above 10%",
+   "Debt reduction plan using ₹48.78 cr of IPO proceeds",
+   "High promoter holding (≈94% pre‑issue) ensuring control"
+  ],
+  "risks": [
+   "SME listing and liquidity risk – lower trading volumes and higher price volatility",
+   "Negative operating cash flow in the recent five‑month period",
+   "Heavy dependence on job‑work activities for ~50% of revenue",
+   "Order‑based revenue visibility with limited long‑term contracts",
+   "Related‑party transactions amounting to ₹1.33 cr (FY 2026) and additional loans"
+  ],
+  "sources": [
+   {
+    "title": "Harit Industries IPO: Price, Date & Review",
+    "url": "https://www.indiaipo.in/ipo-blogs/harit-industries-ipo"
+   },
+   {
+    "title": "Harit Industries IPO Analysis 2026: Price, Date, Valuation & Risks",
+    "url": "https://ticker.finology.in/discover/market-update/harit-industries-ipo-analysis"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "apar-advertisers-sme-ipo",
+ "fetched_at": "2026-12-15T08:18:38.556Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Apar Advertisers Limited provides out‑of‑home (OOH) advertising services, including static hoardings, LED digital screens, transit media and digital platforms. It serves corporate advertisers across urban and rural India.",
+  "business": [
+   "Static hoardings",
+   "LED digital billboards",
+   "Transit media (railway, bus, metro)",
+   "Kiosks and mall branding",
+   "Media planning and campaign execution"
+  ],
+  "founded": "2020",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Vinod Pandey, Amit Sheth, Tejen Botadra",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 100,
+  "issue": {
+   "fresh_cr": 19,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Conversion of static billboards to digital LED screens",
+    "amount_cr": 10.2
+   },
+   {
+    "purpose": "Funding inorganic growth (acquisitions)",
+    "amount_cr": 3.71
+   },
+   {
+    "purpose": "General corporate purposes and issue‑related expenses",
+    "amount_cr": 8.54
+   }
+  ],
+  "projects": [
+   "Installation of digital LED displays at 10 locations in Mumbai & Thane",
+   "Conversion of existing static hoardings to LED screens",
+   "Inorganic growth through acquisitions",
+   "Expansion of digital advertising business",
+   "Strengthening railway advertising contracts",
+   "Leasing additional media sites for network expansion"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 42.54,
+     "pat": 2.77,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 1.4,
+     "total_assets": 20.8
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 52.39,
+     "pat": 3.67,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 0.31,
+     "total_assets": 23.77
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 61.25,
+     "pat": 7.04,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 1.06,
+     "total_assets": 38.15
+    }
+   ]
+  },
+  "market_cap_cr": 71.32,
+  "strengths": [
+   "Experienced promoters with 17‑21 years in OOH advertising",
+   "Diversified OOH portfolio across static, LED and transit media",
+   "Strong client base of 151 advertisers in FY26",
+   "Improving EBITDA margin (16.30% in FY26)",
+   "Growth plan to digitise 10 locations with LED screens"
+  ],
+  "risks": [
+   "Outstanding legal proceedings and tax matters involving promoters",
+   "Leased media sites; lease non‑renewal or rent escalation could affect operations",
+   "High client concentration – top customer 31.9% of FY26 revenue",
+   "Regulatory and civic approvals required for site installations",
+   "Dependence on campaign‑based orders with no long‑term contracts"
+  ],
+  "sources": [
+   {
+    "title": "Stock Market: Apar Advertisers IPO Opens December 18: Key Details Investors Should Know",
+    "url": "https://www.ndtv.com/business-news/stock-market-apar-advertisers-ipo-opens-december-18-key-details-investors-should-know-12460721"
+   },
+   {
+    "title": "Apar Advertisers IPO Details – IPO360",
+    "url": "https://www.ipo360.in/company/apar-advertisers-limited-ipo"
+   },
+   {
+    "title": "www.bseindia.com",
+    "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260721-4/20260721-4.pdf"
+   },
+   {
+    "title": "www.bsesme.com",
+    "url": "https://www.bsesme.com/PublicIssues/SMEIPODRHP.aspx"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/ipo/apar-advertisers-ltd-aal06-ipodetail"
+   },
+   {
+    "title": "www.aparadvertisers.com",
+    "url": "https://www.aparadvertisers.com/contact.php"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
