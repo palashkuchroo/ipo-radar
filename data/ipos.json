@@ -1,7 +1,7 @@
 {
  "demo": false,
  "plan": "free",
- "updated_at": "2026-12-14T13:17:16.866Z",
+ "updated_at": "2026-12-15T04:17:14.640Z",
  "ipos": [
   {
    "slug": "anjali-labtech-ipo",
@@ -28,13 +28,13 @@
    "lot_size": null,
    "min_investment": null,
    "gmp": {
-    "price": "203",
+    "price": "210",
     "percentage": null,
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": null,
-    "updated_at": "2026-12-14T13:06:07.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:05.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -75,8 +75,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 75,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:24.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -112,13 +112,13 @@
    "lot_size": 35,
    "min_investment": 14875,
    "gmp": {
-    "price": "125",
-    "percentage": "29.41",
+    "price": "99",
+    "percentage": "23.29",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 550,
-    "updated_at": "2026-12-14T13:06:11.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 524,
+    "updated_at": "2026-12-15T04:06:12.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -159,8 +159,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 158,
-    "updated_at": "2026-12-14T13:06:11.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:11.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -201,8 +201,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 268,
-    "updated_at": "2026-12-14T13:06:11.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:10.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -210,7 +210,7 @@
    "cmp": null,
    "current_gain_percent": null,
    "web_url": "https://www.ipoguru.in/ipo/hotel-polo-towers-ipo",
-   "has_details": false,
+   "has_details": true,
    "has_company": true
   },
   {
@@ -238,13 +238,13 @@
    "lot_size": 18,
    "min_investment": 14742,
    "gmp": {
-    "price": "18",
-    "percentage": "2.20",
+    "price": "24",
+    "percentage": "2.93",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 837,
-    "updated_at": "2026-12-14T13:06:10.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 843,
+    "updated_at": "2026-12-15T04:06:10.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -285,8 +285,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 120,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:23.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -322,13 +322,13 @@
    "lot_size": 208,
    "min_investment": 14976,
    "gmp": {
-    "price": "8",
-    "percentage": "11.11",
+    "price": "9",
+    "percentage": "12.50",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 80,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 81,
+    "updated_at": "2026-12-15T04:06:10.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -364,13 +364,13 @@
    "lot_size": 136,
    "min_investment": 14960,
    "gmp": {
-    "price": "9",
-    "percentage": "8.18",
+    "price": "5",
+    "percentage": "4.55",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 119,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 115,
+    "updated_at": "2026-12-15T04:06:10.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -389,7 +389,7 @@
    "sub_type": "NSE SME",
    "sector": "Healthcare",
    "industry": "Hospital",
-   "status": "Upcoming",
+   "status": "Open",
    "stage": "live",
    "dates_tba": false,
    "is_listed": false,
@@ -406,15 +406,15 @@
    "lot_size": 600,
    "min_investment": 116400,
    "gmp": {
-    "price": "15",
-    "percentage": "7.73",
+    "price": "25",
+    "percentage": "12.89",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 209,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 219,
+    "updated_at": "2026-12-15T04:06:20.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
-   "subscription_total": null,
+   "subscription_total": "0",
    "listing_price": null,
    "listing_gain_percent": null,
    "cmp": null,
@@ -431,7 +431,7 @@
    "sub_type": "NSE SME",
    "sector": "Services",
    "industry": "Trading & Distributors",
-   "status": "Upcoming",
+   "status": "Open",
    "stage": "live",
    "dates_tba": false,
    "is_listed": false,
@@ -453,10 +453,10 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 118,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:19.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
-   "subscription_total": null,
+   "subscription_total": "0",
    "listing_price": null,
    "listing_gain_percent": null,
    "cmp": null,
@@ -473,7 +473,7 @@
    "sub_type": "BSE SME",
    "sector": "Forest Materials",
    "industry": "Paper & Paper Products",
-   "status": "Upcoming",
+   "status": "Open",
    "stage": "live",
    "dates_tba": false,
    "is_listed": false,
@@ -495,10 +495,10 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 100,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:15.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
-   "subscription_total": null,
+   "subscription_total": "0",
    "listing_price": null,
    "listing_gain_percent": null,
    "cmp": null,
@@ -515,7 +515,7 @@
    "sub_type": "BSE SME",
    "sector": "Consumer Services",
    "industry": "E-Learning",
-   "status": "Upcoming",
+   "status": "Open",
    "stage": "live",
    "dates_tba": false,
    "is_listed": false,
@@ -537,10 +537,10 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 77,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:15.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
-   "subscription_total": null,
+   "subscription_total": "0",
    "listing_price": null,
    "listing_gain_percent": null,
    "cmp": null,
@@ -579,8 +579,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 13.25,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:09.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "0.80",
    "listing_price": null,
@@ -616,13 +616,13 @@
    "lot_size": 118,
    "min_investment": 14986,
    "gmp": {
-    "price": "58",
-    "percentage": "45.67",
+    "price": "52",
+    "percentage": "40.94",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 185,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 179,
+    "updated_at": "2026-12-15T04:06:09.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "16.79",
    "listing_price": null,
@@ -658,13 +658,13 @@
    "lot_size": 800,
    "min_investment": 142400,
    "gmp": {
-    "price": "34",
-    "percentage": "19.10",
+    "price": "25",
+    "percentage": "14.04",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 212,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 203,
+    "updated_at": "2026-12-15T04:06:14.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "0.71",
    "listing_price": null,
@@ -700,13 +700,13 @@
    "lot_size": 83,
    "min_investment": 14857,
    "gmp": {
-    "price": "1.8",
-    "percentage": "1.01",
+    "price": "2.25",
+    "percentage": "1.26",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 180.8,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 181.25,
+    "updated_at": "2026-12-15T04:06:08.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "2.79",
    "listing_price": null,
@@ -742,13 +742,13 @@
    "lot_size": 35,
    "min_investment": 14770,
    "gmp": {
-    "price": "88",
-    "percentage": "20.85",
+    "price": "97",
+    "percentage": "22.99",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 510,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 519,
+    "updated_at": "2026-12-15T04:06:07.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "62.71",
    "listing_price": null,
@@ -789,8 +789,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 351,
-    "updated_at": "2026-12-14T13:06:09.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:06.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "1.06",
    "listing_price": null,
@@ -831,8 +831,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 130.5,
-    "updated_at": "2026-12-14T13:06:08.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:05.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "4.41",
    "listing_price": null,
@@ -873,8 +873,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 82,
-    "updated_at": "2026-12-14T13:06:13.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:13.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "1.5",
    "listing_price": null,
@@ -915,8 +915,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 106.5,
-    "updated_at": "2026-12-14T13:06:12.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T04:06:13.000000Z",
+    "updated_at_label": "15 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "1.49",
    "listing_price": null,
@@ -938,7 +938,7 @@
    "status": "Closed",
    "stage": "live",
    "dates_tba": false,
-   "is_listed": false,
+   "is_listed": true,
    "logo": "https://www.ipoguru.in/storage/company_logos/5188-21f5d902868e.webp",
    "open_date": "2026-12-08",
    "close_date": "2026-12-10",
@@ -952,13 +952,13 @@
    "lot_size": 60,
    "min_investment": 14400,
    "gmp": {
-    "price": "25",
-    "percentage": "10.42",
+    "price": "26",
+    "percentage": "10.83",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 265,
-    "updated_at": "2026-12-14T13:06:08.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 266,
+    "updated_at": "2026-12-15T02:54:04.000000Z",
+    "updated_at_label": "15 Dec 2026, 08:24 AM IST"
    },
    "subscription_total": "82.93",
    "listing_price": null,
@@ -980,7 +980,7 @@
    "status": "Closed",
    "stage": "live",
    "dates_tba": false,
-   "is_listed": false,
+   "is_listed": true,
    "logo": "https://www.ipoguru.in/storage/company_logos/5177-761660068fc4.webp",
    "open_date": "2026-12-08",
    "close_date": "2026-12-10",
@@ -994,13 +994,13 @@
    "lot_size": 67,
    "min_investment": 14874,
    "gmp": {
-    "price": "8",
-    "percentage": "3.60",
+    "price": "6",
+    "percentage": "2.70",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 230,
-    "updated_at": "2026-12-14T13:06:07.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 228,
+    "updated_at": "2026-12-15T02:54:04.000000Z",
+    "updated_at_label": "15 Dec 2026, 08:24 AM IST"
    },
    "subscription_total": "1.01",
    "listing_price": null,
@@ -1022,7 +1022,7 @@
    "status": "Closed",
    "stage": "live",
    "dates_tba": false,
-   "is_listed": false,
+   "is_listed": true,
    "logo": "https://www.ipoguru.in/storage/logos/mother-agri-food-sme-ipo.webp",
    "open_date": "2026-12-08",
    "close_date": "2026-12-10",
@@ -1041,8 +1041,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 42,
-    "updated_at": "2026-12-14T13:06:11.000000Z",
-    "updated_at_label": "14 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-15T02:54:04.000000Z",
+    "updated_at_label": "15 Dec 2026, 08:24 AM IST"
    },
    "subscription_total": "3.87",
    "listing_price": null,
@@ -1173,8 +1173,8 @@
    "subscription_total": "7.76",
    "listing_price": "79.95",
    "listing_gain_percent": 14.21,
-   "cmp": "81.45",
-   "current_gain_percent": 16.36,
+   "cmp": "80.00",
+   "current_gain_percent": 14.29,
    "web_url": "https://www.ipoguru.in/ipo/shreyas-fabtech-sme-ipo",
    "has_details": true,
    "has_company": true
@@ -1383,8 +1383,8 @@
    "subscription_total": "2.68",
    "listing_price": "114",
    "listing_gain_percent": 0,
-   "cmp": "125.65",
-   "current_gain_percent": 10.22,
+   "cmp": "131.90",
+   "current_gain_percent": 15.7,
    "web_url": "https://www.ipoguru.in/ipo/shree-balajee-tapes-packaging-sme-ipo",
    "has_details": true,
    "has_company": true
@@ -1677,8 +1677,8 @@
    "subscription_total": "1.9",
    "listing_price": "99.9",
    "listing_gain_percent": 0.91,
-   "cmp": "86.40",
-   "current_gain_percent": -12.73,
+   "cmp": "82.10",
+   "current_gain_percent": -17.07,
    "web_url": "https://www.ipoguru.in/ipo/airpro-technology-india-sme-ipo",
    "has_details": false,
    "has_company": true
@@ -1929,8 +1929,8 @@
    "subscription_total": "1.95",
    "listing_price": "94",
    "listing_gain_percent": 0,
-   "cmp": "39.35",
-   "current_gain_percent": -58.14,
+   "cmp": "40.50",
+   "current_gain_percent": -56.91,
    "web_url": "https://www.ipoguru.in/ipo/vedant-poly-fabs-sme-ipo",
    "has_details": false,
    "has_company": true
@@ -2013,8 +2013,8 @@
    "subscription_total": "0",
    "listing_price": "160",
    "listing_gain_percent": 33.33,
-   "cmp": "154.65",
-   "current_gain_percent": 28.88,
+   "cmp": "156.50",
+   "current_gain_percent": 30.42,
    "web_url": "https://www.ipoguru.in/ipo/hgs-india-sme-ipo",
    "has_details": false,
    "has_company": false
@@ -2055,8 +2055,8 @@
    "subscription_total": "536.90",
    "listing_price": "300.2",
    "listing_gain_percent": 90,
-   "cmp": "353.00",
-   "current_gain_percent": 123.42,
+   "cmp": "359.95",
+   "current_gain_percent": 127.82,
    "web_url": "https://www.ipoguru.in/ipo/maxwell-engineering-solutions-sme-ipo",
    "has_details": false,
    "has_company": false
@@ -2517,8 +2517,8 @@
    "subscription_total": "5.63",
    "listing_price": "74.4",
    "listing_gain_percent": -20,
-   "cmp": "70.00",
-   "current_gain_percent": -24.73,
+   "cmp": "70.17",
+   "current_gain_percent": -24.55,
    "web_url": "https://www.ipoguru.in/ipo/core4-engineers-sme-ipo",
    "has_details": false,
    "has_company": false
@@ -2895,8 +2895,8 @@
    "subscription_total": "7.19",
    "listing_price": "112",
    "listing_gain_percent": 0,
-   "cmp": "100.70",
-   "current_gain_percent": -10.09,
+   "cmp": "103.00",
+   "current_gain_percent": -8.04,
    "web_url": "https://www.ipoguru.in/ipo/ravita-engineering-services-sme-ipo",
    "has_details": false,
    "has_company": false
