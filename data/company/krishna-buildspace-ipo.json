@@ -1,0 +1,132 @@
+{
+ "slug": "krishna-buildspace-ipo",
+ "fetched_at": "2026-12-16T13:19:59.195Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-20b",
+ "data": {
+  "about": "Krishna Buildspace Limited is an engineering, procurement and construction (EPC) company that provides end‑to‑end construction and infrastructure services, including design, architecture, pre‑construction planning, engineering, project management, execution and allied services. It serves government authorities, public sector undertakings and private parties across India.",
+  "business": [
+   "Engineering, procurement and construction (EPC) services",
+   "Design & architecture",
+   "Pre‑construction planning",
+   "Project management",
+   "Execution & delivery"
+  ],
+  "founded": "1995",
+  "location": "Ahmedabad, Gujarat",
+  "promoters": "Sandip Mohanbhai Sorathia, Harsukhbhai Oghadbhai Bhanderi, Pankajbhai Haribhai Bhanderi, Pravinbhai Chanabhai Sorathia, Mohanbhai Chanabhai Sorathiya, Jayantibhai Chanabhai Sorathia",
+  "promoter_holding_pre": 94.95,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": null,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Funding working capital requirements of the Company",
+    "amount_cr": 8
+   },
+   {
+    "purpose": "Funding capital expenditure requirements towards purchase of equipment/machineries",
+    "amount_cr": 0.517
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Sub‑contractual work for construction of civil, structural, plumbing, firefighting, electrification, ELV, HVAC & horticulture & irrigation works for proposed 150TPD powder plant building and ancillary civil works at Sanadar Dairy, Banaskantha, Gujarat – ₹1,529.75 million",
+   "Construction and turnkey works of approx. 0.45 million sq. ft. for Highline Phase‑2 by AG Group for residential use – ₹1,307.45 million",
+   "Construction of milk powder plant, ice cream plant and bakery unit in Sitarganj, Uttarakhand – ₹373.75 million",
+   "Construction of ayurvedic cancer hospital, research centre – ₹271.27 million",
+   "Construction of central covered courtyard at 39 JNV’s in Uttar Pradesh – ₹294.65 million",
+   "Construction of non‑communicable disease detection centre at Sola, Ahmedabad – ₹243.5 million"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 18.3287,
+     "pat": 1.5101,
+     "ebitda": 2.8414,
+     "net_worth": 4.6073,
+     "total_debt": 5.9459,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 25.5814,
+     "pat": 2.5078,
+     "ebitda": 4.251,
+     "net_worth": 8.162,
+     "total_debt": 7.7403,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 15.7992,
+     "pat": 1.3997,
+     "ebitda": 2.5266,
+     "net_worth": 9.5396,
+     "total_debt": 8.9329,
+     "total_assets": null
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-09-30",
+     "revenue": 15.7992,
+     "pat": 1.3997,
+     "ebitda": 2.5266,
+     "net_worth": 9.5396,
+     "total_debt": 8.9329,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Established track record with strong in‑house capabilities",
+   "Diversified order book and strengthened pre‑qualification credentials",
+   "Strong financial performance and healthy balance sheet",
+   "Experienced and qualified promoters and senior management team with domain knowledge"
+  ],
+  "risks": [
+   "Majority of projects awarded through competitive bidding; failure to complete within contractual time may affect future business",
+   "Business heavily dependent on tenders from public sector undertakings; delays or lack of tenders could materially impact operations",
+   "Subject to proceedings by the State of Gujarat; adverse decisions may affect operations and reputation",
+   "Negative net cash flow from operating and investing activities; may continue in future",
+   "No orders placed for capital expenditure; delays in vendor delivery could cause cost overruns"
+  ],
+  "sources": [
+   {
+    "title": "Krishna Buildspace Limited - RHP",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html"
+   },
+   {
+    "title": "Construction firm Krishna Buildspace files IPO papers to fund working capital, capex",
+    "url": "https://www.moneycontrol.com/news/business/ipo/construction-firm-krishna-buildspace-files-ipo-papers-to-fund-working-capital-capex-13752974.html"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/KBL_Annexure%20II_Abridged%20Prospectus_p.pdf"
+   },
+   {
+    "title": "www.mefcomcap.in",
+    "url": "https://www.mefcomcap.in/"
+   },
+   {
+    "title": "krishna.build",
+    "url": "http://krishna.build/projects/ongoing-projects"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Promoter holding post‑issue percentage not disclosed; fresh issue and offer‑for‑sale amounts are not finalized.",
+  "checks": []
+ }
+}

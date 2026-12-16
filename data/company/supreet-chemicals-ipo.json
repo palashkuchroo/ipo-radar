@@ -1,0 +1,129 @@
+{
+ "slug": "supreet-chemicals-ipo",
+ "fetched_at": "2026-12-16T13:18:39.027Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Supreet Chemicals Limited is a Vapi‑based manufacturer of specialty chemical intermediates serving industries such as textiles, pharmaceuticals, performance chemicals and agro‑chemicals. It supplies both domestic and export markets.",
+  "business": [
+   "Aromatic amines and sulphonamides",
+   "Amino phenols",
+   "Other specialty chemicals",
+   "Custom synthesis for complex chemistries",
+   "Export of specialty intermediates"
+  ],
+  "founded": "1992",
+  "location": "Vapi, Gujarat",
+  "promoters": "Harjindersingh Jaswantsingh Sarna, Narendrakaur H. Sarna, Manjeetsingh Gurbirsingh Sarna",
+  "promoter_holding_pre": 68.16,
+  "promoter_holding_post": 73.22,
+  "issue": {
+   "fresh_cr": 400,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Financing the capital expenditure for Manufacturing Facility 4 (greenfield project) in Vapi",
+    "amount_cr": 272.5
+   },
+   {
+    "purpose": "Repayment or pre‑payment of existing borrowings",
+    "amount_cr": 65
+   },
+   {
+    "purpose": "General corporate purposes (capped at 25% of gross proceeds)",
+    "amount_cr": 62.5
+   }
+  ],
+  "projects": [
+   "Greenfield Manufacturing Facility 4 at Vapi",
+   "Capacity expansion to 6,962 tpa across three existing plants",
+   "Expansion of product portfolio to 168 products",
+   "Export market development (China, Thailand, Mexico)",
+   "Enhancement of multi‑step unit operations capability",
+   "Strengthening of customer base across textiles, pharma, agro‑chemicals"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 239.76,
+     "pat": 25.59,
+     "ebitda": 40.33,
+     "net_worth": 186.48,
+     "total_debt": 80.89,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 362.55,
+     "pat": 51.92,
+     "ebitda": 78.42,
+     "net_worth": 237.21,
+     "total_debt": 200.7,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 407.29,
+     "pat": 58.22,
+     "ebitda": 92.08,
+     "net_worth": 294.19,
+     "total_debt": 193.35,
+     "total_assets": null
+    },
+    {
+     "label": "Q1 FY27",
+     "period_end": "2026-06-30",
+     "revenue": 106.26,
+     "pat": 25.25,
+     "ebitda": 25.97,
+     "net_worth": 319.35,
+     "total_debt": 144.84,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Portfolio of 168 products covering >15 chemistries",
+   "Serves diversified end‑use industries reducing sector risk",
+   "Expertise in handling complex, multi‑step chemical processes",
+   "Improving EBITDA margin (24.44% in Q1 FY27)",
+   "Integrated manufacturing setup with capacity expansion plans"
+  ],
+  "risks": [
+   "All manufacturing facilities and the new greenfield plant are located in Vapi, creating geographic concentration risk",
+   "Handling hazardous chemicals poses risk of accidents and regulatory action",
+   "Revenue concentration: top 10 customers contribute >55% of revenue",
+   "Dependence on key end‑use industries (textiles, pharma, agro‑chemicals)",
+   "Potential delays or cost overruns in the greenfield project"
+  ],
+  "sources": [
+   {
+    "title": "Supreet Chemicals Limited - RHP (SEBI)",
+    "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
+   },
+   {
+    "title": "Supreet Chemicals IPO: Dates, Price, Lot Size, Financials and Review",
+    "url": "https://financeintellect.com/supreet-chemicals-ipo-dates-price-band-lot-size-financials-and-review/"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Supreet%20Chemicals%20Limited_AP_p.pdf"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-to-open-on-december-22-company-aims-to-raise-rs-400-crore-through-fresh-issue-14105458.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
