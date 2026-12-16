@@ -1,0 +1,153 @@
+{
+ "slug": "ecofuel-systems-india-sme-ipo",
+ "fetched_at": "2026-12-16T10:18:46.207Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Ecofuel Systems (India) Limited designs, trades, distributes, retrofits, integrates and tests alternative fuel conversion kits (LPG, CNG, LNG) for three‑wheelers, four‑wheelers and heavy‑duty vehicles, primarily on a B2B and retail basis in India.",
+  "business": [
+   "LPG, CNG and LNG conversion kits (LOVATO brand)",
+   "High‑pressure reducers, electronic control units and wiring harnesses",
+   "Vehicle retro‑fit services",
+   "After‑market support and servicing",
+   "Exclusive distribution agreement with Landi Renzo (LOVATO)"
+  ],
+  "founded": "2003",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Virendra Maneklal Vora, Nemin Virendra Vora, Vibha Virendra Vora",
+  "promoter_holding_pre": 98.3,
+  "promoter_holding_post": 71,
+  "issue": {
+   "fresh_cr": 61.57,
+   "ofs_cr": 3.26
+  },
+  "objects": [
+   {
+    "purpose": "Funding capital expenditure (purchase of vehicles, modification, development & approval cost)",
+    "amount_cr": 12.99
+   },
+   {
+    "purpose": "Funding working capital requirements",
+    "amount_cr": 17.02
+   },
+   {
+    "purpose": "Loan to subsidiary Ecofuel Cylinders Private Limited for working capital",
+    "amount_cr": 10.5
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": null
+   },
+   {
+    "purpose": "Issue‑related expenses",
+    "amount_cr": null
+   }
+  ],
+  "projects": [
+   "Purchase of new vehicles and infrastructure upgrades",
+   "Working‑capital expansion for inventory and operations",
+   "Loan to subsidiary Ecofuel Cylinders Pvt Ltd",
+   "Exclusive LOVATO brand distribution partnership with Landi Renzo",
+   "Automobile ancillary projects for dealers, distributors, government tenders and corporate clients",
+   "Potential expansion into heavy‑duty vehicle conversion kits"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY22",
+     "period_end": "2022-03-31",
+     "revenue": 166.46,
+     "pat": 7.26,
+     "ebitda": null,
+     "net_worth": 49.6,
+     "total_debt": 13.29,
+     "total_assets": 72.27
+    },
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 47.98,
+     "pat": 1.76,
+     "ebitda": null,
+     "net_worth": 51.4,
+     "total_debt": 18.77,
+     "total_assets": 77.43
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 76.3,
+     "pat": 7.6,
+     "ebitda": null,
+     "net_worth": 59.05,
+     "total_debt": 19.13,
+     "total_assets": 91.41
+    },
+    {
+     "label": "6M FY25",
+     "period_end": "2024-09-30",
+     "revenue": 48.97,
+     "pat": 6.49,
+     "ebitda": null,
+     "net_worth": 65.53,
+     "total_debt": 4.7,
+     "total_assets": 85.56
+    }
+   ]
+  },
+  "market_cap_cr": 234.88,
+  "strengths": [
+   "All‑fresh issue – proceeds go to the company",
+   "Strong profit growth and healthy margins",
+   "Low borrowing relative to net worth",
+   "Exclusive LOVATO distribution niche",
+   "Experienced management team"
+  ],
+  "risks": [
+   "Heavy reliance on a single exclusive distribution agreement with Landi Renzo",
+   "Revenue growth slowed in FY25 (7% YoY)",
+   "Policy and technology risk – demand tied to fuel prices, regulations and EV shift",
+   "High working‑capital intensity – large portion of proceeds for working capital",
+   "Promoter concentration – >98% pre‑issue holding"
+  ],
+  "sources": [
+   {
+    "title": "Ecofuel Systems India SME IPO Details 2026",
+    "url": "https://www.investorgain.com/ipo/ecofuel-systems-india-ipo/1634/"
+   },
+   {
+    "title": "Ecofuel Systems IPO: Price Band ₹102-108, SME Date, Review",
+    "url": "https://maliktimes.in/ipo/ecofuel-systems-ipo/"
+   },
+   {
+    "title": "Ecofuel Systems IPO – Objects of the Issue",
+    "url": "https://ipowatch.in/ecofuel-systems-ipo-details/"
+   },
+   {
+    "title": "www.ecofuel.in",
+    "url": "http://www.ecofuel.in/"
+   },
+   {
+    "title": "www.skylinerta.com",
+    "url": "https://www.skylinerta.com/ipo.php"
+   },
+   {
+    "title": "ecofuel.in",
+    "url": "https://ecofuel.in/drhp.aspx"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/ipo/eco-fuel-systems-india-ltd-efsil-ipodetail"
+   },
+   {
+    "title": "www.ipoinfo.ai",
+    "url": "https://www.ipoinfo.ai/ipo/ecofuel-systems-india-ipo-855"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

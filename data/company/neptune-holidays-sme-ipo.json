@@ -1,0 +1,115 @@
+{
+ "slug": "neptune-holidays-sme-ipo",
+ "fetched_at": "2026-12-16T10:19:53.717Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Neptune Holidays Limited is a travel and tourism company that provides domestic and international holiday packages, MICE services, destination weddings and related travel solutions. It serves travel agents, tour operators, corporate clients and individual travellers.",
+  "business": [
+   "Domestic and international holiday packages",
+   "Meetings, Incentives, Conferences & Exhibitions (MICE)",
+   "Destination wedding arrangements",
+   "Air ticketing, hotel bookings, cab facilities",
+   "Visa assistance, travel insurance and passport services"
+  ],
+  "founded": "2009",
+  "location": "Kolkata, West Bengal",
+  "promoters": "Dinesh Kumar Bhatter, Chandra Prakash Bhatter, Santoshi Bhatter, Novelty Merchants Pvt. Ltd., Neptune Leisure & Holidays Pvt. Ltd., Neptune Aviations Pvt. Ltd.",
+  "promoter_holding_pre": 100,
+  "promoter_holding_post": 72.16,
+  "issue": {
+   "fresh_cr": 26.68,
+   "ofs_cr": 6.5
+  },
+  "objects": [
+   {
+    "purpose": "Repayment/prepayment of borrowings",
+    "amount_cr": 6.56
+   },
+   {
+    "purpose": "Investment in wholly‑owned subsidiary Neptune Tours & Travels Pvt. Ltd.",
+    "amount_cr": 13.3
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 13.3
+   }
+  ],
+  "projects": [
+   "Investment in subsidiary Neptune Tours & Travels Private Limited",
+   "Repayment/prepayment of existing borrowings"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 66.87,
+     "pat": 4.27,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 7.33,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 110.36,
+     "pat": 8.12,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 10.63,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 129.7,
+     "pat": 6.14,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": 6.35,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": 119.17,
+  "strengths": [
+   "Diversified travel services across multiple segments",
+   "Experienced promoters and management team",
+   "ISO 9001:2015 certified and IATA accredited",
+   "National Tourism Awards and strong industry recognition",
+   "Focus on digital engagement and wide customer reach"
+  ],
+  "risks": [
+   "Dependence on third‑party hotels and transport partners",
+   "Heavy reliance on travel agents for business",
+   "Revenue concentration in a few geographies",
+   "Rising travel costs and industry disruptions",
+   "Historical negative cash flows"
+  ],
+  "sources": [
+   {
+    "title": "Neptune Holidays IPO: Dates, Price, Lot Size | IPOHUB",
+    "url": "https://ipohub.in/neptune-holidays-limited-ipo-neptune-holidays-ipo/"
+   },
+   {
+    "title": "Neptune Holidays IPO – Details | Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/"
+   },
+   {
+    "title": "www.neptuneholidays.com",
+    "url": "https://www.neptuneholidays.com/"
+   },
+   {
+    "title": "ipo.bigshareonline.com",
+    "url": "https://ipo.bigshareonline.com/IPO_Status.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
