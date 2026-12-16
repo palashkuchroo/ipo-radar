@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T13:18:17.233Z",
+ "fetched_at": "2026-12-16T06:18:16.312Z",
  "plan": "free",
  "data": {
   "slug": "meta-tech-ventures-sme-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "BSE SME",
   "sector": "Consumer Services",
   "industry": "E-Learning",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -37,29 +37,29 @@
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8144",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": "8",
+   "percentage": "10.39",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 77,
-   "updated_at": "2026-12-10T13:06:07.000000Z",
-   "updated_at_label": "10 Dec 2026, 06:36 PM IST"
+   "estimated_listing_price": 85,
+   "updated_at": "2026-12-16T05:54:09.000000Z",
+   "updated_at_label": "16 Dec 2026, 11:24 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "1.79",
+   "qib": "0",
+   "nii": "2.04",
+   "retail": "1.55",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
-   "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "applications": "698",
+   "updated_at": "2026-12-16T06:15:22.000000Z",
+   "updated_at_label": "16 Dec 2026, 11:45 AM IST"
   },
   "listing": {
    "listing_price": null,
