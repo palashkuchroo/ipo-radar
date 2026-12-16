@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T10:18:18.035Z",
+ "fetched_at": "2026-12-16T04:18:14.291Z",
  "plan": "free",
  "data": {
   "slug": "alps-digital-devices-sme-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "NSE SME",
   "sector": "Services",
   "industry": "Trading & Distributors",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -32,12 +32,12 @@
    "price_min": 112,
    "price_max": 118,
    "face_value": "10",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 1200,
+   "min_investment": 141600,
    "sale_type": "Fresh capital only",
    "listing_on": "NSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "ADD",
    "nse_symbol": null
   },
   "gmp": {
@@ -46,20 +46,20 @@
    "kostak": null,
    "subject_to_sauda": null,
    "estimated_listing_price": 118,
-   "updated_at": "2026-12-10T10:06:17.000000Z",
-   "updated_at_label": "10 Dec 2026, 03:36 PM IST"
+   "updated_at": "2026-12-16T04:06:14.000000Z",
+   "updated_at_label": "16 Dec 2026, 09:36 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
+   "total": "1.43",
+   "qib": "4.5",
+   "nii": "0.46",
+   "retail": "0.09",
+   "employee": "0",
    "shareholder": null,
    "anchor": null,
-   "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "applications": "72",
+   "updated_at": "2026-12-16T02:45:39.000000Z",
+   "updated_at_label": "16 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
