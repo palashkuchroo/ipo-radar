@@ -1,0 +1,119 @@
+{
+ "slug": "sagar-defence-engineering-ipo",
+ "fetched_at": "2026-12-17T04:19:06.238Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Sagar Defence Engineering Limited designs and manufactures unmanned, integrated multi‑domain systems for maritime, underwater, aerial and land applications. Its customers are Indian government departments, agencies and research organisations, with a small share of commercial buyers.",
+  "business": [
+   "Unmanned surface vessels",
+   "Underwater autonomous systems",
+   "Aerial drones",
+   "Land robotic platforms",
+   "Systems integration, testing and support"
+  ],
+  "founded": "2015",
+  "location": "Mumbai, Maharashtra",
+  "promoters": "Nikunj Parashar, Mridul Babbar, Lakshay Dang, Saurabh Avinash Patil, Ankit Kumar, Amit Singla, Manoj Kanhaiyalal Agrawal",
+  "promoter_holding_pre": null,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 1200,
+   "ofs_cr": 2209.5
+  },
+  "objects": [
+   {
+    "purpose": "Manufacturing and Technology Campus at Juvvaladinne Fishing Harbour, Nellore district, Andhra Pradesh",
+    "amount_cr": 724.78
+   },
+   {
+    "purpose": "Purchase of new machinery for Chakan, Pune facilities",
+    "amount_cr": 82.72
+   },
+   {
+    "purpose": "Research & development investments",
+    "amount_cr": 170
+   }
+  ],
+  "projects": [
+   "New Manufacturing & Technology Campus in Andhra Pradesh",
+   "Machinery upgrade at Chakan plant",
+   "R&D program for next‑gen autonomous systems",
+   "Unidentified acquisitions and strategic initiatives",
+   "Expansion of order book (₹890‑1,108 cr)",
+   "Pre‑IPO placement of ₹300 cr"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2024-03-31",
+     "revenue": 39.5,
+     "pat": -6.26,
+     "ebitda": 5.29,
+     "net_worth": -1.44,
+     "total_debt": 72.82,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2025-03-31",
+     "revenue": 103.88,
+     "pat": 30.86,
+     "ebitda": 49.55,
+     "net_worth": 267.98,
+     "total_debt": 46.96,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2026-03-31",
+     "revenue": 254.59,
+     "pat": 87.9,
+     "ebitda": 133.99,
+     "net_worth": 651.8,
+     "total_debt": 198.51,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Revenue grew from ₹39.5 cr to ₹254.6 cr in three years",
+   "Turned from a loss to a PAT of ₹87.9 cr in FY26",
+   "EBITDA margin reached 47.5 % in FY26",
+   "Order book above ₹890 cr",
+   "Low debt‑to‑equity (0.30) and strong net‑worth growth"
+  ],
+  "risks": [
+   "Revenue heavily dependent on Government of India (≈96 % FY26)",
+   "Top five customers account for >99 % of revenue",
+   "Operating cash flow negative despite profit",
+   "Campus construction in Andhra Pradesh not yet started",
+   "Offer‑for‑sale size larger than fresh issue, diluting existing shareholders"
+  ],
+  "sources": [
+   {
+    "title": "Sagar Defence sets price band for Rs 3,409 crore IPO. Check key dates, financials and other details",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-sets-price-band-for-rs-3409-crore-ipo-check-key-dates-financials-and-other-details/articleshow/136808643.cms"
+   },
+   {
+    "title": "Sagar Defence Engineering IPO – details, numbers, strengths & risks",
+    "url": "https://www.ipoguru.in/ipo/sagar-defence-engineering-ipo"
+   },
+   {
+    "title": "Sagar Defence files updated DRHP for ₹3,412‑crore IPO",
+    "url": "https://mapmytimes.com/articles/sagar-defence-engineering-updated-drhp-3412-crore-ipo-sebi-21-november-2026"
+   },
+   {
+    "title": "www.moneycontrol.com",
+    "url": "https://www.moneycontrol.com/news/business/ipo/sagar-defence-sets-price-band-at-rs-93-98-for-rs-3-409-5-crore-ipo-issue-to-open-on-december-22-14105730.html"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Market cap from the AI looked wrong and was left out.",
+  "checks": []
+ }
+}
