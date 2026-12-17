@@ -1,0 +1,122 @@
+{
+ "slug": "maharaja-polyfab-sme-ipo",
+ "fetched_at": "2026-12-17T08:18:37.561Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Maharaja Polyfab Limited manufactures polypropylene (PP) woven packaging products such as bags and laminated sacks. It sells these bulk‑packaging solutions to customers in animal feed, FMCG, mining, seeds, crops and PP‑scrap industries.",
+  "business": [
+   "PP woven bags",
+   "Printed PP woven bags",
+   "Colour PP woven bags",
+   "Laminated PP bags",
+   "BOPP laminated bags"
+  ],
+  "founded": "2021",
+  "location": "Bargarh, Odisha",
+  "promoters": "Rohit Sharma, Ganesh Sharma, Deepak Sharma, Puran Mal Sharma",
+  "promoter_holding_pre": 87.25,
+  "promoter_holding_post": 60.31,
+  "issue": {
+   "fresh_cr": 38.06,
+   "ofs_cr": 9.41
+  },
+  "objects": [
+   {
+    "purpose": "Capital expenditure – purchase of plant and machinery for a new unit",
+    "amount_cr": 22.04
+   },
+   {
+    "purpose": "Full or part repayment / pre‑payment of secured borrowings",
+    "amount_cr": 6.5
+   }
+  ],
+  "projects": [
+   "Commissioning of Manufacturing Unit 2 in 2024",
+   "Proposed new plant and machinery (₹2,204.33 lakh) at Jhankarpali, Chakarkend, Bargarh (lease for 11 months)",
+   "Expansion of geographical presence to Chhattisgarh, Andhra Pradesh, Maharashtra, West Bengal, Bihar and Karnataka",
+   "Integrated manufacturing facility with tape extrusion, weaving, printing, lamination and stitching",
+   "ISO 9001:2015 certified operations"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 18.6,
+     "pat": 0.82,
+     "ebitda": 4.71,
+     "net_worth": 3.53,
+     "total_debt": 15.27,
+     "total_assets": 22.78
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 23.56,
+     "pat": 2.87,
+     "ebitda": 9.07,
+     "net_worth": 8.9,
+     "total_debt": 27.29,
+     "total_assets": 42.66
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 56.36,
+     "pat": 10.66,
+     "ebitda": 20.09,
+     "net_worth": 21.06,
+     "total_debt": 33.22,
+     "total_assets": 62.37
+    }
+   ]
+  },
+  "market_cap_cr": 158.18,
+  "strengths": [
+   "Focus on multiple industrial end‑use segments",
+   "Experienced promoters and management team",
+   "Expanding geographical presence",
+   "ISO 9001:2015 certification and quality assurance",
+   "Integrated manufacturing facility with diverse process capabilities"
+  ],
+  "risks": [
+   "Operating cash flow negative in all three years, leading to cash tied up in inventory and receivables",
+   "High receivable days (21 → 99) and large inventory levels (75 % of revenue)",
+   "Significant borrowings (₹3,322.31 lakh) with restrictive covenants and personal guarantees",
+   "Single site and product family – any stoppage or shift in packaging preference impacts the whole business",
+   "Polypropylene price volatility and reliance on regional suppliers"
+  ],
+  "sources": [
+   {
+    "title": "Maharaja Polyfab IPO – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/"
+   },
+   {
+    "title": "Maharaja Polyfab SME IPO: DRHP study, financials and risks – Newboard",
+    "url": "https://newboard.in/sme-ipo/maharaja-polyfab"
+   },
+   {
+    "title": "www.arthneeti.com",
+    "url": "https://www.arthneeti.com/news/maharaja-polyfab-ipo-to-open-on-22-dec-2026-price-band-84"
+   },
+   {
+    "title": "www.bseindia.com",
+    "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260915-3/20260915-3.pdf"
+   },
+   {
+    "title": "www.bsesme.com",
+    "url": "https://www.bsesme.com/PublicIssues/SMEIPODRHP.aspx"
+   },
+   {
+    "title": "exchangecirculars.com",
+    "url": "https://exchangecirculars.com/circulars/bse/2026/bse-2026-09-15-2123846b70664383-sme-ipo-draft-offer-document/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
