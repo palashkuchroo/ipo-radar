@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T08:18:16.914Z",
+ "fetched_at": "2026-12-17T13:18:16.058Z",
  "plan": "free",
  "data": {
   "slug": "appl-containers-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Capital Goods",
   "industry": "Industrial Products",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -32,34 +32,34 @@
    "price_min": 774,
    "price_max": 819,
    "face_value": "10",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 18,
+   "min_investment": 14742,
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8149",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": "26",
+   "percentage": "3.17",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 819,
-   "updated_at": "2026-12-11T08:18:10.000000Z",
-   "updated_at_label": "11 Dec 2026, 01:48 PM IST"
+   "estimated_listing_price": 845,
+   "updated_at": "2026-12-17T03:30:16.000000Z",
+   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "3.26",
+   "qib": "10.71",
+   "nii": "0.21",
+   "retail": "0.30",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-17T13:00:30.000000Z",
+   "updated_at_label": "17 Dec 2026, 06:30 PM IST"
   },
   "listing": {
    "listing_price": null,
