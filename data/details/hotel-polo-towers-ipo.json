@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T04:18:16.675Z",
+ "fetched_at": "2026-12-18T13:18:31.577Z",
  "plan": "free",
  "data": {
   "slug": "hotel-polo-towers-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Consumer Services",
   "industry": "Hotels & Resorts",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -37,7 +37,7 @@
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8153",
    "nse_symbol": null
   },
   "gmp": {
@@ -46,20 +46,20 @@
    "kostak": null,
    "subject_to_sauda": null,
    "estimated_listing_price": 268,
-   "updated_at": "2026-12-15T04:06:10.000000Z",
-   "updated_at_label": "15 Dec 2026, 09:36 AM IST"
+   "updated_at": "2026-12-18T13:06:05.000000Z",
+   "updated_at_label": "18 Dec 2026, 06:36 PM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "0.09",
+   "qib": "0.00",
+   "nii": "0.24",
+   "retail": "0.07",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-18T13:00:40.000000Z",
+   "updated_at_label": "18 Dec 2026, 06:30 PM IST"
   },
   "listing": {
    "listing_price": null,
