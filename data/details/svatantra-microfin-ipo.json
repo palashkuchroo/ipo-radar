@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T13:18:17.922Z",
+ "fetched_at": "2026-12-18T04:18:21.484Z",
  "plan": "free",
  "data": {
   "slug": "svatantra-microfin-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Financial Services",
   "industry": "Microfinance Institutions",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -26,7 +26,7 @@
    "listing_date": "2026-12-23"
   },
   "issue": {
-   "issue_size": "2116.21",
+   "issue_size": "2115",
    "issue_price": "110",
    "price_band": "104-110",
    "price_min": 104,
@@ -37,29 +37,29 @@
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
    "employee_discount": "Rs 10.00 per share",
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8148",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": "1",
+   "percentage": "0.91",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 110,
-   "updated_at": "2026-12-11T13:06:07.000000Z",
-   "updated_at_label": "11 Dec 2026, 06:36 PM IST"
+   "estimated_listing_price": 111,
+   "updated_at": "2026-12-17T03:30:13.000000Z",
+   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "0.47",
+   "qib": "1.08",
+   "nii": "0.15",
+   "retail": "0.25",
+   "employee": "0.68",
+   "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-18T02:45:20.000000Z",
+   "updated_at_label": "18 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
