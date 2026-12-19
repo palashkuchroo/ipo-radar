@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T08:18:22.960Z",
+ "fetched_at": "2026-12-19T13:18:24.207Z",
  "plan": "free",
  "data": {
   "slug": "anjali-labtech-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "303",
-   "percentage": "56.22",
+   "price": "266",
+   "percentage": "49.35",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 842,
-   "updated_at": "2026-12-17T03:30:17.000000Z",
-   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
+   "estimated_listing_price": 805,
+   "updated_at": "2026-12-19T13:06:09.000000Z",
+   "updated_at_label": "19 Dec 2026, 06:36 PM IST"
   },
   "subscription_summary": {
-   "total": "1.82",
-   "qib": "0.00",
-   "nii": "3.91",
-   "retail": "1.97",
+   "total": "2.91",
+   "qib": "0.01",
+   "nii": "6.69",
+   "retail": "2.95",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-18T08:18:20.000000Z",
-   "updated_at_label": "18 Dec 2026, 01:48 PM IST"
+   "updated_at": "2026-12-19T02:45:22.000000Z",
+   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
