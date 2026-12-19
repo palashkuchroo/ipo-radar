@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T10:18:22.100Z",
+ "fetched_at": "2026-12-19T06:18:21.367Z",
  "plan": "free",
  "data": {
   "slug": "harit-industries-sme-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "NSE SME",
   "sector": "Textiles",
   "industry": "Other Textile Products",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -37,29 +37,29 @@
    "sale_type": "Fresh capital only",
    "listing_on": "NSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "HARITIND",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": "1",
+   "percentage": "0.83",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 120,
-   "updated_at": "2026-12-15T10:06:30.000000Z",
-   "updated_at_label": "15 Dec 2026, 03:36 PM IST"
+   "estimated_listing_price": 121,
+   "updated_at": "2026-12-19T05:54:16.000000Z",
+   "updated_at_label": "19 Dec 2026, 11:24 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
+   "total": "0",
+   "qib": "0",
+   "nii": "0",
+   "retail": "0",
+   "employee": "0",
    "shareholder": null,
    "anchor": null,
-   "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "applications": "1239",
+   "updated_at": "2026-12-19T02:45:23.000000Z",
+   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
