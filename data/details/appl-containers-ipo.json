@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T13:18:16.058Z",
+ "fetched_at": "2026-12-19T08:18:19.969Z",
  "plan": "free",
  "data": {
   "slug": "appl-containers-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "26",
-   "percentage": "3.17",
+   "price": "24",
+   "percentage": "2.93",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 845,
-   "updated_at": "2026-12-17T03:30:16.000000Z",
-   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
+   "estimated_listing_price": 843,
+   "updated_at": "2026-12-19T08:18:08.000000Z",
+   "updated_at_label": "19 Dec 2026, 01:48 PM IST"
   },
   "subscription_summary": {
-   "total": "3.26",
+   "total": "3.73",
    "qib": "10.71",
-   "nii": "0.21",
-   "retail": "0.30",
+   "nii": "0.71",
+   "retail": "1.03",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-17T13:00:30.000000Z",
-   "updated_at_label": "17 Dec 2026, 06:30 PM IST"
+   "updated_at": "2026-12-19T02:45:19.000000Z",
+   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
