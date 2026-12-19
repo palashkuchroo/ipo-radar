@@ -1,7 +1,7 @@
 {
  "demo": false,
  "plan": "free",
- "updated_at": "2026-12-18T13:17:29.464Z",
+ "updated_at": "2026-12-19T04:17:20.402Z",
  "ipos": [
   {
    "slug": "supreet-chemicals-ipo",
@@ -25,16 +25,16 @@
    "price_max": 142,
    "issue_price": "142",
    "issue_size": "400",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 105,
+   "min_investment": 14910,
    "gmp": {
-    "price": "7",
-    "percentage": "4.93",
+    "price": "7.5",
+    "percentage": "5.28",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 149,
-    "updated_at": "2026-12-18T13:06:06.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 149.5,
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -67,16 +67,16 @@
    "price_max": 98,
    "issue_price": "98",
    "issue_size": "3409.29",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 153,
+   "min_investment": 14994,
    "gmp": {
-    "price": "9",
-    "percentage": "9.18",
+    "price": "7.5",
+    "percentage": "7.65",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 107,
-    "updated_at": "2026-12-18T13:06:06.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 105.5,
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -109,16 +109,16 @@
    "price_max": 136,
    "issue_price": "136",
    "issue_size": "134.64",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 110,
+   "min_investment": 14960,
    "gmp": {
     "price": "7",
     "percentage": "5.15",
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 143,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -151,16 +151,16 @@
    "price_max": 84,
    "issue_price": "84",
    "issue_size": "47.47",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 1600,
+   "min_investment": 134400,
    "gmp": {
     "price": "0",
     "percentage": "0.00",
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 84,
-    "updated_at": "2026-12-18T13:06:13.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -201,8 +201,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 108,
-    "updated_at": "2026-12-18T13:06:12.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -243,8 +243,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 72,
-    "updated_at": "2026-12-18T13:06:11.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": null,
    "listing_price": null,
@@ -285,8 +285,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 814,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "2.91",
    "listing_price": null,
@@ -327,10 +327,10 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 77.5,
-    "updated_at": "2026-12-18T13:06:10.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
-   "subscription_total": "1.67",
+   "subscription_total": "1.68",
    "listing_price": null,
    "listing_gain_percent": null,
    "cmp": null,
@@ -364,13 +364,13 @@
    "lot_size": 35,
    "min_investment": 14875,
    "gmp": {
-    "price": "95",
-    "percentage": "22.35",
+    "price": "90",
+    "percentage": "21.18",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 520,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 515,
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "2.32",
    "listing_price": null,
@@ -411,8 +411,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 158.5,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:06.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "1.41",
    "listing_price": null,
@@ -453,8 +453,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 268,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:06.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "0.09",
    "listing_price": null,
@@ -495,8 +495,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 843,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:06.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "3.73",
    "listing_price": null,
@@ -532,13 +532,13 @@
    "lot_size": 1200,
    "min_investment": 144000,
    "gmp": {
-    "price": "3",
-    "percentage": "2.50",
+    "price": "1",
+    "percentage": "0.83",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 123,
-    "updated_at": "2026-12-18T13:06:10.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 121,
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "0",
    "listing_price": null,
@@ -579,8 +579,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 74,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:06.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "7.48",
    "listing_price": null,
@@ -621,8 +621,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 111.5,
-    "updated_at": "2026-12-18T13:06:05.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:06.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "2.31",
    "listing_price": null,
@@ -663,8 +663,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 196,
-    "updated_at": "2026-12-18T13:06:10.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "2.19",
    "listing_price": null,
@@ -705,8 +705,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 120,
-    "updated_at": "2026-12-18T13:06:09.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "22",
    "listing_price": null,
@@ -747,8 +747,8 @@
     "kostak": null,
     "subject_to_sauda": null,
     "estimated_listing_price": 100,
-    "updated_at": "2026-12-18T13:06:08.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "1.19",
    "listing_price": null,
@@ -784,13 +784,13 @@
    "lot_size": 1600,
    "min_investment": 123200,
    "gmp": {
-    "price": "8",
-    "percentage": "10.39",
+    "price": "4",
+    "percentage": "5.19",
     "kostak": null,
     "subject_to_sauda": null,
-    "estimated_listing_price": 85,
-    "updated_at": "2026-12-18T13:06:07.000000Z",
-    "updated_at_label": "18 Dec 2026, 06:36 PM IST"
+    "estimated_listing_price": 81,
+    "updated_at": "2026-12-19T04:06:07.000000Z",
+    "updated_at_label": "19 Dec 2026, 09:36 AM IST"
    },
    "subscription_total": "64.69",
    "listing_price": null,
@@ -5292,48 +5292,6 @@
    "cmp": "155.60",
    "current_gain_percent": 46.79,
    "web_url": "https://www.ipoguru.in/ipo/robokidz-eduventures-sme-ipo",
-   "has_details": false,
-   "has_company": false
-  },
-  {
-   "slug": "axiom-gas-engineering-sme-ipo",
-   "name": "Axiom Gas Engineering",
-   "display_name": "Axiom Gas Engineering",
-   "type": "SME",
-   "sub_type": "NSE SME",
-   "sector": "Oil, Gas & Consumable Fuels",
-   "industry": "LPG/CNG/PNG/LNG Supplier",
-   "status": "Closed",
-   "stage": "live",
-   "dates_tba": false,
-   "is_listed": true,
-   "logo": "https://www.ipoguru.in/storage/logos/axiom-gas-engineering-sme-ipo.webp",
-   "open_date": "2026-09-18",
-   "close_date": "2026-09-22",
-   "allotment_date": "2026-09-23",
-   "listing_date": "2026-09-25",
-   "price_band": "51-54",
-   "price_min": 51,
-   "price_max": 54,
-   "issue_price": "54",
-   "issue_size": "50.75",
-   "lot_size": 2000,
-   "min_investment": 108000,
-   "gmp": {
-    "price": "0",
-    "percentage": "0.00",
-    "kostak": null,
-    "subject_to_sauda": "0",
-    "estimated_listing_price": 54,
-    "updated_at": "2026-09-25T02:54:05.000000Z",
-    "updated_at_label": "25 Sep 2026, 08:24 AM IST"
-   },
-   "subscription_total": "1.45",
-   "listing_price": "54.75",
-   "listing_gain_percent": 1.39,
-   "cmp": "41.90",
-   "current_gain_percent": -22.41,
-   "web_url": "https://www.ipoguru.in/ipo/axiom-gas-engineering-sme-ipo",
    "has_details": false,
    "has_company": false
   }

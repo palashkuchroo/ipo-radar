@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T08:18:21.364Z",
+ "fetched_at": "2026-12-19T04:18:22.429Z",
  "plan": "free",
  "data": {
   "slug": "apar-advertisers-sme-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "BSE SME",
   "sector": "Media, Entertainment & Publication",
   "industry": "Advertising & Media Agencies",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -26,7 +26,7 @@
    "listing_date": "2026-12-28"
   },
   "issue": {
-   "issue_size": "18.74",
+   "issue_size": "18.8",
    "issue_price": "75",
    "price_band": "71-75",
    "price_min": 71,
@@ -37,29 +37,29 @@
    "sale_type": "Fresh capital only",
    "listing_on": "BSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8156",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": "2.5",
+   "percentage": "3.33",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 75,
-   "updated_at": "2026-12-15T08:18:14.000000Z",
-   "updated_at_label": "15 Dec 2026, 01:48 PM IST"
+   "estimated_listing_price": 77.5,
+   "updated_at": "2026-12-19T04:06:07.000000Z",
+   "updated_at_label": "19 Dec 2026, 09:36 AM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "1.68",
+   "qib": "1.68",
+   "nii": "1.67",
+   "retail": "1.69",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
-   "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "applications": "483",
+   "updated_at": "2026-12-19T02:45:23.000000Z",
+   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
