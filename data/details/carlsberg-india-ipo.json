@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T06:18:22.421Z",
+ "fetched_at": "2026-12-19T10:18:21.656Z",
  "plan": "free",
  "data": {
   "slug": "carlsberg-india-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "90",
-   "percentage": "21.18",
+   "price": "91",
+   "percentage": "21.41",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 515,
-   "updated_at": "2026-12-17T03:30:17.000000Z",
-   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
+   "estimated_listing_price": 516,
+   "updated_at": "2026-12-19T10:06:07.000000Z",
+   "updated_at_label": "19 Dec 2026, 03:36 PM IST"
   },
   "subscription_summary": {
-   "total": "1.27",
-   "qib": "0.22",
-   "nii": "2.52",
-   "retail": "1.33",
+   "total": "2.32",
+   "qib": "0.28",
+   "nii": "5.44",
+   "retail": "2.15",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-18T06:15:34.000000Z",
-   "updated_at_label": "18 Dec 2026, 11:45 AM IST"
+   "updated_at": "2026-12-19T02:45:22.000000Z",
+   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
