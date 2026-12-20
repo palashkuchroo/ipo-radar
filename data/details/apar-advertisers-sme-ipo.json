@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T04:18:22.429Z",
+ "fetched_at": "2026-12-20T08:18:22.318Z",
  "plan": "free",
  "data": {
   "slug": "apar-advertisers-sme-ipo",
@@ -41,13 +41,13 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "2.5",
-   "percentage": "3.33",
+   "price": "1",
+   "percentage": "1.33",
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 77.5,
-   "updated_at": "2026-12-19T04:06:07.000000Z",
-   "updated_at_label": "19 Dec 2026, 09:36 AM IST"
+   "estimated_listing_price": 76,
+   "updated_at": "2026-12-20T08:18:18.000000Z",
+   "updated_at_label": "20 Dec 2026, 01:48 PM IST"
   },
   "subscription_summary": {
    "total": "1.68",
@@ -57,9 +57,9 @@
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
-   "applications": "483",
-   "updated_at": "2026-12-19T02:45:23.000000Z",
-   "updated_at_label": "19 Dec 2026, 08:15 AM IST"
+   "applications": "484",
+   "updated_at": "2026-12-20T04:24:43.000000Z",
+   "updated_at_label": "20 Dec 2026, 09:54 AM IST"
   },
   "listing": {
    "listing_price": null,
