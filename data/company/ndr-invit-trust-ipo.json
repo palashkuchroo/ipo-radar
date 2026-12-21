@@ -1,0 +1,100 @@
+{
+ "slug": "ndr-invit-trust-ipo",
+ "fetched_at": "2026-12-21T06:19:50.145Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "NDR InvIT Trust is an infrastructure investment trust that owns and operates warehousing and industrial park assets across India, leasing space to a diversified set of tenants. It provides storage and logistics infrastructure to manufacturers, e‑commerce players and other businesses.",
+  "business": [
+   "Warehousing assets",
+   "Industrial park facilities",
+   "Lease rental income",
+   "Asset acquisition and portfolio expansion",
+   "Management of income‑generating real‑estate"
+  ],
+  "founded": null,
+  "location": null,
+  "promoters": "NDR Warehousing Private Limited (sponsor)",
+  "promoter_holding_pre": 0,
+  "promoter_holding_post": 0,
+  "issue": {
+   "fresh_cr": 450,
+   "ofs_cr": 300
+  },
+  "objects": [
+   {
+    "purpose": "Acquisition of NDR Advanced Storage Private Limited and NDR Storewell Warehousing LLP to expand and diversify the warehousing portfolio",
+    "amount_cr": 381.8
+   }
+  ],
+  "projects": [
+   "Acquisition of NDR Advanced Storage Private Limited",
+   "Acquisition of NDR Storewell Warehousing LLP",
+   "Geographic expansion across 18 cities",
+   "Development of new warehousing space (0.66 m sq ft proposed)",
+   "Enhancement of portfolio scale and tenant mix"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 420.23,
+     "pat": 113.44,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 324.11,
+     "pat": 136.73,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 4.819,
+     "pat": 1.855,
+     "ebitda": null,
+     "net_worth": null,
+     "total_debt": null,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "India's third‑largest warehousing platform by potential leasable area",
+   "Well‑diversified assets across sectors and tenants",
+   "Strategic locations in major consumption and manufacturing hubs",
+   "Experienced management backed by a renowned sponsor",
+   "Strong pipeline of potential right‑of‑first‑offer (ROFO) assets"
+  ],
+  "risks": [],
+  "sources": [
+   {
+    "title": "NDR InvIT Trust fixes IPO price band at Rs 144-145 per unit; Rs 750 crore issue to open on Dec 18",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/ndr-invit-trust-fixes-ipo-price-band-at-rs-144-145-per-unit-rs-750-crore-issue-to-open-on-dec-18/articleshow/136759921.cms"
+   },
+   {
+    "title": "NDR INVIT Trust IPO - Issue Date, Price, Lot Size, Analysis & Details",
+    "url": "https://www.bajajfinserv.in/investments/ndr-invit-trust-ipo"
+   },
+   {
+    "title": "in.mpms.mufg.com",
+    "url": "https://in.mpms.mufg.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
