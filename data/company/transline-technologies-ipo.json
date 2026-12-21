@@ -1,0 +1,115 @@
+{
+ "slug": "transline-technologies-ipo",
+ "fetched_at": "2026-12-21T04:18:34.039Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Transline Technologies Ltd. is a Delhi‑based provider of video surveillance and biometric solutions that designs, develops and deploys integrated security systems and AI‑driven software. It serves government agencies, PSUs, smart‑city authorities and private enterprises through project‑based contracts, SaaS subscriptions and hardware sales.",
+  "business": [
+   "Video surveillance systems (IP cameras, AI analytics, command‑and‑control centres)",
+   "Biometric authentication platforms (iris, fingerprint, palm‑vein, facial recognition)",
+   "AI‑driven software products (StorePulse, CamStore, CheckCam, IDOne, CamPulse)",
+   "Software‑as‑a‑Service (SaaS) subscriptions",
+   "Technical services (annual maintenance, managed support, system integration)"
+  ],
+  "founded": "2001",
+  "location": "New Delhi, Delhi",
+  "promoters": "Amita Gupta, Arun Gupta (HUF), RKG Enterprises Pvt Ltd, Drishti Gupta",
+  "promoter_holding_pre": 70.81,
+  "promoter_holding_post": 52.81,
+  "issue": {
+   "fresh_cr": 0,
+   "ofs_cr": 429.07
+  },
+  "objects": [
+   {
+    "purpose": "Offer‑for‑Sale of promoter and other selling shareholders' shares",
+    "amount_cr": 429.07
+   }
+  ],
+  "projects": [
+   "Integrated command‑and‑control centre for 151 railway stations across 8+ states",
+   "Supply of over 2,200 biometric kits and computing devices for e‑KYC and attendance",
+   "Development of Automatic Number Plate Recognition solution for NHAI’s tolling framework",
+   "Order book of ₹1,400.23 million as of Sep‑2026",
+   "AI video‑analytics platform StorePulse",
+   "Real‑time video compression solution CamStore"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 226.34,
+     "pat": 35.47,
+     "ebitda": 52.27,
+     "net_worth": 83.7,
+     "total_debt": 41.43,
+     "total_assets": 219.5
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 371.91,
+     "pat": 48.33,
+     "ebitda": 79.37,
+     "net_worth": 178.56,
+     "total_debt": 86.08,
+     "total_assets": 397.47
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 489.8,
+     "pat": 70.28,
+     "ebitda": 109.23,
+     "net_worth": 249.09,
+     "total_debt": 110.71,
+     "total_assets": 548.11
+    }
+   ]
+  },
+  "market_cap_cr": 2376.39,
+  "strengths": [
+   "Established presence in video surveillance and biometric solutions",
+   "Diversified portfolio of technology solutions",
+   "Proprietary software and strong in‑house R&D capabilities",
+   "Experience across multiple end‑use sectors (government, PSUs, private)",
+   "Integrated project delivery capabilities"
+  ],
+  "risks": [
+   "Heavy dependence on government contracts; tender‑based revenue may be volatile",
+   "Reliance on third‑party suppliers for cameras, biometric devices and IT equipment",
+   "High concentration of revenue from a few customers (top 10 customers ~71% FY26)",
+   "Working‑capital intensive model requiring earnest money deposits and performance guarantees",
+   "Negative operating cash‑flows in recent years limiting ability to fund working capital and repay debt"
+  ],
+  "sources": [
+   {
+    "title": "Transline Technologies IPO to open on December 28; 1.61 crore shares on offer through OFS",
+    "url": "https://www.moneycontrol.com/news/business/ipo/transline-technologies-ipo-to-open-on-december-28-1-61-crore-shares-on-offer-through-ofs-14107219.html"
+   },
+   {
+    "title": "Transline Technologies IPO – Details, Issue Size, Shareholding, Financials",
+    "url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/"
+   },
+   {
+    "title": "Transline Technologies Limited IPO – Objects, Risk Factors, Financials",
+    "url": "https://www.ipo360.in/company/transline-technologies-limited-ipo"
+   },
+   {
+    "title": "www.ptinews.com",
+    "url": "https://www.ptinews.com/story/business/transline-technologies-sets-price-band-at-rs-252-265-per-share;-issue-opens-on-dec-28/4377349"
+   },
+   {
+    "title": "www.translineindia.com",
+    "url": "https://www.translineindia.com"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
