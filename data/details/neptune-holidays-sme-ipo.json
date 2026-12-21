@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T10:18:20.125Z",
+ "fetched_at": "2026-12-21T13:18:22.169Z",
  "plan": "free",
  "data": {
   "slug": "neptune-holidays-sme-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "BSE SME",
   "sector": "Consumer Services",
   "industry": "Tour, Travel Related Services",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -37,7 +37,7 @@
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8162",
    "nse_symbol": null
   },
   "gmp": {
@@ -46,20 +46,20 @@
    "kostak": null,
    "subject_to_sauda": null,
    "estimated_listing_price": 72,
-   "updated_at": "2026-12-17T03:30:18.000000Z",
-   "updated_at_label": "17 Dec 2026, 09:00 AM IST"
+   "updated_at": "2026-12-21T13:06:15.000000Z",
+   "updated_at_label": "21 Dec 2026, 06:36 PM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "0.02",
+   "qib": "0.00",
+   "nii": "0.01",
+   "retail": "0.02",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
-   "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "applications": "22",
+   "updated_at": "2026-12-21T13:01:10.000000Z",
+   "updated_at_label": "21 Dec 2026, 06:31 PM IST"
   },
   "listing": {
    "listing_price": null,
