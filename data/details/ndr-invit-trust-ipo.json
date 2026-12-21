@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-21T06:18:28.901Z",
+ "plan": "free",
+ "data": {
+  "slug": "ndr-invit-trust-ipo",
+  "name": "NDR InvIT Trust",
+  "display_name": "NDR InvIT Trust",
+  "type": "Mainboard",
+  "sub_type": "Trust",
+  "sector": null,
+  "industry": null,
+  "status": "Open",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/ndr-invit-trust-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "allotment_date": "2026-12-28",
+   "refund_date": "2026-12-29",
+   "credit_to_demat_date": "2026-12-29",
+   "listing_date": "2026-12-31"
+  },
+  "issue": {
+   "issue_size": "750",
+   "issue_price": "145",
+   "price_band": "144-145",
+   "price_min": 144,
+   "price_max": 145,
+   "face_value": null,
+   "lot_size": 103,
+   "min_investment": 14935,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": "8157",
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 145,
+   "updated_at": "2026-12-21T05:54:08.000000Z",
+   "updated_at_label": "21 Dec 2026, 11:24 AM IST"
+  },
+  "subscription_summary": {
+   "total": "0.05",
+   "qib": "0.00",
+   "nii": "0.10",
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": "2026-12-21T06:15:30.000000Z",
+   "updated_at_label": "21 Dec 2026, 11:45 AM IST"
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/ndr-invit-trust-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
