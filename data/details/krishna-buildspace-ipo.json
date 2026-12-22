@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T06:18:17.466Z",
+ "fetched_at": "2026-12-22T08:18:26.269Z",
  "plan": "free",
  "data": {
   "slug": "krishna-buildspace-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Construction",
   "industry": "Civil Construction",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -32,34 +32,34 @@
    "price_min": 129,
    "price_max": 136,
    "face_value": "10",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 110,
+   "min_investment": 14960,
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8163",
    "nse_symbol": null
   },
   "gmp": {
-   "price": null,
-   "percentage": null,
-   "kostak": null,
+   "price": "7",
+   "percentage": "5.15",
+   "kostak": "275",
    "subject_to_sauda": null,
-   "estimated_listing_price": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "estimated_listing_price": 143,
+   "updated_at": "2026-12-22T07:36:34.000000Z",
+   "updated_at_label": "22 Dec 2026, 01:06 PM IST"
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
-   "shareholder": null,
+   "total": "0.23",
+   "qib": "0.19",
+   "nii": "0.15",
+   "retail": "0.28",
+   "employee": "0",
+   "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-22T08:16:25.000000Z",
+   "updated_at_label": "22 Dec 2026, 01:46 PM IST"
   },
   "listing": {
    "listing_price": null,
