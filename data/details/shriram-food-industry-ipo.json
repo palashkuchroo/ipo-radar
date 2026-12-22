@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-12-22T13:18:24.162Z",
+ "plan": "free",
+ "data": {
+  "slug": "shriram-food-industry-ipo",
+  "name": "Shriram Food Industry",
+  "display_name": "Shriram Food Industry",
+  "type": "Mainboard",
+  "sub_type": "Equity",
+  "sector": null,
+  "industry": null,
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/shriram-food-industry-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "allotment_date": "2026-12-31",
+   "refund_date": "2027-01-01",
+   "credit_to_demat_date": "2027-01-01",
+   "listing_date": "2027-01-04"
+  },
+  "issue": {
+   "issue_size": "150.43",
+   "issue_price": "57",
+   "price_band": "52-57",
+   "price_min": 52,
+   "price_max": 57,
+   "face_value": "10",
+   "lot_size": 260,
+   "min_investment": 14820,
+   "sale_type": "Fresh capital cum OFS",
+   "listing_on": "BSE, NSE",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": "0",
+   "percentage": "0.00",
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": 57,
+   "updated_at": "2026-12-22T13:06:20.000000Z",
+   "updated_at_label": "22 Dec 2026, 06:36 PM IST"
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/shriram-food-industry-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+  }
+ }
+}
