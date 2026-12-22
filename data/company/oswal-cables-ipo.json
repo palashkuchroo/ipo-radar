@@ -1,0 +1,121 @@
+{
+ "slug": "oswal-cables-ipo",
+ "fetched_at": "2026-12-22T10:18:40.090Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Oswal Cables Limited is an integrated manufacturer of high‑voltage conductors and cables serving the energy transmission, distribution, renewable‑energy, railway and industrial sectors. It supplies its products to domestic utilities and exporters across more than 20 Indian states and 24 countries.",
+  "business": [
+   "High‑voltage conductors (up to 765 kV)",
+   "High‑voltage power cables",
+   "Low‑voltage and building‑wire cables",
+   "Railway signalling cables",
+   "Renewable‑energy assets (wind & solar power plants)"
+  ],
+  "founded": "1971",
+  "location": "Jaipur, Rajasthan",
+  "promoters": "Puneet Talera and Gaurav Talera (Talera family)",
+  "promoter_holding_pre": 93,
+  "promoter_holding_post": 75.04,
+  "issue": {
+   "fresh_cr": 300,
+   "ofs_cr": 135
+  },
+  "objects": [
+   {
+    "purpose": "Funding capital‑expenditure for a new manufacturing project (Jaipur Unit II)",
+    "amount_cr": 178.7
+   },
+   {
+    "purpose": "Repayment / pre‑payment of borrowings",
+    "amount_cr": 48
+   }
+  ],
+  "projects": [
+   "Setting up a new manufacturing unit (Jaipur Unit II) at Mahindra World City, Jaipur",
+   "Capacity expansion to 146,200 KMPA of cables (adding 18,000 KMPA MV/LV and 100,000 KMPA building & solar‑DC cables)",
+   "Operating four windmills (4 MW) and two solar plants (7.5 MW)",
+   "Acquisition of Ecogen Renewable Private Ltd (subsidiary as of March 2026)",
+   "Expansion of existing Jaipur Unit I capacity",
+   "Export‑focused growth to 24 countries"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 487.75,
+     "pat": 26.74,
+     "ebitda": 34.28,
+     "net_worth": 78.95,
+     "total_debt": 104.34,
+     "total_assets": 304.73
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 630.42,
+     "pat": 29.77,
+     "ebitda": 53.63,
+     "net_worth": 108.58,
+     "total_debt": 118.43,
+     "total_assets": 342.5
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 614.77,
+     "pat": 28.93,
+     "ebitda": 56.97,
+     "net_worth": 137.45,
+     "total_debt": 233.32,
+     "total_assets": 571.66
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-09-30",
+     "revenue": 657.11,
+     "pat": 44.23,
+     "ebitda": 67.42,
+     "net_worth": 181.77,
+     "total_debt": 314.13,
+     "total_assets": 806.8
+    }
+   ]
+  },
+  "market_cap_cr": 2303.4,
+  "strengths": [
+   "Comprehensive product portfolio covering high‑voltage to low‑voltage cables",
+   "Strong manufacturing capabilities with two operational units and a third under implementation",
+   "High entry barriers and approvals from over 50 customers",
+   "Established export presence (67 % of revenue from exports)",
+   "Long‑standing relationships with repeat customers"
+  ],
+  "risks": [
+   "Revenue concentration – over 68 % from top 10 customers",
+   "Industry concentration – >83 % of revenue from energy transmission & distribution",
+   "Dependence on a limited number of raw‑material suppliers (top 10)",
+   "Geographic concentration of sales in a few Indian states",
+   "Heavy reliance on the Jaipur manufacturing unit"
+  ],
+  "sources": [
+   {
+    "title": "Oswal Cables sets IPO price band at Rs 100-106, aims to raise Rs 435 crore",
+    "url": "https://www.moneycontrol.com/news/business/ipo/oswal-cables-sets-ipo-price-band-at-rs-100-106-aims-to-raise-rs-435-crore-at-rs-2-300-crore-valuation-14108917.html"
+   },
+   {
+    "title": "Oswal Cables IPO – Details, Objects, Shareholding, Financials",
+    "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/"
+   },
+   {
+    "title": "Oswal Cables IPO: Fundamentals (DRHP) – Business, Financials & Risks",
+    "url": "https://ipolytics.in/ipo/oswal-cables-limited-ipo/fundamentals/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}

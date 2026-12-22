@@ -1,0 +1,122 @@
+{
+ "slug": "shriram-food-industry-ipo",
+ "fetched_at": "2026-12-22T10:19:53.643Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Shriram Food Industry Ltd is a Nagpur‑based rice exporter that sells parboiled, white and broken rice and related by‑products to bulk buyers overseas and in India, operating on a B2B model.",
+  "business": [
+   "Parboiled rice",
+   "White rice",
+   "Broken rice",
+   "Rice bran and other by‑products",
+   "Integrated rice milling and export trading"
+  ],
+  "founded": "2014",
+  "location": "Nagpur, Maharashtra",
+  "promoters": "Orient Dealtrade Private Limited, Greta Industries Pte Limited, Anup Ramavtar Goyal, Nitesh Chaudhari, Aman Anup Goyal",
+  "promoter_holding_pre": 93.45,
+  "promoter_holding_post": null,
+  "issue": {
+   "fresh_cr": 120.79,
+   "ofs_cr": 29.64
+  },
+  "objects": [
+   {
+    "purpose": "Repay borrowings",
+    "amount_cr": 70
+   },
+   {
+    "purpose": "General corporate purposes",
+    "amount_cr": 80.43
+   }
+  ],
+  "projects": [
+   "Integrated rice mill at Marodi, Nagpur",
+   "Land acquisition advance of ₹181.88 million",
+   "Bonus issue (25:10) June 2025",
+   "Expansion of broker network (200+ brokers)",
+   "Export to >33 countries"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY23",
+     "period_end": "2023-03-31",
+     "revenue": 1259.66,
+     "pat": 33.91,
+     "ebitda": 54.56,
+     "net_worth": 890.59,
+     "total_debt": 711.64,
+     "total_assets": null
+    },
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 660.45,
+     "pat": 14.48,
+     "ebitda": 27.82,
+     "net_worth": 1029.57,
+     "total_debt": 240.29,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 1359.45,
+     "pat": 42.76,
+     "ebitda": 73.55,
+     "net_worth": 1456.91,
+     "total_debt": 2223.64,
+     "total_assets": null
+    }
+   ]
+  },
+  "market_cap_cr": null,
+  "strengths": [
+   "Hybrid model of trading plus own processing",
+   "Broker network of over 200 mandis",
+   "Exports to more than 33 countries",
+   "Profit after tax grew from FY23 to FY25",
+   "High promoter holding pre‑issue (93.45%)"
+  ],
+  "risks": [
+   "Export policy bans/duties can halve revenue",
+   "Negative operating cash flow in FY25",
+   "Revenue concentration: top ten customers ~66% of FY25 revenue",
+   "Reliance on third‑party processors for rice supply",
+   "Revenue concentration in a few destination countries"
+  ],
+  "sources": [
+   {
+    "title": "IPO Alert: Shriram Food Industry IPO Opens Dec 28, 2026 to Raise ₹150.43 Crore",
+    "url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/shriram-food-industry-ipo/33054/"
+   },
+   {
+    "title": "Shriram Food Industry IPO – DRHP Study, Financials and Risks",
+    "url": "https://newboard.in/ipo/shriram-food-industry"
+   },
+   {
+    "title": "Rice exporter Shriram Food Industry files IPO papers to raise funds for debt reduction",
+    "url": "https://www.moneycontrol.com/news/business/ipo/rice-exporter-shriram-food-industry-files-ipo-papers-to-raise-funds-for-debt-reduction-13544000.html"
+   },
+   {
+    "title": "www.sebi.gov.in",
+    "url": "https://www.sebi.gov.in/filings/public-issues/sep-2025/shriram-food-industry-limited_96783.html"
+   },
+   {
+    "title": "www.shriramfood.com",
+    "url": "https://www.shriramfood.com/drhp-av/"
+   },
+   {
+    "title": "www.ipoplatform.com",
+    "url": "https://www.ipoplatform.com/ipo/shriram-food-industry-ipo/4309"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
