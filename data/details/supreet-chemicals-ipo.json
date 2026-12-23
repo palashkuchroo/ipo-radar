@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T04:18:18.248Z",
+ "fetched_at": "2026-12-23T13:18:20.901Z",
  "plan": "free",
  "data": {
   "slug": "supreet-chemicals-ipo",
@@ -34,32 +34,32 @@
    "face_value": "2",
    "lot_size": 105,
    "min_investment": 14910,
-   "sale_type": null,
+   "sale_type": "Fresh capital only",
    "listing_on": "BSE, NSE",
    "employee_discount": null,
    "bse_scrip_code": "8166",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "15",
-   "percentage": "10.56",
-   "kostak": "300,,3200",
+   "price": null,
+   "percentage": null,
+   "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 157,
-   "updated_at": "2026-12-22T03:36:04.000000Z",
-   "updated_at_label": "22 Dec 2026, 09:06 AM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.00",
-   "qib": "0.00",
-   "nii": "0.00",
-   "retail": "0.00",
+   "total": "2.44",
+   "qib": "1.92",
+   "nii": "4.39",
+   "retail": "1.91",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-22T02:46:47.000000Z",
-   "updated_at_label": "22 Dec 2026, 08:16 AM IST"
+   "updated_at": "2026-12-23T13:00:39.000000Z",
+   "updated_at_label": "23 Dec 2026, 06:30 PM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +80,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
   }
  }
 }
