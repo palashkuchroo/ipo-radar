@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T10:18:19.791Z",
+ "fetched_at": "2026-12-23T06:18:26.688Z",
  "plan": "free",
  "data": {
   "slug": "ecofuel-systems-india-sme-ipo",
@@ -34,32 +34,32 @@
    "face_value": "10",
    "lot_size": 1200,
    "min_investment": 129600,
-   "sale_type": null,
+   "sale_type": "Fresh capital only",
    "listing_on": "NSE SME",
    "employee_discount": null,
    "bse_scrip_code": "ECOFUEL",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "10",
-   "percentage": "9.26",
+   "price": null,
+   "percentage": null,
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 118,
-   "updated_at": "2026-12-21T10:06:10.000000Z",
-   "updated_at_label": "21 Dec 2026, 03:36 PM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0",
-   "qib": "0",
-   "nii": "0",
-   "retail": "0",
-   "employee": "0",
+   "total": "1.62",
+   "qib": "4.35",
+   "nii": "1.7",
+   "retail": "1.53",
+   "employee": null,
    "shareholder": null,
    "anchor": null,
-   "applications": "203",
-   "updated_at": "2026-12-21T10:18:16.000000Z",
-   "updated_at_label": "21 Dec 2026, 03:48 PM IST"
+   "applications": "2586",
+   "updated_at": "2026-12-23T06:16:03.000000Z",
+   "updated_at_label": "23 Dec 2026, 11:46 AM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +80,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
   }
  }
 }
