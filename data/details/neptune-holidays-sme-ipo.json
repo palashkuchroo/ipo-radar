@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T13:18:22.169Z",
+ "fetched_at": "2026-12-23T10:18:23.763Z",
  "plan": "free",
  "data": {
   "slug": "neptune-holidays-sme-ipo",
@@ -41,25 +41,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": null,
+   "percentage": null,
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 72,
-   "updated_at": "2026-12-21T13:06:15.000000Z",
-   "updated_at_label": "21 Dec 2026, 06:36 PM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.02",
-   "qib": "0.00",
-   "nii": "0.01",
-   "retail": "0.02",
-   "employee": "0",
-   "shareholder": "0",
+   "total": "1.19",
+   "qib": "2.46",
+   "nii": "4.00",
+   "retail": "0.23",
+   "employee": null,
+   "shareholder": null,
    "anchor": null,
-   "applications": "22",
-   "updated_at": "2026-12-21T13:01:10.000000Z",
-   "updated_at_label": "21 Dec 2026, 06:31 PM IST"
+   "applications": "497",
+   "updated_at": "2026-12-23T10:18:18.000000Z",
+   "updated_at_label": "23 Dec 2026, 03:48 PM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +80,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
   }
  }
 }
