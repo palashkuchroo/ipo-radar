@@ -1,0 +1,128 @@
+{
+ "slug": "utazzo-services-sme-ipo",
+ "fetched_at": "2026-12-23T08:18:27.555Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Utazzo Services Limited provides comprehensive travel and holiday solutions to individual, family, high‑net‑worth and corporate clients. It offers customized domestic and international holiday packages, group tours, corporate and MICE travel, airline and hotel bookings, visa assistance and travel insurance.",
+  "business": [
+   "Holiday packages (leisure & luxury)",
+   "Group tours and corporate/MICE travel programmes",
+   "Airline and hotel bookings",
+   "Visa assistance and travel insurance",
+   "Digital booking platform and experience centres"
+  ],
+  "founded": "2012",
+  "location": "New Delhi, Delhi",
+  "promoters": "Ashutosh Dwivedi and Prachi Dwivedi",
+  "promoter_holding_pre": 91.94,
+  "promoter_holding_post": 67.45,
+  "issue": {
+   "fresh_cr": 16.61,
+   "ofs_cr": 0
+  },
+  "objects": [
+   {
+    "purpose": "Working Capital Requirement",
+    "amount_cr": 11
+   },
+   {
+    "purpose": "Capital expenditure for extension and scaling of proprietary technology platform",
+    "amount_cr": 0.5
+   },
+   {
+    "purpose": "General Corporate Purpose",
+    "amount_cr": 2.62
+   },
+   {
+    "purpose": "Issue Expenses",
+    "amount_cr": 3.37
+   }
+  ],
+  "projects": [
+   "Extension and scaling of proprietary technology platform",
+   "Expansion of omni‑channel distribution network (digital platform & experience centres)",
+   "Enhancement of corporate & MICE travel capabilities",
+   "Introduction of new luxury holiday packages",
+   "Strengthening supplier partnerships"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "restated consolidated",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2024-03-31",
+     "revenue": 19.59,
+     "pat": 2.35,
+     "ebitda": 3.6,
+     "net_worth": 3.54,
+     "total_debt": 1.9,
+     "total_assets": 7.36
+    },
+    {
+     "label": "FY25",
+     "period_end": "2025-03-31",
+     "revenue": 20.22,
+     "pat": 0.97,
+     "ebitda": 1.57,
+     "net_worth": 6.93,
+     "total_debt": 0.22,
+     "total_assets": 8.68
+    },
+    {
+     "label": "FY26",
+     "period_end": "2026-03-31",
+     "revenue": 22.27,
+     "pat": 4.22,
+     "ebitda": 5.95,
+     "net_worth": 10.32,
+     "total_debt": 1.72,
+     "total_assets": 14.26
+    },
+    {
+     "label": "6M FY26",
+     "period_end": "2026-06-30",
+     "revenue": 5.55,
+     "pat": 1.12,
+     "ebitda": 1.64,
+     "net_worth": 11.44,
+     "total_debt": 4.08,
+     "total_assets": 18.02
+    }
+   ]
+  },
+  "market_cap_cr": 65.67,
+  "strengths": [
+   "Strong repeat and referral‑based customer network",
+   "Established corporate clientele across multiple industries",
+   "Diversified portfolio of domestic, international, luxury and group travel services",
+   "Experienced management team with deep industry expertise",
+   "Omni‑channel distribution supported by digital platforms and experience centres"
+  ],
+  "risks": [
+   "High customer concentration – top 10 customers account for >60% of FY25 revenue",
+   "Profit swings – PAT varied from Rs 0.15 cr in FY23 to Rs 2.35 cr in FY24",
+   "EBITDA margin volatility across years",
+   "Trade receivables rose sharply to Rs 8.38 cr by Dec 2025",
+   "Operating cash flow negative in FY25 and nine‑month period"
+  ],
+  "sources": [
+   {
+    "title": "Utazzo Services IPO – Chittorgarh",
+    "url": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/"
+   },
+   {
+    "title": "Utazzo Services IPO Date & DRHP Details – IPO Guru",
+    "url": "https://www.ipoguru.in/ipo/utazzo-services-sme-ipo"
+   },
+   {
+    "title": "www.utazzo.com",
+    "url": "https://www.utazzo.com/"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
