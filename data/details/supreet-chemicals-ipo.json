@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T13:18:20.901Z",
+ "fetched_at": "2026-12-24T10:18:21.071Z",
  "plan": "free",
  "data": {
   "slug": "supreet-chemicals-ipo",
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "2.44",
-   "qib": "1.92",
-   "nii": "4.39",
-   "retail": "1.91",
+   "total": "39.26",
+   "qib": "24.54",
+   "nii": "115.55",
+   "retail": "14.97",
    "employee": "0",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-23T13:00:39.000000Z",
-   "updated_at_label": "23 Dec 2026, 06:30 PM IST"
+   "updated_at": "2026-12-24T10:18:17.000000Z",
+   "updated_at_label": "24 Dec 2026, 03:48 PM IST"
   },
   "listing": {
    "listing_price": null,
