@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T06:18:36.528Z",
+ "fetched_at": "2026-12-24T04:18:33.521Z",
  "plan": "free",
  "data": {
   "slug": "sagar-defence-engineering-ipo",
@@ -36,30 +36,30 @@
    "min_investment": 14994,
    "sale_type": "Fresh capital and offer for sale",
    "listing_on": "BSE, NSE",
-   "employee_discount": null,
+   "employee_discount": "Rs 9.00 per share",
    "bse_scrip_code": "8165",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "2.5",
-   "percentage": "2.55",
+   "price": null,
+   "percentage": null,
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 100.5,
-   "updated_at": "2026-12-22T05:54:23.000000Z",
-   "updated_at_label": "22 Dec 2026, 11:24 AM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.05",
+   "total": "0.25",
    "qib": "0.00",
-   "nii": "0.04",
-   "retail": "0.21",
-   "employee": "1.21",
+   "nii": "0.29",
+   "retail": "0.94",
+   "employee": "2.16",
    "shareholder": "0",
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-22T06:16:21.000000Z",
-   "updated_at_label": "22 Dec 2026, 11:46 AM IST"
+   "updated_at": "2026-12-24T02:45:57.000000Z",
+   "updated_at_label": "24 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +80,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
   }
  }
 }
