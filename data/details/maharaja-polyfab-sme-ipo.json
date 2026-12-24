@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T04:18:25.161Z",
+ "fetched_at": "2026-12-24T08:18:22.644Z",
  "plan": "free",
  "data": {
   "slug": "maharaja-polyfab-sme-ipo",
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.36",
+   "total": "1.15",
    "qib": null,
-   "nii": "0",
-   "retail": "0.4",
+   "nii": "0.01",
+   "retail": "1.59",
    "employee": null,
    "shareholder": null,
    "anchor": null,
-   "applications": "322",
-   "updated_at": "2026-12-23T02:46:35.000000Z",
-   "updated_at_label": "23 Dec 2026, 08:16 AM IST"
+   "applications": "1274",
+   "updated_at": "2026-12-24T08:18:17.000000Z",
+   "updated_at_label": "24 Dec 2026, 01:48 PM IST"
   },
   "listing": {
    "listing_price": null,
