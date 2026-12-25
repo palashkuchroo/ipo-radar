@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T13:18:24.162Z",
+ "fetched_at": "2026-12-25T08:18:22.781Z",
  "plan": "free",
  "data": {
   "slug": "shriram-food-industry-ipo",
@@ -7,8 +7,8 @@
   "display_name": "Shriram Food Industry",
   "type": "Mainboard",
   "sub_type": "Equity",
-  "sector": null,
-  "industry": null,
+  "sector": "Fast Moving Consumer Goods",
+  "industry": "Other Agricultural Products",
   "status": "Upcoming",
   "stage": "live",
   "dates_tba": false,
@@ -26,7 +26,7 @@
    "listing_date": "2027-01-04"
   },
   "issue": {
-   "issue_size": "150.43",
+   "issue_size": "150.48",
    "issue_price": "57",
    "price_band": "52-57",
    "price_min": 52,
@@ -36,18 +36,18 @@
    "min_investment": 14820,
    "sale_type": "Fresh capital cum OFS",
    "listing_on": "BSE, NSE",
-   "employee_discount": null,
-   "bse_scrip_code": null,
+   "employee_discount": "Rs 5.00 per share",
+   "bse_scrip_code": "8174",
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": null,
+   "percentage": null,
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 57,
-   "updated_at": "2026-12-22T13:06:20.000000Z",
-   "updated_at_label": "22 Dec 2026, 06:36 PM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
    "total": null,
@@ -80,7 +80,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
   }
  }
 }
