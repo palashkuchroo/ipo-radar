@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T08:18:20.267Z",
+ "fetched_at": "2026-12-25T10:18:26.414Z",
  "plan": "free",
  "data": {
   "slug": "utazzo-services-sme-ipo",
@@ -32,12 +32,12 @@
    "price_min": 63,
    "price_max": 63,
    "face_value": "10",
-   "lot_size": null,
-   "min_investment": null,
+   "lot_size": 2000,
+   "min_investment": 126000,
    "sale_type": "Fresh capital only",
    "listing_on": "BSE SME",
    "employee_discount": null,
-   "bse_scrip_code": null,
+   "bse_scrip_code": "8177",
    "nse_symbol": null
   },
   "gmp": {
