@@ -9221,6 +9221,12 @@
    "gmp": null,
    "pct": null,
    "sub": 3.89
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 3.89
   }
  ],
  "neptune-holidays-sme-ipo": [
@@ -9523,6 +9529,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.12
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.12
   }
  ],
  "sagar-defence-engineering-ipo": [
@@ -9813,6 +9825,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.74
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.74
   }
  ],
  "supreet-chemicals-ipo": [
@@ -10094,6 +10112,12 @@
   },
   {
    "t": "2026-12-28T04:17:28.246Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 42.69
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
    "gmp": null,
    "pct": null,
    "sub": 42.69
@@ -10381,6 +10405,12 @@
    "gmp": null,
    "pct": null,
    "sub": 6.52
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 6.52
   }
  ],
  "maharaja-polyfab-sme-ipo": [
@@ -10665,6 +10695,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.32
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.32
   }
  ],
  "transline-technologies-ipo": [
@@ -10733,6 +10769,12 @@
    "gmp": null,
    "pct": null,
    "sub": 0
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 0.48
   }
  ],
  "ndr-invit-trust-ipo": [
@@ -10945,6 +10987,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.29
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.29
   }
  ],
  "conceptia-technologies-sme-ipo": [
@@ -11043,6 +11091,12 @@
    "gmp": null,
    "pct": null,
    "sub": 0
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 5.68
   }
  ],
  "oswal-cables-ipo": [
@@ -11063,6 +11117,12 @@
    "gmp": null,
    "pct": null,
    "sub": 0
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 0.15
   }
  ],
  "shriram-food-industry-ipo": [
@@ -11083,11 +11143,23 @@
    "gmp": null,
    "pct": null,
    "sub": 0
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 0.66
   }
  ],
  "utazzo-services-sme-ipo": [
   {
    "t": "2026-12-28T04:17:28.246Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 0
+  },
+  {
+   "t": "2026-12-28T06:17:22.576Z",
    "gmp": null,
    "pct": null,
    "sub": 0
