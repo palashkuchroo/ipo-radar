@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T08:18:18.354Z",
+ "fetched_at": "2026-12-28T08:18:21.312Z",
  "plan": "free",
  "data": {
   "slug": "shriram-food-industry-ipo",
@@ -9,7 +9,7 @@
   "sub_type": "Equity",
   "sector": "Fast Moving Consumer Goods",
   "industry": "Other Agricultural Products",
-  "status": "Upcoming",
+  "status": "Open",
   "stage": "live",
   "dates_tba": false,
   "is_listed": false,
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": null,
-   "qib": null,
-   "nii": null,
-   "retail": null,
-   "employee": null,
+   "total": "1.49",
+   "qib": "7.89",
+   "nii": "4.23",
+   "retail": "0.27",
+   "employee": "0.68",
    "shareholder": null,
    "anchor": null,
    "applications": null,
-   "updated_at": null,
-   "updated_at_label": null
+   "updated_at": "2026-12-28T08:18:11.000000Z",
+   "updated_at_label": "28 Dec 2026, 01:48 PM IST"
   },
   "listing": {
    "listing_price": null,
