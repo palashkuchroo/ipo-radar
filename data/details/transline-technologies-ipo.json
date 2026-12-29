@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T13:18:23.274Z",
+ "fetched_at": "2026-12-29T13:18:21.283Z",
  "plan": "free",
  "data": {
   "slug": "transline-technologies-ipo",
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "1.63",
-   "qib": "0.66",
-   "nii": "5.23",
-   "retail": "0.63",
+   "total": "3.30",
+   "qib": "0.79",
+   "nii": "9.12",
+   "retail": "2.24",
    "employee": null,
    "shareholder": null,
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-28T13:00:18.000000Z",
-   "updated_at_label": "28 Dec 2026, 06:30 PM IST"
+   "updated_at": "2026-12-29T13:00:28.000000Z",
+   "updated_at_label": "29 Dec 2026, 06:30 PM IST"
   },
   "listing": {
    "listing_price": null,
