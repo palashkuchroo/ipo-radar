@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T06:18:24.650Z",
+ "fetched_at": "2026-12-29T06:18:38.341Z",
  "plan": "free",
  "data": {
   "slug": "oswal-cables-ipo",
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.15",
-   "qib": "0.00",
-   "nii": "0.12",
-   "retail": "0.24",
+   "total": "0.75",
+   "qib": "0.28",
+   "nii": "0.76",
+   "retail": "1.00",
    "employee": null,
    "shareholder": null,
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-28T06:15:27.000000Z",
-   "updated_at_label": "28 Dec 2026, 11:45 AM IST"
+   "updated_at": "2026-12-29T06:15:22.000000Z",
+   "updated_at_label": "29 Dec 2026, 11:45 AM IST"
   },
   "listing": {
    "listing_price": null,
