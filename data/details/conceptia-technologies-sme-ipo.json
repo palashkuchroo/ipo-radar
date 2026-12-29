@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T04:18:30.516Z",
+ "fetched_at": "2026-12-29T04:18:23.253Z",
  "plan": "free",
  "data": {
   "slug": "conceptia-technologies-sme-ipo",
@@ -50,16 +50,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0",
+   "total": "25.97",
    "qib": "0",
-   "nii": "0",
-   "retail": "0",
+   "nii": "56.58",
+   "retail": "49.55",
    "employee": null,
    "shareholder": null,
    "anchor": null,
-   "applications": null,
-   "updated_at": "2026-12-28T02:45:34.000000Z",
-   "updated_at_label": "28 Dec 2026, 08:15 AM IST"
+   "applications": "15696",
+   "updated_at": "2026-12-29T02:45:46.000000Z",
+   "updated_at_label": "29 Dec 2026, 08:15 AM IST"
   },
   "listing": {
    "listing_price": null,
