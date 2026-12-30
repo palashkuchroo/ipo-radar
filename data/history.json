@@ -11063,6 +11063,12 @@
    "gmp": null,
    "pct": null,
    "sub": 5.11
+  },
+  {
+   "t": "2026-12-30T08:17:29.980Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 8.78
   }
  ],
  "ndr-invit-trust-ipo": [
@@ -11341,6 +11347,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.29
+  },
+  {
+   "t": "2026-12-30T08:17:29.980Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.29
   }
  ],
  "conceptia-technologies-sme-ipo": [
@@ -11505,6 +11517,12 @@
    "gmp": null,
    "pct": null,
    "sub": 274.94
+  },
+  {
+   "t": "2026-12-30T08:17:29.980Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 434.26
   }
  ],
  "oswal-cables-ipo": [
@@ -11591,6 +11609,12 @@
    "gmp": null,
    "pct": null,
    "sub": 2.24
+  },
+  {
+   "t": "2026-12-30T08:17:29.980Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 4.31
   }
  ],
  "shriram-food-industry-ipo": [
@@ -11677,6 +11701,12 @@
    "gmp": null,
    "pct": null,
    "sub": 7.55
+  },
+  {
+   "t": "2026-12-30T08:17:29.980Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 11.31
   }
  ]
 }
