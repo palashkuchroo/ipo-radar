@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T13:18:21.283Z",
+ "fetched_at": "2026-12-30T10:18:21.791Z",
  "plan": "free",
  "data": {
   "slug": "transline-technologies-ipo",
@@ -12,6 +12,7 @@
   "status": "Open",
   "stage": "live",
   "dates_tba": false,
+  "postponed_on": null,
   "is_listed": false,
   "images": {
    "logo": "https://www.ipoguru.in/storage/logos/transline-technologies-ipo.webp",
@@ -50,16 +51,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "3.30",
-   "qib": "0.79",
-   "nii": "9.12",
-   "retail": "2.24",
+   "total": "11.48",
+   "qib": "1.59",
+   "nii": "35.73",
+   "retail": "6.74",
    "employee": null,
    "shareholder": null,
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-29T13:00:28.000000Z",
-   "updated_at_label": "29 Dec 2026, 06:30 PM IST"
+   "updated_at": "2026-12-30T10:18:11.000000Z",
+   "updated_at_label": "30 Dec 2026, 03:48 PM IST"
   },
   "listing": {
    "listing_price": null,
