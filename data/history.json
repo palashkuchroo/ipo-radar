@@ -11051,6 +11051,12 @@
    "gmp": null,
    "pct": null,
    "sub": 3.3
+  },
+  {
+   "t": "2026-12-30T04:17:21.664Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 3.3
   }
  ],
  "ndr-invit-trust-ipo": [
@@ -11317,6 +11323,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1.29
+  },
+  {
+   "t": "2026-12-30T04:17:21.664Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.29
   }
  ],
  "conceptia-technologies-sme-ipo": [
@@ -11469,6 +11481,12 @@
    "gmp": null,
    "pct": null,
    "sub": 136.38
+  },
+  {
+   "t": "2026-12-30T04:17:21.664Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 136.38
   }
  ],
  "oswal-cables-ipo": [
@@ -11540,6 +11558,12 @@
   },
   {
    "t": "2026-12-29T13:17:19.259Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1.35
+  },
+  {
+   "t": "2026-12-30T04:17:21.664Z",
    "gmp": null,
    "pct": null,
    "sub": 1.35
@@ -11617,68 +11641,12 @@
    "gmp": null,
    "pct": null,
    "sub": 5.71
-  }
- ],
- "utazzo-services-sme-ipo": [
-  {
-   "t": "2026-12-28T04:17:28.246Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
   },
   {
-   "t": "2026-12-28T06:17:22.576Z",
+   "t": "2026-12-30T04:17:21.664Z",
    "gmp": null,
    "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-28T08:17:19.290Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-28T10:17:17.165Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-28T13:17:21.417Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-29T04:17:21.290Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-29T06:17:36.287Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-29T08:17:18.684Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-29T10:17:18.895Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
-  },
-  {
-   "t": "2026-12-29T13:17:19.259Z",
-   "gmp": null,
-   "pct": null,
-   "sub": 0
+   "sub": 5.71
   }
  ]
 }
