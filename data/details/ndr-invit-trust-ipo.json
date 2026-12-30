@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T06:18:28.901Z",
+ "fetched_at": "2026-12-30T13:18:24.695Z",
  "plan": "free",
  "data": {
   "slug": "ndr-invit-trust-ipo",
@@ -7,11 +7,12 @@
   "display_name": "NDR InvIT Trust",
   "type": "Mainboard",
   "sub_type": "Trust",
-  "sector": null,
-  "industry": null,
-  "status": "Open",
+  "sector": "Services",
+  "industry": "Logistics Solution Provider",
+  "status": "Closed",
   "stage": "live",
   "dates_tba": false,
+  "postponed_on": null,
   "is_listed": false,
   "images": {
    "logo": "https://www.ipoguru.in/storage/logos/ndr-invit-trust-ipo.webp",
@@ -41,25 +42,25 @@
    "nse_symbol": null
   },
   "gmp": {
-   "price": "0",
-   "percentage": "0.00",
+   "price": null,
+   "percentage": null,
    "kostak": null,
    "subject_to_sauda": null,
-   "estimated_listing_price": 145,
-   "updated_at": "2026-12-21T05:54:08.000000Z",
-   "updated_at_label": "21 Dec 2026, 11:24 AM IST"
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "0.05",
-   "qib": "0.00",
-   "nii": "0.10",
+   "total": "1.29",
+   "qib": "1.69",
+   "nii": "0.81",
    "retail": null,
    "employee": null,
    "shareholder": null,
    "anchor": null,
-   "applications": null,
-   "updated_at": "2026-12-21T06:15:30.000000Z",
-   "updated_at_label": "21 Dec 2026, 11:45 AM IST"
+   "applications": "13854",
+   "updated_at": "2026-12-22T14:00:54.000000Z",
+   "updated_at_label": "22 Dec 2026, 07:30 PM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +81,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-gmp-details-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-api#pricing"
   }
  }
 }
