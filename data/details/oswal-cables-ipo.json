@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T06:18:21.939Z",
+ "fetched_at": "2026-12-31T06:18:19.596Z",
  "plan": "free",
  "data": {
   "slug": "oswal-cables-ipo",
@@ -9,9 +9,10 @@
   "sub_type": "Equity",
   "sector": "Capital Goods",
   "industry": "Cables - Electricals",
-  "status": "Open",
+  "status": "Closed",
   "stage": "live",
   "dates_tba": false,
+  "postponed_on": null,
   "is_listed": false,
   "images": {
    "logo": "https://www.ipoguru.in/storage/logos/oswal-cables-ipo.webp",
@@ -50,16 +51,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "2.24",
-   "qib": "0.46",
-   "nii": "3.78",
-   "retail": "2.56",
+   "total": "5.89",
+   "qib": "1.44",
+   "nii": "14.01",
+   "retail": "4.89",
    "employee": null,
    "shareholder": null,
    "anchor": null,
    "applications": null,
-   "updated_at": "2026-12-30T06:15:23.000000Z",
-   "updated_at_label": "30 Dec 2026, 11:45 AM IST"
+   "updated_at": "2026-12-30T14:00:43.000000Z",
+   "updated_at_label": "30 Dec 2026, 07:30 PM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +81,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-api#pricing"
   }
  }
 }
