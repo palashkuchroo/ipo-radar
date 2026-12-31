@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T04:18:23.732Z",
+ "fetched_at": "2026-12-31T04:18:21.719Z",
  "plan": "free",
  "data": {
   "slug": "conceptia-technologies-sme-ipo",
@@ -9,9 +9,10 @@
   "sub_type": "NSE SME",
   "sector": "Information Technology",
   "industry": "Computers - Software & Consulting",
-  "status": "Open",
+  "status": "Closed",
   "stage": "live",
   "dates_tba": false,
+  "postponed_on": null,
   "is_listed": false,
   "images": {
    "logo": "https://www.ipoguru.in/storage/logos/conceptia-technologies-sme-ipo.webp",
@@ -50,16 +51,16 @@
    "updated_at_label": null
   },
   "subscription_summary": {
-   "total": "136.38",
-   "qib": "0",
-   "nii": "323.41",
-   "retail": "248.87",
+   "total": "1038.17",
+   "qib": "239.27",
+   "nii": "1997",
+   "retail": "1078.2",
    "employee": null,
    "shareholder": null,
    "anchor": null,
-   "applications": "79697",
-   "updated_at": "2026-12-30T02:45:39.000000Z",
-   "updated_at_label": "30 Dec 2026, 08:15 AM IST"
+   "applications": "364475",
+   "updated_at": "2026-12-30T14:00:47.000000Z",
+   "updated_at_label": "30 Dec 2026, 07:30 PM IST"
   },
   "listing": {
    "listing_price": null,
@@ -80,7 +81,7 @@
     "documents"
    ],
    "reason": "Included from the Basic plan onward.",
-   "upgrade": "https://www.ipoguru.in/ipo-data-developer-api#pricing"
+   "upgrade": "https://www.ipoguru.in/ipo-api#pricing"
   }
  }
 }
