@@ -1,0 +1,87 @@
+{
+ "fetched_at": "2027-01-01T04:18:16.766Z",
+ "plan": "free",
+ "data": {
+  "slug": "nexa-defence-i-sme-ipo",
+  "name": "Nexa Defence (I)",
+  "display_name": "Nexa Defence (I)",
+  "type": "SME",
+  "sub_type": "NSE SME",
+  "sector": "Capital Goods",
+  "industry": "Aerospace & Defense",
+  "status": "Upcoming",
+  "stage": "live",
+  "dates_tba": false,
+  "postponed_on": null,
+  "is_listed": false,
+  "images": {
+   "logo": "https://www.ipoguru.in/storage/logos/nexa-defence-i-sme-ipo.webp",
+   "feature": null
+  },
+  "timeline": {
+   "open_date": "2027-01-07",
+   "close_date": "2027-01-11",
+   "allotment_date": "2027-01-12",
+   "refund_date": "2027-01-13",
+   "credit_to_demat_date": "2027-01-13",
+   "listing_date": "2027-01-14"
+  },
+  "issue": {
+   "issue_size": "42.05",
+   "issue_price": "125",
+   "price_band": "119-125",
+   "price_min": 119,
+   "price_max": 125,
+   "face_value": "10",
+   "lot_size": 1000,
+   "min_investment": 125000,
+   "sale_type": "Fresh capital only",
+   "listing_on": "NSE SME",
+   "employee_discount": null,
+   "bse_scrip_code": null,
+   "nse_symbol": null
+  },
+  "gmp": {
+   "price": null,
+   "percentage": null,
+   "kostak": null,
+   "subject_to_sauda": null,
+   "estimated_listing_price": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "subscription_summary": {
+   "total": null,
+   "qib": null,
+   "nii": null,
+   "retail": null,
+   "employee": null,
+   "shareholder": null,
+   "anchor": null,
+   "applications": null,
+   "updated_at": null,
+   "updated_at_label": null
+  },
+  "listing": {
+   "listing_price": null,
+   "listing_gain_percent": null,
+   "cmp": null,
+   "cmp_updated_at": null,
+   "cmp_adjust_factor": 1,
+   "current_gain_percent": null
+  },
+  "web_url": "https://www.ipoguru.in/ipo/nexa-defence-i-sme-ipo",
+  "locked": {
+   "fields": [
+    "lot_calculator",
+    "reservation",
+    "shares_offered",
+    "company",
+    "contacts",
+    "documents"
+   ],
+   "reason": "Included from the Basic plan onward.",
+   "upgrade": "https://www.ipoguru.in/ipo-api#pricing"
+  }
+ }
+}
