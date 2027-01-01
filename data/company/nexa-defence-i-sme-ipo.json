@@ -1,0 +1,111 @@
+{
+ "slug": "nexa-defence-i-sme-ipo",
+ "fetched_at": "2027-01-01T04:18:25.004Z",
+ "provider": "Groq",
+ "model": "openai/gpt-oss-120b",
+ "data": {
+  "about": "Nexa Defence (I) Ltd designs, manufactures, assembles, tests and services ground support equipment, test rigs, test benches and related test equipment for aerospace and defence customers. Its primary customers are the Indian Armed Forces and public sector enterprises under the Ministry of Defence.",
+  "business": [
+   "Ground support equipment for aircraft",
+   "Test rigs and test benches",
+   "Test equipment and related services",
+   "Design, integration and after‑sales support",
+   "Manufacturing at two plants in Panvel and Belavali"
+  ],
+  "founded": "2015",
+  "location": "Panvel, Maharashtra",
+  "promoters": "Jyothi Kumar Nannat, Sunitha J Kumar, Athira T Nair",
+  "promoter_holding_pre": 88,
+  "promoter_holding_post": 63.9,
+  "issue": {
+   "fresh_cr": 42.05,
+   "ofs_cr": null
+  },
+  "objects": [
+   {
+    "purpose": "Working capital",
+    "amount_cr": 27.7
+   },
+   {
+    "purpose": "Purchase of machinery (total cost ₹280.83 lakh)",
+    "amount_cr": 2.5
+   },
+   {
+    "purpose": "General corporate purposes (capped at 15% of gross proceeds)",
+    "amount_cr": 1
+   }
+  ],
+  "projects": [
+   "Second interlinked plant at Belavali (capacity 240 units)",
+   "Capacity expansion from 60 to 240 units",
+   "Order book of ₹54.5 cr (June 2026)",
+   "Major Navy order of ₹1,197.82 lakh in FY26",
+   "Machinery purchase worth ₹280.83 lakh",
+   "Working‑capital requirement of ₹27.70 cr"
+  ],
+  "financials": {
+   "unit": "₹ crore",
+   "basis": "combined (restated) figures of the company and its predecessor proprietorship",
+   "periods": [
+    {
+     "label": "FY24",
+     "period_end": "2023-03-31",
+     "revenue": 18.9382,
+     "pat": 0.7613,
+     "ebitda": 1.8038,
+     "net_worth": 1.69,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY25",
+     "period_end": "2024-03-31",
+     "revenue": 26.4545,
+     "pat": 1.0429,
+     "ebitda": 2.6514,
+     "net_worth": 2.6978,
+     "total_debt": null,
+     "total_assets": null
+    },
+    {
+     "label": "FY26",
+     "period_end": "2025-03-31",
+     "revenue": 53.2392,
+     "pat": 4.9715,
+     "ebitda": 8.4695,
+     "net_worth": 7.5921,
+     "total_debt": null,
+     "total_assets": 28.2311
+    }
+   ]
+  },
+  "market_cap_cr": 153.4,
+  "strengths": [
+   "Over 99% of revenue from government/defence customers",
+   "High repeat‑order rate (≈86% in FY26)",
+   "Experienced promoters with >10 years in defence support equipment",
+   "Capacity expansion to 240 units",
+   "Strong ROE (65% FY26)"
+  ],
+  "risks": [
+   "Financial history combines a proprietorship and the new company, making comparability difficult",
+   "High receivables and short‑term borrowings due to payment lag from defence customers",
+   "Customer concentration – essentially a single buyer group (government)",
+   "Order book partly held in the promoter’s former proprietorship",
+   "Plant utilisation low (≈34% FY26), leading to fixed‑cost pressure"
+  ],
+  "sources": [
+   {
+    "title": "Nexa Defence I Ltd IPO Details – Moneycontrol",
+    "url": "https://www.moneycontrol.com/ipo/nexa-defence-i-ltd-ndl-ipodetail"
+   },
+   {
+    "title": "Nexa Defence (I) SME IPO – DRHP study, financials and risks – Newboard",
+    "url": "https://newboard.in/sme-ipo/nexa-defence-i"
+   }
+  ],
+  "confidence": "high",
+  "notes": "",
+  "checks": []
+ }
+}
