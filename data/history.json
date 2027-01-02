@@ -11159,6 +11159,12 @@
    "gmp": null,
    "pct": null,
    "sub": 12.2
+  },
+  {
+   "t": "2027-01-02T10:17:13.707Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 12.2
   }
  ],
  "ndr-invit-trust-ipo": [
@@ -11715,6 +11721,12 @@
    "gmp": null,
    "pct": null,
    "sub": 1038.17
+  },
+  {
+   "t": "2027-01-02T10:17:13.707Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 1038.17
   }
  ],
  "oswal-cables-ipo": [
@@ -11897,6 +11909,12 @@
    "gmp": null,
    "pct": null,
    "sub": 5.89
+  },
+  {
+   "t": "2027-01-02T10:17:13.707Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 5.89
   }
  ],
  "shriram-food-industry-ipo": [
@@ -12076,6 +12094,12 @@
   },
   {
    "t": "2027-01-02T08:17:15.457Z",
+   "gmp": null,
+   "pct": null,
+   "sub": 12.51
+  },
+  {
+   "t": "2027-01-02T10:17:13.707Z",
    "gmp": null,
    "pct": null,
    "sub": 12.51
